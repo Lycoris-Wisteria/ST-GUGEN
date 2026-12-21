@@ -6,28 +6,28 @@ Tài liệu cho người viết báo cáo: quy trình, cách đo, ảnh hưởng
 
 Theo chu trình quản lý CLDL: khảo sát dữ liệu (profiling) → đo → làm sạch → giám sát liên tục (notebook *DS317_C4*, mục 2.7; Taleb et al., 2021). Mỗi bước là một mục của notebook:
 
-| Bước                                            | Mục notebook | Để quyết định gì                                  |
-| ------------------------------------------------- | ------------- | ------------------------------------------------------- |
-| Quy tắc và ngưỡng (Báo cáo CLDL, Bảng A.1) | 2             | Thế nào là dữ liệu đạt                           |
-| Đo từng bảng, tổng hợp điểm                | 3, 4          | Lỗi gì, ở bảng nào, nặng đến đâu              |
-| Chẩn đoán ảnh hưởng tới mô hình          | 5             | Lỗi nào cần xử lý trước                          |
-| So với lần đo trước, lưu lịch sử          | 6, 7          | Dữ liệu mới có tệ đi không                       |
-| Cổng chất lượng                               | 8             | Có dùng dữ liệu này để huấn luyện lại không  |
-| Danh sách cần xử lý, ô lỗi mẫu             | 9             | Xử lý từng lỗi thế nào (nhóm tiền xử lý làm) |
-| Tự kiểm code                                    | 10            | Code có đếm đúng không                            |
+| Bước | Mục notebook | Để quyết định gì |
+| --- | --- | --- |
+| Quy tắc và ngưỡng (Báo cáo CLDL, Bảng A.1) | 2 | Thế nào là dữ liệu đạt |
+| Đo từng bảng, tổng hợp điểm | 3, 4 | Lỗi gì, ở bảng nào, nặng đến đâu |
+| Chẩn đoán ảnh hưởng tới mô hình | 5 | Lỗi nào cần xử lý trước |
+| So với lần đo trước, lưu lịch sử | 6, 7 | Dữ liệu mới có tệ đi không |
+| Cổng chất lượng | 8 | Có dùng dữ liệu này để huấn luyện lại không |
+| Danh sách cần xử lý, ô lỗi mẫu | 9 | Xử lý từng lỗi thế nào (nhóm tiền xử lý làm) |
+| Kiểm tra bằng dữ liệu giả lập có lỗi | 10 | Code có đếm đúng không |
 
 ## 2. Ảnh hưởng tới mô hình
 
 Điểm CLDL không tự quy đổi ra độ chính xác mô hình: cùng là điểm thấp, lỗi ở cột mô hình không dùng thì gần như vô hại, lỗi ở cột mô hình dùng thì có hại. Mỗi quy tắc được gắn với đầu vào của ST-GUGEN mà nó kiểm (theo *Định nghĩa bài toán*: POI $p=(v,c,lon,lat)$, check-in $r=(u,p,t,s)$; ánh xạ ở mục `model:` của `dq/quy_tac.yaml`):
 
-| Đầu vào | Cột dữ liệu thô                              | Dùng ở đâu trong mô hình                                                              |
-| ---------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------- |
-| user       | `review.user_id`, `user.user_id`             | embedding người dùng, đồ thị $\mathcal{G}_u$, chuỗi check-in                       |
-| POI        | `review.business_id`, `business.business_id` | nút của $\mathcal{G}_g$, $\mathcal{G}_{st}$, $\mathcal{G}_u$; nhãn cần dự đoán |
-| category   | `business.categories`                          | thuộc tính nút; nhánh GRU theo category                                                 |
-| tọa độ  | `business.latitude`, `business.longitude`    | Haversine trong $STdis$ ($\mathcal{G}_{st}$); embedding lon/lat                         |
-| thời gian | `review.date`                                  | thứ tự chuỗi, cắt quỹ đạo 24 giờ, $int_{ij}$ trong $STdis$, embedding giờ/thứ |
-| sentiment  | `review.stars`                                 | nhãn $s$ → $freq_g$, $freq_u$                                                       |
+| Đầu vào | Cột dữ liệu thô | Dùng ở đâu trong mô hình |
+| --- | --- | --- |
+| user | `review.user_id`, `user.user_id` | embedding người dùng, đồ thị $\mathcal{G}_u$, chuỗi check-in |
+| POI | `review.business_id`, `business.business_id` | nút của $\mathcal{G}_g$, $\mathcal{G}_{st}$, $\mathcal{G}_u$; nhãn cần dự đoán |
+| category | `business.categories` | thuộc tính nút; nhánh GRU theo category |
+| tọa độ | `business.latitude`, `business.longitude` | Haversine trong $STdis$ ($\mathcal{G}_{st}$); embedding lon/lat |
+| thời gian | `review.date` | thứ tự chuỗi, cắt quỹ đạo 24 giờ, $int_{ij}$ trong $STdis$, embedding giờ/thứ |
+| sentiment | `review.stars` | nhãn $s$ → $freq_g$, $freq_u$ |
 
 **Độ phơi nhiễm** trả lời câu hỏi: trong toàn bộ bản ghi check-in mô hình dùng, bao nhiêu % dính lỗi của quy tắc này? Ví dụ 1 POI sai tọa độ chỉ là 1 ô sai trong bảng `business`, nhưng nếu POI đó có 5.000 review thì cả 5.000 check-in mang tọa độ sai vào STdis. Ngược lại, `average_stars` lệch làm điểm `user - Nhất quán` thấp nhưng mô hình không dùng cột này, nên độ phơi nhiễm bằng 0.
 
@@ -43,7 +43,7 @@ Trong đó: $R$ = tập bản ghi check-in của mô hình (bảng `model.record
 
 - Bản ghi check-in lấy từ bảng `review` (cần `stars` để ra sentiment). Nhóm dùng bảng khác thì đổi `model.records`.
 - Tính trên dữ liệu thô trước khi lọc (POI/user < 10 check-in, chuỗi < 3 POI...), nên là cận trên.
-- Độ phơi nhiễm cho biết bao nhiêu bản ghi bị ảnh hưởng, chưa cho biết ACC@K, MRR giảm bao nhiêu. Con số đó cần thí nghiệm tiêm lỗi có kiểm soát trên bộ đã xử lý (để sau).
+- Độ phơi nhiễm cho biết bao nhiêu bản ghi bị ảnh hưởng, chưa cho biết ACC@K, MRR giảm bao nhiêu. Con số đó cần thí nghiệm cố ý đưa lỗi có kiểm soát vào bộ đã xử lý rồi đo lại mô hình (để sau).
 
 ## 3. Độ đo
 
@@ -67,31 +67,41 @@ Trong đó: $R_{t,d}$ = quy tắc xếp hạng (★ hoặc thường) của khí
 
 Xếp hạng theo Bảng A.1: Tốt $S\ge\theta_{good}$; Tệ $S<\theta_{bad}$; còn lại Chú ý. Đổi ở `thresholds:` trong `dq/quy_tac.yaml`.
 
-| Khía cạnh                                  | Tốt ≥ | Tệ < |  | Quy tắc ★ | Tốt ≥ | Tệ < |
-| -------------------------------------------- | ------- | ----- | - | ----------- | ------- | ----- |
-| Đầy đủ                                   | 0,98    | 0,95  |  | mọi ★     | 0,999   | 0,99  |
-| Hợp lệ, Duy nhất, Nhất quán, Kịp thời | 0,99    | 0,95  |  | U1          | 1,0     | 0,99  |
-| Chính xác                                  | 0,90    | 0,80  |  | S7, S8      | 0,90    | 0,80  |
+Ngưỡng của khía cạnh, dùng để xếp hạng $S_{t,d}$:
+
+| Khía cạnh | Tốt ≥ | Tệ < |
+| --- | --- | --- |
+| Đầy đủ | 0,98 | 0,95 |
+| Hợp lệ, Duy nhất, Nhất quán, Kịp thời | 0,99 | 0,95 |
+| Chính xác | 0,90 | 0,80 |
+
+Ngưỡng của từng quy tắc, dùng để xếp hạng $S_r$ và bật cờ (3). Quy tắc thường không ghi ở đây thì dùng ngưỡng khía cạnh của nó:
+
+| Quy tắc | Tốt ≥ | Tệ < |
+| --- | --- | --- |
+| mọi quy tắc ★ | 0,999 | 0,99 |
+| U1 (★) | 1,0 | 0,99 |
+| S7, S8 (thường) | 0,90 | 0,80 |
 
 ### 3.3 Ô vi phạm là gì, hàm trả True/False vì sao
 
-| Khía cạnh           | Hàm                                                       | True                                                                                                                  | False                                                                 | N/A                            |
-| --------------------- | ---------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------ |
-| **Đầy đủ**  | `not_null`                                               | ô có giá trị (không NaN, rỗng, `"None"`)                                                                      | ô thiếu                                                             | -                              |
-| **Hợp lệ**    | `dtype`                                                  | ép được sang kiểu yêu cầu                                                                                      | có giá trị nhưng không ép được                               | ô thiếu                      |
-|                       | `range`, `enum`                                        | số trong miền cho phép                                                                                             | số ngoài miền                                                      | thiếu / không phải số      |
-|                       | `regex`, `str_type`, `json_object`, `hours_format` | đúng định dạng                                                                                                   | sai định dạng                                                      | thiếu                         |
-|                       | `id_list`                                                | `friends` rỗng hoặc mọi phần tử là id 22 ký tự (chuỗi `"['id', ...]"`)                                   | có phần tử sai                                                     | thiếu                         |
-| **Duy nhất**   | `unique`                                                 | khóa xuất hiện lần đầu                                                                                          | bản thứ 2 trở đi (3 review nhân đôi → 3 lỗi, không phải 6) | một thành phần khóa thiếu |
-| **Nhất quán** | `fk`                                                     | khóa có ở bảng cha                                                                                                | không có ở bảng cha                                                              | thiếu                         |
-|                       | `date_ge_lookup`                                         | ngày ≥ ngày tra cứu (vd. `date ≥ yelping_since`)                                                               | sớm hơn                                                             | thiếu / không tra được    |
-|                       | `elite_years`                                            | mọi năm `elite` ∈ [năm `yelping_since`; năm `T_ref`]                                                       | có năm ngoài khoảng                                               | rỗng                          |
-|                       | `ref_compare`                                            | khớp số tính lại từ chính dữ liệu (S3, S6, S7, S8)                                                            | lệch quá dung sai                                                   | thiếu giá trị / tham chiếu |
-|                       | `city_spelling`                                          | đúng cách viết phổ biến nhất của city                                                                         | cách viết khác                                                     | thiếu                         |
-|                       | `city_state`                                             | cặp (city, state) không hiếm                                                                                       | cặp hiếm                                                            | thiếu / city quá ít dòng   |
-| **Kịp thời**  | `in_window`                                              | mốc ∈ [`T_start`; hết ngày `T_ref`]                                                                           | ngoài khung                                                          | thiếu / sai kiểu             |
-|                       | `activity_rate`                                          | (T4, báo cáo) POI mở có hoạt động trong 24 tháng                                                              | mở nhưng không hoạt động                                        | POI đóng                     |
-| **Chính xác** | -                                                          | **không đo**: không có nguồn tham chiếu độc lập; S7/S8 là đối chiếu nội bộ nên xếp Nhất quán |                                                                       |                                |
+| Khía cạnh | Hàm | True | False | N/A |
+| --- | --- | --- | --- | --- |
+| **Đầy đủ** | `not_null` | ô có giá trị (không NaN, rỗng, `"None"`) | ô thiếu | - |
+| **Hợp lệ** | `dtype` | ép được sang kiểu yêu cầu | có giá trị nhưng không ép được | ô thiếu |
+| | `range`, `enum` | số trong miền cho phép | số ngoài miền | thiếu / không phải số |
+| | `regex`, `str_type`, `json_object`, `hours_format` | đúng định dạng | sai định dạng | thiếu |
+| | `id_list` | `friends` rỗng hoặc mọi phần tử là id 22 ký tự (chuỗi `"['id', ...]"`) | có phần tử sai | thiếu |
+| **Duy nhất** | `unique` | khóa xuất hiện lần đầu | bản thứ 2 trở đi (3 review nhân đôi → 3 lỗi, không phải 6) | một thành phần khóa thiếu |
+| **Nhất quán** | `fk` | khóa có ở bảng cha | không có ở bảng cha | thiếu |
+| | `date_ge_lookup` | ngày ≥ ngày tra cứu (vd. `date ≥ yelping_since`) | sớm hơn | thiếu / không tra được |
+| | `elite_years` | mọi năm `elite` ∈ [năm `yelping_since`; năm `T_ref`] | có năm ngoài khoảng | rỗng |
+| | `ref_compare` | khớp số tính lại từ chính dữ liệu (S3, S6, S7, S8) | lệch quá dung sai | thiếu giá trị / tham chiếu |
+| | `city_spelling` | đúng cách viết phổ biến nhất của city | cách viết khác | thiếu |
+| | `city_state` | cặp (city, state) không hiếm | cặp hiếm | thiếu / city quá ít dòng |
+| **Kịp thời** | `in_window` | mốc ∈ [`T_start`; hết ngày `T_ref`] | ngoài khung | thiếu / sai kiểu |
+| | `activity_rate` | (T4, báo cáo) POI mở có hoạt động trong 24 tháng | mở nhưng không hoạt động | POI đóng |
+| **Chính xác** | - | **không đo**: không có nguồn tham chiếu độc lập; S7/S8 là đối chiếu nội bộ nên xếp Nhất quán | | |
 
 Kịp thời: dữ liệu là snapshot cố định nên "kịp thời" = đúng khung thời gian snapshot. T3 (checkin) chỉ xét cận trên; T2 (user) dùng cận dưới 2004-07-01 (Yelp thành lập 07/2004). Bảng nào không có cột thời gian/không áp dụng khía cạnh nào thì ghi N/A kèm lý do ở `not_applicable` trong `dq/quy_tac.yaml`. Mô tả đầy đủ True/False/N/A và lý do của từng hàm nằm ngay trong code, trong `dq/kiem_tra.py` (`@rule_type(...)`) và hiện thành bảng ở mục 2 của notebook.
 
@@ -105,11 +115,11 @@ Eq.(2) Completeness ↔ `not_null`; Eq.(3) Consistency (domain, type, uniqueness
 
 Mỗi lần đo ghi thêm vào `lich_su_cldl.csv` (mỗi chỉ số một dòng, chỉ ghi thêm, không ghi đè; notebook GV mục 2.7, 7.4): mã lần đo, ngày chạy, snapshot, phiên bản code, mã băm quy tắc, rồi điểm từng quy tắc và khía cạnh, số dòng, danh sách cột, mốc thời gian mới nhất của từng bảng. Lần đo sau tự so với lần gần nhất:
 
-| Mức     | Khi nào                                                                                                                                                                                                            |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| CRITICAL | quy tắc hoặc khía cạnh ở mức Tệ                                                                                                                                                                              |
-| WARNING  | mức Chú ý; điểm giảm hơn `monitoring.max_drop` (0,001); xếp hạng xấu đi; số dòng < 99% hoặc > 2 lần lần trước; mất/thêm cột; mốc mới nhất lùi lại; quy tắc bị bỏ qua vì thiếu cột |
-| OK       | còn lại                                                                                                                                                                                                           |
+| Mức | Khi nào |
+| --- | --- |
+| CRITICAL | quy tắc hoặc khía cạnh ở mức Tệ |
+| WARNING | mức Chú ý; điểm giảm hơn `monitoring.max_drop` (0,001); xếp hạng xấu đi; số dòng < 99% hoặc > 2 lần lần trước; mất/thêm cột; mốc mới nhất lùi lại; quy tắc bị bỏ qua vì thiếu cột |
+| OK | còn lại |
 
 **Cổng chất lượng** là bước kiểm cuối trước khi dùng dữ liệu để huấn luyện mô hình: đạt thì cho dùng, không đạt thì phải xử lý trước (notebook GV mục 7.7). Cổng KHÔNG ĐẠT khi có quy tắc CRITICAL **làm hỏng bản ghi của mô hình** (độ phơi nhiễm > 0). Quy tắc Tệ ở cột mô hình không dùng (vd. `user.S8` lệch `average_stars`) chỉ cảnh báo. Ngưỡng ở `monitoring:` do công cụ đặt (Báo cáo CLDL không quy định), nhóm hoặc doanh nghiệp tự chỉnh.
 

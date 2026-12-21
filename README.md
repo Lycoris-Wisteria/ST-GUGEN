@@ -8,7 +8,7 @@
 - Chỉ ra lỗi nào chạm tới đầu vào của ST-GUGEN và bao nhiêu % bản ghi check-in bị dính (độ phơi nhiễm).
 - Lưu lịch sử mỗi lần đo, tự so với lần trước, cảnh báo khi dữ liệu tệ đi hoặc đổi cấu trúc.
 - Cổng chất lượng: báo có nên dùng dữ liệu này để huấn luyện lại mô hình không.
-- Tự kiểm code bằng dữ liệu giả có tiêm lỗi biết trước.
+- Kiểm tra code bằng dữ liệu giả lập có lỗi biết trước.
 
 ## Cấu trúc thư mục
 
@@ -20,7 +20,7 @@ DS317-Project/
 │   ├── kiem_tra.py        <- các loại kiểm tra: True / False / N/A
 │   ├── do_luong.py        <- đọc dữ liệu, chạy quy tắc, tính điểm, độ phơi nhiễm, bảng và biểu đồ
 │   ├── giam_sat.py        <- lịch sử đo, so với lần trước, cổng chất lượng
-│   └── tu_kiem.py         <- dữ liệu giả có tiêm lỗi để chứng minh code đếm đúng
+│   └── kiem_gia_lap.py    <- dữ liệu giả lập có lỗi biết trước để chứng minh code đếm đúng
 ├── lich_su_cldl.csv       <- sinh ra khi chạy: mỗi lần đo ghi thêm, dùng để so các lần đo
 ├── PHUONG_PHAP.md         <- phương pháp: quy trình, độ đo, ảnh hưởng mô hình, đo định kỳ, cách đọc biểu đồ
 ├── README.md
@@ -56,16 +56,16 @@ Lệnh trả mã khác 0 khi cổng chất lượng KHÔNG ĐẠT (lịch sử v
 
 ## Kết quả
 
-| Mục notebook | Nội dung                                                                                |
-| ------------- | ---------------------------------------------------------------------------------------- |
-| 2             | Danh mục quy tắc; khi nào một ô là True / False / N/A                              |
-| 3             | Từng bảng: bảng quy tắc, biểu đồ điểm 6 khía cạnh, biểu đồ số ô vi phạm |
-| 4             | Bảng nhiệt điểm bảng × khía cạnh và điểm cả bộ dữ liệu                    |
-| 5             | Ảnh hưởng tới mô hình: độ phơi nhiễm theo đầu vào và theo quy tắc         |
-| 6, 7          | So với lần đo trước, biểu đồ xu hướng, lưu lịch sử                          |
-| 8             | Cổng chất lượng                                                                      |
-| 9             | Quy tắc cần xử lý kèm hướng xử lý, ô lỗi mẫu                                 |
-| 10            | Tự kiểm code                                                                           |
+| Mục notebook | Nội dung |
+| --- | --- |
+| 2 | Danh mục quy tắc; khi nào một ô là True / False / N/A |
+| 3 | Từng bảng: bảng quy tắc, biểu đồ điểm 6 khía cạnh, biểu đồ số ô vi phạm |
+| 4 | Bảng nhiệt điểm bảng × khía cạnh và điểm cả bộ dữ liệu |
+| 5 | Ảnh hưởng tới mô hình: độ phơi nhiễm theo đầu vào và theo quy tắc |
+| 6, 7 | So với lần đo trước, biểu đồ xu hướng, lưu lịch sử |
+| 8 | Cổng chất lượng |
+| 9 | Quy tắc cần xử lý kèm hướng xử lý, ô lỗi mẫu |
+| 10 | Kiểm tra bằng dữ liệu giả lập có lỗi |
 
 Cách đọc từng biểu đồ và định nghĩa các độ đo: xem `PHUONG_PHAP.md`.
 
@@ -82,7 +82,7 @@ Mọi tham số nằm trong `dq/quy_tac.yaml`, không cần sửa code:
 ## Giới hạn
 
 - Khía cạnh Chính xác không đo vì không có nguồn tham chiếu độc lập; S6–S8 chỉ đối chiếu chéo giữa các bảng.
-- Độ phơi nhiễm cho biết bao nhiêu bản ghi bị ảnh hưởng, chưa cho biết ACC@K, MRR giảm bao nhiêu; con số đó cần thí nghiệm tiêm lỗi trên bộ đã xử lý.
+- Độ phơi nhiễm cho biết bao nhiêu bản ghi bị ảnh hưởng, chưa cho biết ACC@K, MRR giảm bao nhiêu; con số đó cần thí nghiệm cố ý đưa lỗi vào bộ đã xử lý rồi đo lại mô hình.
 - Tham số do nhóm/công cụ đặt, cần xác nhận: `T_start` = 2005-02-16; cận dưới 2004-07-01 của T2; S5b (`min_total`, `share_min`); khung 24 tháng của T4; mục `monitoring:`.
 - Điểm làm tròn 6 chữ số: với quy tắc ★ đọc cột số ô vi phạm.
 

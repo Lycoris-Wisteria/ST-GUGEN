@@ -1,4 +1,4 @@
-"""Tự kiểm code: tạo dữ liệu giả có tiêm lỗi biết trước, chạy cùng bộ quy tắc, so số đếm được với số đã tiêm."""
+"""Kiểm tra code bằng dữ liệu giả lập có lỗi: tạo dữ liệu giả có lỗi biết trước, chạy cùng bộ quy tắc, so số đếm được với số lỗi đã tạo."""
 from __future__ import annotations
 
 import copy
@@ -180,7 +180,7 @@ def make_synthetic(out_dir: Path, seed: int = 7):
     aux["frames"] = {"business": biz, "user": users, "review": rev, "tip": tip, "checkin": ck}
     return exp, aux
 
-def selftest(cfg: dict) -> list[dict]:
+def chay(cfg: dict) -> list[dict]:
     out = []
     add = lambda name, ok, detail="": out.append({"name": name, "ok": bool(ok), "detail": str(detail)[:300]})
     with tempfile.TemporaryDirectory() as d:
@@ -195,9 +195,9 @@ def selftest(cfg: dict) -> list[dict]:
     rl = fr["rules"].set_index(["table", "rule_id"])
     got = {k: int(v) for k, v in rl["n_violations"].items()}
     diff = {k: (v, got.get(k)) for k, v in exp.items() if got.get(k) != v}
-    add("Số ô vi phạm của mọi quy tắc khớp số lỗi đã tiêm", not diff, diff)
+    add("Số ô vi phạm của mọi quy tắc khớp số lỗi đã tạo", not diff, diff)
     fp = {k: v for k, v in got.items() if k not in exp and v}
-    add("Không báo lỗi sai: quy tắc không bị tiêm lỗi thì đếm được 0", not fp, fp)
+    add("Không báo lỗi sai: quy tắc không có lỗi giả lập thì đếm được 0", not fp, fp)
     add("Mọi quy tắc trong quy_tac.yaml đều chạy được", not any(tr.warnings for tr in kq.values()),
         [w for tr in kq.values() for w in tr.warnings])
 
@@ -243,6 +243,6 @@ def selftest(cfg: dict) -> list[dict]:
         not passed and any(w.startswith("business.V2") for w in why) and not any(w.startswith("business.V1 ") for w in why), why)
     return out
 
-def hien_tu_kiem(res: list[dict]):
+def hien_ket_qua(res: list[dict]):
     md([f"**{sum(c['ok'] for c in res)}/{len(res)} kiểm tra đạt**", ""]
        + [f"- {'[ĐẠT]' if c['ok'] else '[KHÔNG ĐẠT]'} {c['name']}" + ("" if c["ok"] else f" - {c['detail']}") for c in res])
