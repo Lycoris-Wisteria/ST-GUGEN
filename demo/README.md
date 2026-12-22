@@ -4,8 +4,8 @@ App Streamlit gợi ý điểm đến tiếp theo cho khách du lịch và diễ
 
 | Trang | Dùng để làm gì | Dữ liệu hiện tại |
 |---|---|---|
-| Gợi ý điểm đến | nạp dữ liệu, tiền xử lý, chạy mô hình, danh sách khách nên gọi kèm lý do | Yelp thật, khu Philadelphia. Mô hình đang là bản **tạm** (CAGNN) |
-| Độ tin cậy mô hình | ACC@K, MAP@K, MRR, so sánh các mô hình, chấm lại tại chỗ | **để trống**, chờ số của nhóm |
+| Gợi ý điểm đến | nạp dữ liệu, tiền xử lý, chạy mô hình, danh sách khách nên gọi kèm lý do | Yelp thật, khu Philadelphia. Mô hình ST-GUGEN, **phải tải trọng số riêng** (mục 1) |
+| Độ tin cậy mô hình | ACC@K, MAP@K, MRR, so sánh các mô hình, chấm lại tại chỗ | ST-GUGEN đã có số, các baseline còn **để trống** |
 | Sales, Travel Consultant, Sales Manager | dashboard theo vai trò | **giả lập toàn bộ** |
 
 Mục lục: [Cài và chạy](#1-cài-và-chạy) | [Cây thư mục](#2-cây-thư-mục) | [Nối dữ liệu](#3-nối-dữ-liệu-ai-đưa-gì-bỏ-vào-đâu) | [Kịch bản demo](#4-kịch-bản-demo) | [Quy ước](#5-quy-ước)
@@ -17,10 +17,17 @@ Cần Python 3.10 tới 3.13, không cần GPU. Mở terminal ngay trong thư m�
 ```bash
 python -m venv .venv
 .venv\Scripts\activate            # Mac, Linux: source .venv/bin/activate
-pip install -r requirements.txt
+python -X utf8 -m pip install -r requirements.txt
+curl.exe -L -o tep_mo_hinh/st_gugen/weights.pt https://github.com/Lycoris-Wisteria/ST-GUGEN/releases/download/st-gugen-weights-v1/weights.pt
 python kiem_tra.py                # xem mọi thứ đã nối đúng chưa
 streamlit run app.py              # mở http://localhost:8501
 ```
+
+- `-X utf8`: `requirements.txt` có chú thích tiếng Việt, thiếu cờ này thì pip trên Windows có thể báo `UnicodeDecodeError`.
+- Dòng `curl.exe` tải trọng số ST-GUGEN (224 MB). Tệp này quá giới hạn 100 MB của GitHub nên không nằm trong git mà để ở
+  [Release st-gugen-weights-v1](https://github.com/Lycoris-Wisteria/ST-GUGEN/releases/tag/st-gugen-weights-v1).
+  Mac, Linux thì bỏ đuôi `.exe`. Tải bằng trình duyệt rồi bỏ vào `tep_mo_hinh/st_gugen/` cũng được.
+- Thiếu `weights.pt` thì app vẫn mở nhưng chạy mô hình tạm CAGNN, đầu trang có dòng nhắc tải, và `kiem_tra.py` báo lỗi.
 
 Vào thẳng một trang: thêm `?trang=goi_y`, `do_tin_cay`, `sales`, `consultant` hoặc `manager` vào sau địa chỉ.
 
@@ -45,24 +52,27 @@ demo/
 │   └── manager.py
 │
 ├── mo_hinh/                      phần chạy phía sau
-│   ├── cong.py                   [SỬA] ổ cắm mô hình, viết lớp STGUGEN ở đây
+│   ├── cong.py                   ổ cắm mô hình: lớp STGUGEN và lớp CAGNN_ (mô hình tạm)
 │   ├── tien_xu_ly.py             6 bước kiểm tra và tiền xử lý
 │   ├── dien_giai.py              lý do gợi ý, xếp ưu tiên khách, câu mở lời
 │   ├── nhom_loai_hinh.py         gom loại hình Yelp thành 7 nhóm tiếng Việt
-│   ├── chuan_bi_du_lieu.py       tạo lại thư mục du_lieu/ từ tệp gốc của nhóm
+│   ├── chuan_bi_du_lieu_st_gugen.py  tạo lại du_lieu/ theo đúng phép chia của ST-GUGEN (bản đang dùng)
+│   ├── xuat_st_gugen.py          xuất một checkpoint của models/ sang tep_mo_hinh/st_gugen/
+│   ├── st_gugen/                 code ST-GUGEN chép nguyên từ models/ST-GUGEN/v2, không sửa ở đây
+│   ├── chuan_bi_du_lieu.py       bản cũ, tạo du_lieu/ cho CAGNN
 │   ├── huan_luyen_cagnn.py       huấn luyện lại CAGNN
 │   └── cagnn/                    code CAGNN của nhóm (data, model, metrics)
 │
 ├── tep_mo_hinh/
 │   ├── metrics.csv               [SỬA] số của mọi mô hình
-│   ├── cagnn/                    mô hình tạm: weights.pt, maps.json, info.json
-│   └── st_gugen/                 [THÊM] tạo thư mục này khi có ST-GUGEN
+│   ├── st_gugen/                 weights.pt (tải riêng, mục 1), do_thi.pt, maps.json, info.json
+│   └── cagnn/                    mô hình tạm: weights.pt, maps.json, info.json
 │
 ├── du_lieu/                      sinh tự động, không sửa tay
-│   ├── dia_diem.parquet          18.270 địa điểm: tên, nhóm, toạ độ, còn mở cửa
+│   ├── dia_diem.parquet          17.819 địa điểm: tên, nhóm, toạ độ, còn mở cửa
 │   ├── lich_su.parquet           lịch sử ghé trước lúc bắt đầu tập kiểm thử
 │   ├── di_tiep.parquet           từ điểm A có bao nhiêu khách đi tiếp tới B
-│   ├── mau_kiem_thu.parquet      5.109 chuỗi kiểm thử để chấm lại
+│   ├── mau_kiem_thu.parquet      5.648 chuỗi kiểm thử để chấm lại
 │   ├── dap_an.parquet            điểm cuối của 40 khách mẫu, đã giấu khỏi tệp mẫu
 │   ├── khach_mau_40.csv          tệp nạp trên lớp
 │   ├── khach_mau_co_loi.csv      tệp cố ý có lỗi để thử bước kiểm tra
@@ -76,8 +86,8 @@ demo/
 | Phần | Ai đưa | Đưa cái gì | Bỏ vào đâu | Có rồi thì hiện ở |
 |---|---|---|---|---|
 | **A** | người chạy baseline | 7 con số cho mỗi mô hình | `tep_mo_hinh/metrics.csv` | Độ tin cậy mô hình |
-| **B** | người làm ST-GUGEN | 3 tệp và code mô hình | `tep_mo_hinh/st_gugen/`, `mo_hinh/cong.py` | Gợi ý điểm đến, nút Chấm lại |
-| **C** | người xử lý dữ liệu | 3 tệp parquet, **chỉ khi** bộ huấn luyện đổi | chạy `mo_hinh/chuan_bi_du_lieu.py` | Gợi ý điểm đến |
+| **B** | người làm ST-GUGEN | **đã nối**. Đổi checkpoint thì chạy `mo_hinh/xuat_st_gugen.py` | `tep_mo_hinh/st_gugen/` | Gợi ý điểm đến, nút Chấm lại |
+| **C** | người xử lý dữ liệu | **đã làm**. Chỉ làm lại khi bộ huấn luyện đổi | chạy `mo_hinh/chuan_bi_du_lieu_st_gugen.py` | Gợi ý điểm đến |
 | **D** | người làm dashboard | 3 bảng bán hàng | `data.py` | Sales, Travel Consultant, Sales Manager |
 
 Bốn phần độc lập, làm phần nào trước cũng được. Chưa nối thì app vẫn chạy và để trống chỗ đó.
@@ -107,72 +117,58 @@ GUGEN,TMC 2024,,,,,,,
 
 ### B. ST-GUGEN
 
-Tạo thư mục `tep_mo_hinh/st_gugen/` rồi bỏ vào 3 tệp:
+Đã nối. Checkpoint đang dùng là `ST-GUGEN_a0.4_gd2_seed44`, huấn luyện lại theo đúng cấu hình bản tốt nhất của nhóm
+(giai đoạn 2: học trên train + val, α = 0,4, seed 44, 6 epoch, batch 256) và đo trên 5.648 mẫu của tập test:
 
-| Tệp | Bên trong | Lưu ý |
+| | MRR | ACC@5 | ACC@10 | ACC@20 |
+|---|---|---|---|---|
+| bản trong demo | 0,0101 | 0,0103 | 0,0198 | 0,0338 |
+| bản trong báo cáo của nhóm | 0,0104 | 0,0115 | 0,0200 | 0,0347 |
+
+Hai bản cùng dữ liệu, cùng code, chỉ lệch do GPU tính không hoàn toàn tất định. `metrics.csv` ghi số của bản trong demo để nút Chấm lại khớp.
+
+`tep_mo_hinh/st_gugen/` có 4 tệp, đều do `mo_hinh/xuat_st_gugen.py` tạo ra:
+
+| Tệp | Bên trong | Trong git |
 |---|---|---|
-| `weights.pt` | `torch.save(model.state_dict(), ...)` | vòng tốt nhất trên tập validation, không phải vòng cuối |
-| `maps.json` | `{"user_ids": [...], "poi_ids": [...]}` | vị trí trong danh sách chính là số thứ tự embedding. Thiếu tệp này thì không biết số nào là điểm nào |
-| `info.json` | xem mẫu dưới | số trong `test` phải trùng với `metrics.csv` |
+| `weights.pt` | tham số mô hình (state_dict), 224 MB | không, tải ở Release (mục 1) |
+| `do_thi.pt` | đồ thị toàn cục, đồ thị từng khách, tần suất ghé, chỉ gồm tensor nên app không cần `torch_geometric` | có |
+| `maps.json` | mã điểm và mã khách Yelp theo số thứ tự của mô hình | có |
+| `info.json` | cấu hình, seed, epoch, dấu vân tay dữ liệu, độ đo trên tập test | có |
 
-```json
-{"config": {"...": "tham số để dựng lại mô hình"}, "seed": 1, "epoch": 42,
- "test": {"n": 5109, "ACC@5": 0.0, "ACC@10": 0.0, "ACC@20": 0.0, "MAP@5": 0.0, "MAP@10": 0.0, "MAP@20": 0.0, "MRR": 0.0}}
+Đổi sang checkpoint khác, ví dụ bản gốc của nhóm, thì đứng ở `demo/` và chạy bằng môi trường của `models/`
+(cần `torch_geometric`, và đã chạy `prepare_data.py` để có `models/processed/`):
+
+```bash
+..\models\.venv\Scripts\python.exe mo_hinh\xuat_st_gugen.py duong_dan\ST-GUGEN_a0.4_gd2_seed44.model.pt
 ```
 
-Lấy `maps.json` ở đâu: ngay chỗ code đổi mã sang số. Với `pd.factorize` thì giữ lại giá trị thứ hai mà nó trả về.
+Script dừng lại nếu `models/processed/` dựng từ dữ liệu khác với dữ liệu đã huấn luyện checkpoint (so dấu vân tay `nguon`). Xuất xong thì:
 
-```python
-u_codes, user_ids = pd.factorize(df["user"])
-p_codes, poi_ids = pd.factorize(df["poi"])
-json.dump({"user_ids": list(user_ids), "poi_ids": list(poi_ids)}, open("maps.json", "w"))
-```
-
-Sau đó chép code mô hình vào `mo_hinh/st_gugen/` và viết phần thân lớp `STGUGEN` trong `mo_hinh/cong.py`, theo mẫu `CAGNN_` ngay phía trên nó:
-
-```python
-class STGUGEN:
-    ten, tam_thoi = "ST-GUGEN", False
-
-    def __init__(self, thu_muc):
-        self.info = ...       # đọc info.json
-        self.poi_ids = ...    # np.array(maps["poi_ids"])
-        self.so_diem = ...    # {mã điểm: số thứ tự}
-        self.so_khach = ...   # {mã khách: số thứ tự}
-        # dựng mô hình, nạp weights.pt, gọi eval()
-        # hai đồ thị toàn cục không phụ thuộc khách, tính một lần ở đây rồi giữ lại cho nhanh
-
-    def du_doan(self, chuoi):
-        # chuoi: danh sách khách, mỗi khách là một dict:
-        #   user_id  "M70ofl616OAi8a7Q9pf-yw"
-        #   poi      ["TGfPJHImEq6AQL9a1laxlg", ...]     các điểm vừa ghé, theo thứ tự
-        #   gio      [12, 13, ...]                       giờ ghé, 0 tới 23
-        #   ngay     [Timestamp, ...]                    thời điểm ghé
-        #   cam_xuc  [1, 0, ...]                         1 thích, 0 không thích
-        # trả về ma trận xác suất [số khách, số điểm], mỗi dòng cộng lại bằng 1
-        ...
-```
-
-Lúc bấm **Chấm lại**, chuỗi lấy từ `du_lieu/mau_kiem_thu.parquet`, hiện chỉ có `user_id, poi, gio`. Nếu ST-GUGEN cần thêm `ngay`, `cam_xuc` thì bổ sung hai cột đó vào tệp.
+1. chép khối `test` trong `info.json` sang dòng ST-GUGEN của `metrics.csv`;
+2. đưa `weights.pt` mới lên một Release mới, rồi sửa link ở mục 1 và hằng `TAI_ST_GUGEN` trong `mo_hinh/cong.py`.
 
 Có `weights.pt` là app tự chuyển sang ST-GUGEN: nhãn cam "Mô hình tạm" mất đi, phần đối chiếu với điểm khách đi thật và nút Chấm lại tự mở.
 
 ### C. Dữ liệu của trang Gợi ý
 
-Chỉ làm lại khi bộ huấn luyện khác bộ PA đang dùng. Cần 3 tệp:
+`du_lieu/` hiện dựng từ bộ Yelp-PA-Processed, đúng bộ ST-GUGEN đã học. Chỉ làm lại khi bộ huấn luyện đổi. Cần 4 đầu vào
+(đường dẫn tính từ `demo/`, các tệp này không có trên GitHub, xem `data/README.md` ở thư mục gốc):
 
-| Tệp | Cột bắt buộc | Đang nằm ở |
+| Đầu vào | Cột bắt buộc | Đang nằm ở |
 |---|---|---|
-| lượt ghé | `sequence_id, user_id, business_id, date, sentiment` (0 hoặc 1) | `ds317/data/final-sentiment/checkins.parquet` |
-| địa điểm của khu vực | `business_id, categories, longitude, latitude` | `ds317/data/final/PA/poi.parquet` |
-| bộ gốc Yelp | `business_id, name, city, is_open` | `ds317/archive/business.parquet` |
+| bộ dữ liệu đã chia | thư mục có `train/`, `val/`, `test/checkins.parquet` | `../models/data/Yelp-PA-Processed` |
+| cảm xúc từng lượt ghé | `user_id, business_id, date, sentiment` (0 hoặc 1) | `../data/demo/demo_data.parquet` |
+| địa điểm của khu vực | `business_id, categories, longitude, latitude` | `../data/processed/final/PA/poi.parquet` |
+| bộ gốc Yelp | `business_id, name, city, is_open` | `../data/processed/parquet/business.parquet` |
 
 ```bash
-python mo_hinh/chuan_bi_du_lieu.py checkins.parquet poi.parquet business.parquet
+python mo_hinh/chuan_bi_du_lieu_st_gugen.py ../models/data/Yelp-PA-Processed ../data/demo/demo_data.parquet ../data/processed/final/PA/poi.parquet ../data/processed/parquet/business.parquet
 ```
 
-Lệnh này lọc chuỗi từ 3 điểm, khách từ 4 chuỗi, chia 80/10/10 theo thời gian của từng khách rồi ghi lại toàn bộ `du_lieu/`.
-Tập kiểm thử ở đây phải **trùng** với tập mà ST-GUGEN và các baseline đã đo, không thì số chấm lại sẽ lệch. `kiem_tra.py` có kiểm chỗ này.
+Lệnh này không chia lại mà dùng nguyên train/val/test của bộ dữ liệu, nên tập kiểm thử **trùng** với tập ST-GUGEN đã đo.
+Seed cố định, chạy lại ra đúng `du_lieu/` cũ. `kiem_tra.py` có kiểm chỗ khớp này.
+`mo_hinh/chuan_bi_du_lieu.py` là bản cũ, tự lọc và chia lại cho CAGNN, không dùng cùng ST-GUGEN được.
 
 Tệp người dùng tự tải lên trong app chỉ cần `user_id, business_id, date`, có thêm `sentiment` thì lý do đầy đủ hơn.
 
@@ -238,11 +234,11 @@ Cả lượt dưới 3 phút. Bốn phần cô bắt buộc nằm ở bước 2 
 | Chấm lại báo Lệch | thường do `metrics.csv` và mô hình không cùng một lần huấn luyện. Chạy `kiem_tra.py` trước giờ lên lớp để tránh |
 | App treo | bấm F5. Vẫn không được thì chuyển sang video |
 
-> Khi chưa có ST-GUGEN thì bước 5 đang khoá và bảng để trống. Đừng đem kết quả của mô hình tạm đi báo cáo.
+> Thiếu `weights.pt` thì app chạy mô hình tạm và bước 5 bị khoá. Đừng đem kết quả của mô hình tạm đi báo cáo.
 
 ## 5. Quy ước
 
-- Seed: huấn luyện 1, tạo dữ liệu mẫu 2026. 40 khách mẫu lấy ngẫu nhiên, không chọn theo kết quả.
+- Seed: huấn luyện ST-GUGEN 44, tạo dữ liệu mẫu 2026. 40 khách mẫu lấy ngẫu nhiên, không chọn theo kết quả.
 - Lịch sử dùng để viết lý do chỉ lấy tới trước lúc bắt đầu tập kiểm thử, nên không lộ đáp án.
 - Lý do gợi ý đếm từ dữ liệu, không phải mô hình tự giải thích.
 - Mã khách của Yelp không hiện lên màn hình, app chỉ hiện dạng "Khách 0190".

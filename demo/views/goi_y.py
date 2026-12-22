@@ -4,11 +4,12 @@ import numpy as np, pandas as pd
 import streamlit as st
 import theme as T
 from mo_hinh import dien_giai as D
-from mo_hinh.cong import nap_mo_hinh
+from mo_hinh.cong import TAI_ST_GUGEN, nap_mo_hinh, thieu_weights_st_gugen
 from mo_hinh.tien_xu_ly import tien_xu_ly, vn
 
 MAU = {"40 khách kiểm thử": "khach_mau_40.csv", "Tệp có lỗi": "khach_mau_co_loi.csv"}
 CAO = 500          # chiều cao vùng cuộn của danh sách và phần gợi ý
+TOI_DA = 100       # danh sách chỉ vẽ bấy nhiêu khách đầu, vẽ hàng nghìn thẻ làm trình duyệt treo. Tải csv vẫn đủ
 
 
 @st.cache_resource(show_spinner="Đang nạp mô hình...")
@@ -31,6 +32,9 @@ def dau_trang(tieu_de, phu, mh):
     if mh.tam_thoi:
         b.markdown("<div style='text-align:right'><span class='chip alert'>Mô hình tạm, chờ bản chính thức</span></div>",
                    unsafe_allow_html=True)
+        if thieu_weights_st_gugen():
+            st.info(f"Chưa có trọng số ST-GUGEN nên app đang chạy mô hình tạm. Tải [weights.pt]({TAI_ST_GUGEN}) (224 MB), "
+                    "bỏ vào `demo/tep_mo_hinh/st_gugen/`, rồi tắt app và chạy lại.")
 
 
 def _nhap_tay(mh, dl):
@@ -138,10 +142,12 @@ def render():
 
     # diễn giải cho cả danh sách mất gần 1 giây, nên chỉ tính lại khi đổi số gợi ý, đổi bộ lọc hoặc chạy lại mô hình
     if ss.get("dg_cho") != (ss.lan, k, loc):
-        ss.dg = [D.goi_y(kq["xs"][i], c, kq["bang"], mh, dl, k, loc) for i, c in enumerate(kq["chuoi"])]
+        with st.spinner(f"Đang viết lý do gợi ý cho {vn(len(kq['chuoi']))} khách..."):
+            ss.dg = [D.goi_y(kq["xs"][i], c, kq["bang"], mh, dl, k, loc) for i, c in enumerate(kq["chuoi"])]
         ss.dg_cho = (ss.lan, k, loc)
     ds = D.xep_uu_tien(ss.dg, n_goi)
-    if ss.get("khach_chon") not in {x["user_id"] for x in ds}:
+    hien = ds[:TOI_DA]
+    if ss.get("khach_chon") not in {x["user_id"] for x in hien}:
         ss.khach_chon = ds[0]["user_id"]
     x = next(d for d in ds if d["user_id"] == ss.khach_chon)
     nut_tai.download_button("Tải csv", _xuat(ds, mh), "khach_nen_goi.csv", "text/csv", width="stretch")
@@ -155,9 +161,12 @@ def render():
            if hang else "") + "</div>", unsafe_allow_html=True)
 
     with trai:
+        if len(ds) > len(hien):
+            st.markdown(f"<div class='nhan'>Đang hiện {len(hien)} khách ưu tiên nhất trên {vn(len(ds))} khách. "
+                        "Bấm Tải csv để xem đủ danh sách.</div>", unsafe_allow_html=True)
         with st.container(height=CAO - 80, border=False):
             nhom = None
-            for d in ds:
+            for d in hien:
                 if d["viec"] != nhom:
                     nhom = d["viec"]
                     st.markdown(f"<div class='nhom'><span class='chip {d['mau']}'>{nhom}</span>"

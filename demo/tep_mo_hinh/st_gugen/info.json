@@ -1,0 +1,57 @@
+{
+ "model": "ST-GUGEN",
+ "checkpoint": "ST-GUGEN_a0.4_gd2_seed44.model.pt",
+ "seed": 44,
+ "epoch": 6,
+ "nguon": "28195274cf6cbbadde41e4d9fe2ba18f",
+ "config": {
+  "data": "Yelp-PA-Processed",
+  "stage": 2,
+  "alpha": 0.4,
+  "hyper": {
+   "d_user": 150,
+   "d_poi": 100,
+   "d_cat": 200,
+   "d_lat": 100,
+   "d_lon": 100,
+   "d_hour": 24,
+   "d_week": 7,
+   "layers_g": 5,
+   "layers_d": 4,
+   "layers_u": 3,
+   "channel": 128,
+   "gru_layers": 2,
+   "gru_hidden": 128,
+   "tran_layers": 3,
+   "tran_ffn": 1024,
+   "tran_heads": 4,
+   "neighbors": 20,
+   "d_model": 1024,
+   "dropout": 0.5,
+   "lr": 0.001,
+   "lr_step": 10,
+   "lr_gamma": 0.5,
+   "batch_size": 256,
+   "epochs": 100,
+   "patience": 10
+  },
+  "sizes": {
+   "poi": 17819,
+   "user": 4033,
+   "cat": 341,
+   "lat": 1001,
+   "lon": 1001,
+   "user_nodes": 1169
+  }
+ },
+ "test": {
+  "n": 5648,
+  "ACC@5": 0.010269121813031162,
+  "ACC@10": 0.019830028328611898,
+  "ACC@20": 0.03381728045325779,
+  "MAP@5": 0.0054444050991501415,
+  "MAP@10": 0.006685187058770628,
+  "MAP@20": 0.007622017542561213,
+  "MRR": 0.010135495957962821
+ }
+}

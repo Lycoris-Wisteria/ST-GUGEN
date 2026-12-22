@@ -5,6 +5,9 @@
 !/data/**/*.ipynb
 !/data/README.md
 
+# Trọng số ST-GUGEN của demo (224 MB, quá giới hạn 100 MB của GitHub): tải ở GitHub Release, xem demo/README.md
+/demo/tep_mo_hinh/st_gugen/weights.pt
+
 # Môi trường, file tạm
 .venv/
 __pycache__/

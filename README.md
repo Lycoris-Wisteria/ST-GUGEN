@@ -85,7 +85,7 @@ Mỗi phần có môi trường riêng, vì phiên bản thư viện khác nhau:
 |---|---|---|
 | Dữ liệu, EDA, gán nhãn | 3.11 trở lên (nhóm chạy 3.14) | `pip install -r requirements.txt` |
 | `models/` | 3.11, GPU NVIDIA | `pip install -r models/requirements.txt` |
-| `demo/` | 3.10 tới 3.13, không cần GPU | `pip install -r demo/requirements.txt` |
+| `demo/` | 3.10 tới 3.13, không cần GPU | `python -X utf8 -m pip install -r demo/requirements.txt` |
 
 Cài cho phần dữ liệu, chạy ở thư mục gốc của repo:
 
@@ -203,10 +203,13 @@ python run_experiments.py --model basics
 
 ```bash
 cd demo
-pip install -r requirements.txt
+python -X utf8 -m pip install -r requirements.txt
+curl.exe -L -o tep_mo_hinh/st_gugen/weights.pt https://github.com/Lycoris-Wisteria/ST-GUGEN/releases/download/st-gugen-weights-v1/weights.pt
 python kiem_tra.py
 streamlit run app.py
 ```
+
+Demo không cần tải thư mục `data/` hay chạy các bước trước: mọi thứ app cần đã có trong `demo/`, trừ trọng số ST-GUGEN (224 MB, quá giới hạn của GitHub) nên phải tải từ [Release st-gugen-weights-v1](https://github.com/Lycoris-Wisteria/ST-GUGEN/releases/tag/st-gugen-weights-v1) bằng dòng `curl.exe` ở trên (Mac, Linux bỏ đuôi `.exe`).
 
 App mở ở `http://localhost:8501`. Cách nối kết quả model vào app và kịch bản demo: [demo/README.md](demo/README.md).
 
