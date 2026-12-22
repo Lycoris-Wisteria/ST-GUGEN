@@ -1,0 +1,20 @@
+2026-12-22 18:33:48 ===== Foursqure-NYC | RNN_gd2_seed42 =====
+2026-12-22 18:33:48 Môi trường: {"python": "3.10.12", "he_dieu_hanh": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35", "torch": "2.14.1+cu126", "numpy": "2.2.6", "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU", "driver": "560.94", "cuda": "12.6"}
+2026-12-22 18:33:48 Cấu hình: {"data": "Foursqure-NYC", "model": "RNN", "alpha": null, "stage": 2, "seed": 42, "epochs": 14, "max_steps": 0, "hyper": {"embed_size_user": 150, "embed_size_poi": 100, "embed_size_cat": 200, "embed_size_hour": 24, "embed_size_week": 7, "hid_dim": 128, "rnn_layers": 2, "dropout": 0.5, "batch_size": 32, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "weight_decay": 0, "epochs": 100, "patience": 10}, "n_train": 14937, "n_eval": 1821, "nguon": "14b85b33eb76b6471857bb7d24fd61da"}
+2026-12-22 18:33:48 Số tham số: 1,409,829
+2026-12-22 18:33:49 epoch 1: loss 7.0707  lr 0.001    (1.1 giây)
+2026-12-22 18:33:50 epoch 2: loss 5.0795  lr 0.001    (1.1 giây)
+2026-12-22 18:33:52 epoch 3: loss 4.3191  lr 0.001    (1.2 giây)
+2026-12-22 18:33:53 epoch 4: loss 3.9334  lr 0.001    (1.1 giây)
+2026-12-22 18:33:54 epoch 5: loss 3.6762  lr 0.001    (1.1 giây)
+2026-12-22 18:33:55 epoch 6: loss 3.4921  lr 0.001    (1.1 giây)
+2026-12-22 18:33:56 epoch 7: loss 3.3430  lr 0.001    (1.1 giây)
+2026-12-22 18:33:57 epoch 8: loss 3.2170  lr 0.001    (1.1 giây)
+2026-12-22 18:33:58 epoch 9: loss 3.1154  lr 0.001    (1.1 giây)
+2026-12-22 18:34:00 epoch 10: loss 3.0268  lr 0.001    (1.2 giây)
+2026-12-22 18:34:01 epoch 11: loss 2.8565  lr 0.0005    (1.1 giây)
+2026-12-22 18:34:02 epoch 12: loss 2.7957  lr 0.0005    (1.1 giây)
+2026-12-22 18:34:03 epoch 13: loss 2.7455  lr 0.0005    (1.1 giây)
+2026-12-22 18:34:04 epoch 14: loss 2.7087  lr 0.0005    (1.2 giây)
+2026-12-22 18:34:04 Đã lưu model ở epoch 14: RNN_gd2_seed42.model.pt
+2026-12-22 18:34:04 KẾT QUẢ TEST: ACC@5 0.5387  ACC@10 0.6266  ACC@20 0.6722  MAP@5 0.3756  MAP@10 0.3875  MAP@20 0.3908  MRR 0.3929  | 0.3 phút

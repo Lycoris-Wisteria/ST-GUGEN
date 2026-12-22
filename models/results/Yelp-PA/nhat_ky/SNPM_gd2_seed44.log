@@ -1,0 +1,14 @@
+2026-12-22 10:51:09 ===== Yelp-PA | SNPM_gd2_seed44 =====
+2026-12-22 10:51:09 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:51:09 Cấu hình: {"data": "Yelp-PA", "model": "SNPM", "alpha": null, "stage": 2, "seed": 44, "epochs": 8, "max_steps": 0, "hyper": {"hidden": 20, "k": 6, "window": 20, "lambda_t": 0.1, "lambda_s": 1000, "l2": 1.5e-06, "lr": 0.01, "milestones": [20, 30, 40, 50], "gamma": 0.2, "batch_size": 200, "epochs": 100, "patience": 10, "kge_steps": 2000, "clusters": 200, "graph_epochs": 30, "graph_lr": 0.002, "graph_seed": 42}, "n_train": 32703, "n_eval": 5704, "nguon": "f931be811e503f486beb6121f79920a2"}
+2026-12-22 10:52:44 Số tham số: 1,200,529
+2026-12-22 10:52:49 epoch 1: loss 9.6735  lr 0.01    (4.4 giây)
+2026-12-22 10:52:53 epoch 2: loss 8.8194  lr 0.01    (4.5 giây)
+2026-12-22 10:52:58 epoch 3: loss 8.3743  lr 0.01    (4.4 giây)
+2026-12-22 10:53:02 epoch 4: loss 8.0425  lr 0.01    (4.5 giây)
+2026-12-22 10:53:07 epoch 5: loss 7.7702  lr 0.01    (4.4 giây)
+2026-12-22 10:53:11 epoch 6: loss 7.5391  lr 0.01    (4.5 giây)
+2026-12-22 10:53:15 epoch 7: loss 7.3380  lr 0.01    (4.3 giây)
+2026-12-22 10:53:20 epoch 8: loss 7.1590  lr 0.01    (4.4 giây)
+2026-12-22 10:53:20 Đã lưu model ở epoch 8: SNPM_gd2_seed44.model.pt
+2026-12-22 10:53:20 KẾT QUẢ TEST: ACC@5 0.0174  ACC@10 0.0270  ACC@20 0.0465  MAP@5 0.0092  MAP@10 0.0104  MAP@20 0.0117  MRR 0.0150  | 2.2 phút

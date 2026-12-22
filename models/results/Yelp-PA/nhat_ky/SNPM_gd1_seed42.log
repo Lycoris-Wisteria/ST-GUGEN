@@ -1,0 +1,25 @@
+2026-12-22 10:42:23 ===== Yelp-PA | SNPM_gd1_seed42 =====
+2026-12-22 10:42:23 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:42:23 Cấu hình: {"data": "Yelp-PA", "model": "SNPM", "alpha": null, "stage": 1, "seed": 42, "epochs": null, "max_steps": 0, "hyper": {"hidden": 20, "k": 6, "window": 20, "lambda_t": 0.1, "lambda_s": 1000, "l2": 1.5e-06, "lr": 0.01, "milestones": [20, 30, 40, 50], "gamma": 0.2, "batch_size": 200, "epochs": 100, "patience": 10, "kge_steps": 2000, "clusters": 200, "graph_epochs": 30, "graph_lr": 0.002, "graph_seed": 42}, "n_train": 29377, "n_eval": 3326, "nguon": "f931be811e503f486beb6121f79920a2"}
+2026-12-22 10:43:32 Số tham số: 1,200,529
+2026-12-22 10:43:42 epoch 1: loss 9.7047  lr 0.01  ACC@5 0.0054  ACC@10 0.0114  ACC@20 0.0229  MAP@5 0.0028  MAP@10 0.0035  MAP@20 0.0043  MRR 0.0068  (10.1 giây)
+2026-12-22 10:43:53 epoch 2: loss 8.8022  lr 0.01  ACC@5 0.0084  ACC@10 0.0150  ACC@20 0.0289  MAP@5 0.0043  MAP@10 0.0051  MAP@20 0.0060  MRR 0.0087  (11.1 giây)
+2026-12-22 10:44:04 epoch 3: loss 8.3464  lr 0.01  ACC@5 0.0108  ACC@10 0.0168  ACC@20 0.0334  MAP@5 0.0052  MAP@10 0.0060  MAP@20 0.0071  MRR 0.0099  (11.4 giây)
+2026-12-22 10:44:11 epoch 4: loss 7.9989  lr 0.01  ACC@5 0.0120  ACC@10 0.0207  ACC@20 0.0346  MAP@5 0.0061  MAP@10 0.0073  MAP@20 0.0082  MRR 0.0112  (6.6 giây)
+2026-12-22 10:44:17 epoch 5: loss 7.7136  lr 0.01  ACC@5 0.0147  ACC@10 0.0241  ACC@20 0.0388  MAP@5 0.0069  MAP@10 0.0082  MAP@20 0.0092  MRR 0.0121  (6.7 giây)
+2026-12-22 10:44:24 epoch 6: loss 7.4735  lr 0.01  ACC@5 0.0153  ACC@10 0.0262  ACC@20 0.0418  MAP@5 0.0070  MAP@10 0.0084  MAP@20 0.0094  MRR 0.0123  (6.7 giây)
+2026-12-22 10:44:35 epoch 7: loss 7.2773  lr 0.01  ACC@5 0.0153  ACC@10 0.0250  ACC@20 0.0430  MAP@5 0.0070  MAP@10 0.0082  MAP@20 0.0094  MRR 0.0123  (10.5 giây)
+2026-12-22 10:44:45 epoch 8: loss 7.0957  lr 0.01  ACC@5 0.0150  ACC@10 0.0271  ACC@20 0.0427  MAP@5 0.0084  MAP@10 0.0101  MAP@20 0.0111  MRR 0.0140  (10.3 giây)
+2026-12-22 10:44:56 epoch 9: loss 6.9306  lr 0.01  ACC@5 0.0144  ACC@10 0.0253  ACC@20 0.0394  MAP@5 0.0076  MAP@10 0.0091  MAP@20 0.0101  MRR 0.0132  (10.9 giây)
+2026-12-22 10:45:06 epoch 10: loss 6.7978  lr 0.01  ACC@5 0.0168  ACC@10 0.0256  ACC@20 0.0430  MAP@5 0.0076  MAP@10 0.0087  MAP@20 0.0099  MRR 0.0128  (10.5 giây)
+2026-12-22 10:45:17 epoch 11: loss 6.6640  lr 0.01  ACC@5 0.0147  ACC@10 0.0268  ACC@20 0.0424  MAP@5 0.0076  MAP@10 0.0091  MAP@20 0.0101  MRR 0.0132  (10.5 giây)
+2026-12-22 10:45:27 epoch 12: loss 6.5484  lr 0.01  ACC@5 0.0150  ACC@10 0.0256  ACC@20 0.0430  MAP@5 0.0077  MAP@10 0.0091  MAP@20 0.0102  MRR 0.0131  (10.4 giây)
+2026-12-22 10:45:38 epoch 13: loss 6.4463  lr 0.01  ACC@5 0.0156  ACC@10 0.0253  ACC@20 0.0397  MAP@5 0.0080  MAP@10 0.0092  MAP@20 0.0102  MRR 0.0132  (10.3 giây)
+2026-12-22 10:45:48 epoch 14: loss 6.3526  lr 0.01  ACC@5 0.0147  ACC@10 0.0216  ACC@20 0.0367  MAP@5 0.0082  MAP@10 0.0091  MAP@20 0.0101  MRR 0.0133  (10.5 giây)
+2026-12-22 10:45:59 epoch 15: loss 6.2679  lr 0.01  ACC@5 0.0135  ACC@10 0.0225  ACC@20 0.0361  MAP@5 0.0065  MAP@10 0.0077  MAP@20 0.0086  MRR 0.0119  (10.4 giây)
+2026-12-22 10:46:09 epoch 16: loss 6.1879  lr 0.01  ACC@5 0.0132  ACC@10 0.0225  ACC@20 0.0400  MAP@5 0.0072  MAP@10 0.0084  MAP@20 0.0095  MRR 0.0127  (10.6 giây)
+2026-12-22 10:46:20 epoch 17: loss 6.1190  lr 0.01  ACC@5 0.0117  ACC@10 0.0235  ACC@20 0.0382  MAP@5 0.0059  MAP@10 0.0074  MAP@20 0.0084  MRR 0.0115  (10.5 giây)
+2026-12-22 10:46:30 epoch 18: loss 6.0443  lr 0.01  ACC@5 0.0111  ACC@10 0.0222  ACC@20 0.0400  MAP@5 0.0057  MAP@10 0.0071  MAP@20 0.0083  MRR 0.0114  (10.5 giây)
+2026-12-22 10:46:30 Dừng sớm: MRR val không tăng trong 10 epoch
+2026-12-22 10:46:30 Đã lưu model ở epoch 8: SNPM_gd1_seed42.model.pt
+2026-12-22 10:46:30 KẾT QUẢ val (epoch 8): ACC@5 0.0150  ACC@10 0.0271  ACC@20 0.0427  MAP@5 0.0084  MAP@10 0.0101  MAP@20 0.0111  MRR 0.0140  | 4.1 phút

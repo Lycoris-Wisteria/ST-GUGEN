@@ -1,0 +1,11 @@
+﻿A,B,MRR A - B,khoang_tin_cay_95,ket_luan
+GUGEN+S,GUGEN,-0.0000,"[-0.0008, +0.0007]",chưa phân biệt được
+ST-GUGEN (α=0.1),GUGEN,-0.0000,"[-0.0008, +0.0009]",chưa phân biệt được
+ST-GUGEN (α=0.1),GUGEN+S,+0.0000,"[-0.0003, +0.0005]",chưa phân biệt được
+ST-GUGEN (α=0.1),AGRAN,-0.0061,"[-0.0079, -0.0043]",thấp hơn
+ST-GUGEN (α=0.1),GETNext,-0.0022,"[-0.0050, +0.0005]",chưa phân biệt được
+ST-GUGEN (α=0.1),HGARN,-0.0001,"[-0.0018, +0.0016]",chưa phân biệt được
+ST-GUGEN (α=0.1),SNPM,-0.0054,"[-0.0074, -0.0034]",thấp hơn
+ST-GUGEN (α=0.1),RNN,-0.0009,"[-0.0026, +0.0008]",chưa phân biệt được
+ST-GUGEN (α=0.1),LSTM,-0.0017,"[-0.0038, +0.0004]",chưa phân biệt được
+ST-GUGEN (α=0.1),GRU,-0.0011,"[-0.0031, +0.0009]",chưa phân biệt được

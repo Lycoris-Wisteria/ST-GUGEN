@@ -1,0 +1,39 @@
+{
+  "_ghi_chu": [
+    "Cấu hình chung cho baseline_rnn.py, baseline_lstm.py, baseline_gru.py. Khóa bắt đầu bằng _ là ghi chú, bị bỏ qua.",
+    "Tham số dòng lệnh ghi đè file này, ví dụ: python baseline_gru.py --epochs 5 --seeds 1. Ý nghĩa từng khóa: python baseline_gru.py -h",
+    "root và out_dir tính từ thư mục đang đứng khi chạy lệnh (giống ST-GUGEN đọc ./processed).",
+    "poi_len, user_len, cat_len = null thì tự lấy id lớn nhất trong dữ liệu; nên đặt đúng bằng giá trị đã truyền cho ST-GUGEN để cùng số lớp xếp hạng.",
+    "seeds: S3 = [1, 2, 3] theo Kịch bản thực nghiệm; đổi thành [1, 2, 3, 4, 5] (S5) khi đủ tài nguyên. Chạy ST-GUGEN với cùng các seed này.",
+    "ks: ST-GUGEN báo cáo K = 5, 10, 20; thêm K = 1 để có ACC@1."
+  ],
+
+  "data_name": "Yelp",
+  "root": "./processed",
+  "poi_len": null,
+  "user_len": null,
+  "cat_len": null,
+
+  "embed_size_user": 150,
+  "embed_size_poi": 100,
+  "embed_size_cat": 200,
+  "embed_size_hour": 24,
+  "embed_size_week": 7,
+  "hid_dim": 128,
+  "rnn_layers": 2,
+  "dropout": 0.5,
+
+  "epochs": 100,
+  "batch_size": 32,
+  "lr": 0.001,
+  "lr_step": 10,
+  "lr_gamma": 0.5,
+  "weight_decay": 0,
+  "clip": 0,
+  "patience": 0,
+
+  "ks": [1, 5, 10, 20],
+  "seeds": [1, 2, 3],
+  "gpu_num": 0,
+  "out_dir": "."
+}

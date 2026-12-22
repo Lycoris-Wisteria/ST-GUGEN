@@ -1,0 +1,28 @@
+2026-12-22 18:42:29 ===== Foursqure-NYC | GRU_gd2_seed43 =====
+2026-12-22 18:42:29 Môi trường: {"python": "3.10.12", "he_dieu_hanh": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35", "torch": "2.14.1+cu126", "numpy": "2.2.6", "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU", "driver": "560.94", "cuda": "12.6"}
+2026-12-22 18:42:29 Cấu hình: {"data": "Foursqure-NYC", "model": "GRU", "alpha": null, "stage": 2, "seed": 43, "epochs": 22, "max_steps": 0, "hyper": {"embed_size_user": 150, "embed_size_poi": 100, "embed_size_cat": 200, "embed_size_hour": 24, "embed_size_week": 7, "hid_dim": 128, "rnn_layers": 2, "dropout": 0.5, "batch_size": 32, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "weight_decay": 0, "epochs": 100, "patience": 10}, "n_train": 14937, "n_eval": 1821, "nguon": "14b85b33eb76b6471857bb7d24fd61da"}
+2026-12-22 18:42:29 Số tham số: 1,632,293
+2026-12-22 18:42:30 epoch 1: loss 6.9353  lr 0.001    (1.2 giây)
+2026-12-22 18:42:31 epoch 2: loss 4.9548  lr 0.001    (1.2 giây)
+2026-12-22 18:42:33 epoch 3: loss 4.2446  lr 0.001    (1.2 giây)
+2026-12-22 18:42:34 epoch 4: loss 3.8768  lr 0.001    (1.3 giây)
+2026-12-22 18:42:35 epoch 5: loss 3.6230  lr 0.001    (1.2 giây)
+2026-12-22 18:42:36 epoch 6: loss 3.4314  lr 0.001    (1.2 giây)
+2026-12-22 18:42:37 epoch 7: loss 3.2816  lr 0.001    (1.2 giây)
+2026-12-22 18:42:39 epoch 8: loss 3.1602  lr 0.001    (1.3 giây)
+2026-12-22 18:42:40 epoch 9: loss 3.0546  lr 0.001    (1.4 giây)
+2026-12-22 18:42:41 epoch 10: loss 2.9552  lr 0.001    (1.4 giây)
+2026-12-22 18:42:44 epoch 11: loss 2.7932  lr 0.0005    (2.4 giây)
+2026-12-22 18:42:45 epoch 12: loss 2.7293  lr 0.0005    (1.4 giây)
+2026-12-22 18:42:47 epoch 13: loss 2.6785  lr 0.0005    (1.4 giây)
+2026-12-22 18:42:48 epoch 14: loss 2.6280  lr 0.0005    (1.4 giây)
+2026-12-22 18:42:49 epoch 15: loss 2.5969  lr 0.0005    (1.3 giây)
+2026-12-22 18:42:51 epoch 16: loss 2.5530  lr 0.0005    (1.4 giây)
+2026-12-22 18:42:52 epoch 17: loss 2.5204  lr 0.0005    (1.3 giây)
+2026-12-22 18:42:53 epoch 18: loss 2.4901  lr 0.0005    (1.3 giây)
+2026-12-22 18:42:55 epoch 19: loss 2.4545  lr 0.0005    (1.3 giây)
+2026-12-22 18:42:56 epoch 20: loss 2.4299  lr 0.0005    (1.3 giây)
+2026-12-22 18:42:57 epoch 21: loss 2.3490  lr 0.00025    (1.3 giây)
+2026-12-22 18:42:59 epoch 22: loss 2.3257  lr 0.00025    (1.3 giây)
+2026-12-22 18:42:59 Đã lưu model ở epoch 22: GRU_gd2_seed43.model.pt
+2026-12-22 18:42:59 KẾT QUẢ TEST: ACC@5 0.5442  ACC@10 0.6277  ACC@20 0.6766  MAP@5 0.3820  MAP@10 0.3933  MAP@20 0.3967  MRR 0.3988  | 0.5 phút

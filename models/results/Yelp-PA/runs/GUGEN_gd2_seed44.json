@@ -1,0 +1,121 @@
+{
+ "setup": {
+  "data": "Yelp-PA",
+  "model": "GUGEN",
+  "alpha": null,
+  "stage": 2,
+  "seed": 44,
+  "epochs": 9,
+  "max_steps": 0,
+  "hyper": {
+   "d_user": 150,
+   "d_poi": 100,
+   "d_cat": 200,
+   "d_lat": 100,
+   "d_lon": 100,
+   "d_hour": 24,
+   "d_week": 7,
+   "layers_g": 5,
+   "layers_d": 4,
+   "layers_u": 3,
+   "channel": 128,
+   "gru_layers": 2,
+   "gru_hidden": 128,
+   "tran_layers": 3,
+   "tran_ffn": 1024,
+   "tran_heads": 4,
+   "neighbors": 20,
+   "d_model": 1024,
+   "dropout": 0.5,
+   "lr": 0.001,
+   "lr_step": 10,
+   "lr_gamma": 0.5,
+   "batch_size": 256,
+   "epochs": 100,
+   "patience": 10
+  },
+  "n_train": 32703,
+  "n_eval": 5704,
+  "nguon": "f931be811e503f486beb6121f79920a2"
+ },
+ "metrics": {
+  "ACC@5": 0.009467040673211781,
+  "ACC@10": 0.019284712482468443,
+  "ACC@20": 0.030504908835904627,
+  "MAP@5": 0.004397498831229547,
+  "MAP@10": 0.005688085776620139,
+  "MAP@20": 0.00645231558867202,
+  "MRR": 0.0090233283207236
+ },
+ "best_epoch": null,
+ "epochs_run": 9,
+ "phut": 2.57,
+ "gpu_gb": 3.0,
+ "code": "0e8b95a6a8",
+ "moi_truong": {
+  "python": "3.12.16",
+  "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.4.6",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "driver": "595.104.02",
+  "cuda": "12.6"
+ },
+ "xong_luc": "2026-12-22T10:32:21",
+ "history": [
+  {
+   "epoch": 1,
+   "lr": 0.001,
+   "loss": 9.923942565917969,
+   "ms_buoc": 133.4
+  },
+  {
+   "epoch": 2,
+   "lr": 0.001,
+   "loss": 9.08127212524414,
+   "ms_buoc": 131.5
+  },
+  {
+   "epoch": 3,
+   "lr": 0.001,
+   "loss": 8.510917663574219,
+   "ms_buoc": 131.6
+  },
+  {
+   "epoch": 4,
+   "lr": 0.001,
+   "loss": 7.94534969329834,
+   "ms_buoc": 130.2
+  },
+  {
+   "epoch": 5,
+   "lr": 0.001,
+   "loss": 7.414759159088135,
+   "ms_buoc": 124.9
+  },
+  {
+   "epoch": 6,
+   "lr": 0.001,
+   "loss": 6.95888090133667,
+   "ms_buoc": 136.2
+  },
+  {
+   "epoch": 7,
+   "lr": 0.001,
+   "loss": 6.566368103027344,
+   "ms_buoc": 131.9
+  },
+  {
+   "epoch": 8,
+   "lr": 0.001,
+   "loss": 6.235212326049805,
+   "ms_buoc": 133.1
+  },
+  {
+   "epoch": 9,
+   "lr": 0.001,
+   "loss": 5.949937343597412,
+   "ms_buoc": 132.4
+  }
+ ]
+}

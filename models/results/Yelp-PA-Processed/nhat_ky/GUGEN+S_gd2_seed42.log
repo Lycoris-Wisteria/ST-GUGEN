@@ -1,0 +1,12 @@
+2026-12-22 10:53:47 ===== Yelp-PA-Processed | GUGEN+S_gd2_seed42 =====
+2026-12-22 10:53:47 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-5.15.0-190-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:53:47 Cấu hình: {"data": "Yelp-PA-Processed", "model": "GUGEN+S", "alpha": null, "stage": 2, "seed": 42, "epochs": 6, "max_steps": 0, "hyper": {"d_user": 150, "d_poi": 100, "d_cat": 200, "d_lat": 100, "d_lon": 100, "d_hour": 24, "d_week": 7, "layers_g": 5, "layers_d": 4, "layers_u": 3, "channel": 128, "gru_layers": 2, "gru_hidden": 128, "tran_layers": 3, "tran_ffn": 1024, "tran_heads": 4, "neighbors": 20, "d_model": 1024, "dropout": 0.5, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "batch_size": 256, "epochs": 100, "patience": 10}, "n_train": 32421, "n_eval": 5648, "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"}
+2026-12-22 10:53:48 Số tham số: 58,633,304
+2026-12-22 10:54:08 epoch 1: loss 9.8961  lr 0.001    (20.1 giây)
+2026-12-22 10:54:28 epoch 2: loss 9.0263  lr 0.001    (20.2 giây)
+2026-12-22 10:54:48 epoch 3: loss 8.4705  lr 0.001    (20.0 giây)
+2026-12-22 10:55:09 epoch 4: loss 7.9323  lr 0.001    (21.0 giây)
+2026-12-22 10:55:30 epoch 5: loss 7.4386  lr 0.001    (20.6 giây)
+2026-12-22 10:55:50 epoch 6: loss 7.0072  lr 0.001    (20.3 giây)
+2026-12-22 10:55:51 Đã lưu model ở epoch 6: GUGEN+S_gd2_seed42.model.pt
+2026-12-22 10:55:51 KẾT QUẢ TEST: ACC@5 0.0110  ACC@10 0.0193  ACC@20 0.0333  MAP@5 0.0056  MAP@10 0.0067  MAP@20 0.0076  MRR 0.0102  | 2.1 phút

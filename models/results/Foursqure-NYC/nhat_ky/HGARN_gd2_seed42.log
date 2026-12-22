@@ -1,0 +1,20 @@
+2026-12-22 10:53:30 ===== Foursqure-NYC | HGARN_gd2_seed42 =====
+2026-12-22 10:53:30 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:53:30 Cấu hình: {"data": "Foursqure-NYC", "model": "HGARN", "alpha": null, "stage": 2, "seed": 42, "epochs": 14, "max_steps": 0, "hyper": {"u_dim": 20, "l_dim": 200, "th_dim": 20, "tw_dim": 10, "c_dim": 200, "nhid": 16, "num_heads": 2, "gat_outdim": 50, "alpha": 0.2, "rnn_dim": 600, "rnn_layer": 1, "dropout": 0.1, "res_factor": 0.1, "dist": 0.1, "gt_w": 0.8, "lam_l": 1, "lam_c": 1, "lr": 0.0002, "weight_decay": 0.0001, "step_size": 1, "gamma": 0.8, "batch_size": 64, "epochs": 80, "patience": 10, "history": 0}, "n_train": 14937, "n_eval": 1821, "nguon": "14b85b33eb76b6471857bb7d24fd61da"}
+2026-12-22 10:53:30 Số tham số: 13,289,154
+2026-12-22 10:53:40 epoch 1: loss 11.2075  lr 0.0002    (9.3 giây)
+2026-12-22 10:53:49 epoch 2: loss 8.3428  lr 0.00016    (9.4 giây)
+2026-12-22 10:53:59 epoch 3: loss 7.1759  lr 0.00013    (9.7 giây)
+2026-12-22 10:54:08 epoch 4: loss 6.5983  lr 0.0001    (9.3 giây)
+2026-12-22 10:54:18 epoch 5: loss 6.2522  lr 8.2e-05    (9.7 giây)
+2026-12-22 10:54:25 epoch 6: loss 5.9874  lr 6.6e-05    (7.0 giây)
+2026-12-22 10:54:33 epoch 7: loss 5.8033  lr 5.2e-05    (8.7 giây)
+2026-12-22 10:54:43 epoch 8: loss 5.6672  lr 4.2e-05    (9.2 giây)
+2026-12-22 10:54:52 epoch 9: loss 5.5615  lr 3.4e-05    (8.9 giây)
+2026-12-22 10:55:00 epoch 10: loss 5.4694  lr 2.7e-05    (8.6 giây)
+2026-12-22 10:55:09 epoch 11: loss 5.4091  lr 2.1e-05    (8.5 giây)
+2026-12-22 10:55:17 epoch 12: loss 5.3496  lr 1.7e-05    (8.6 giây)
+2026-12-22 10:55:26 epoch 13: loss 5.3024  lr 1.4e-05    (8.4 giây)
+2026-12-22 10:55:34 epoch 14: loss 5.2668  lr 1.1e-05    (9.0 giây)
+2026-12-22 10:55:36 Đã lưu model ở epoch 14: HGARN_gd2_seed42.model.pt
+2026-12-22 10:55:36 KẾT QUẢ TEST: ACC@5 0.5321  ACC@10 0.6129  ACC@20 0.6617  MAP@5 0.3434  MAP@10 0.3544  MAP@20 0.3579  MRR 0.3601  | 2.1 phút

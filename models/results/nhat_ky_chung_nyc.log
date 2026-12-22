@@ -1,0 +1,214 @@
+2026-12-22 09:50:52 ===== --max_steps 3 --set epochs=1 GUGEN.batch_size=256 GUGEN+S.batch_size=256 ST-GUGEN.batch_size=256 --alphas 0.5 --seeds 42 --parallel 2 | 20 việc làm được ngay | 2 tiến trình =====
+2026-12-22 09:50:54 BẮT ĐẦU  Foursqure-NYC | GUGEN_gd1_seed42_thu
+2026-12-22 09:50:57 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.5_gd1_seed42_thu
+2026-12-22 09:50:57 XONG     Foursqure-NYC | GUGEN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0075
+2026-12-22 09:50:57 BẮT ĐẦU  Foursqure-NYC | GUGEN_gd2_seed42_thu
+2026-12-22 09:50:58 XONG     Foursqure-NYC | GUGEN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0110
+2026-12-22 09:50:58 BẮT ĐẦU  Foursqure-NYC | AGRAN_gd1_seed42_thu
+2026-12-22 09:51:00 XONG     Foursqure-NYC | AGRAN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0056
+2026-12-22 09:51:00 BẮT ĐẦU  Foursqure-NYC | AGRAN_gd2_seed42_thu
+2026-12-22 09:51:01 XONG     Foursqure-NYC | AGRAN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0041
+2026-12-22 09:51:01 BẮT ĐẦU  Foursqure-NYC | GETNext_gd1_seed42_thu
+2026-12-22 09:51:01 XONG     Foursqure-NYC | ST-GUGEN_a0.5_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0067
+2026-12-22 09:51:01 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.5_gd2_seed42_thu
+2026-12-22 09:51:01 XONG     Foursqure-NYC | GETNext_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0875
+2026-12-22 09:51:02 BẮT ĐẦU  Foursqure-NYC | GETNext_gd2_seed42_thu
+2026-12-22 09:51:02 XONG     Foursqure-NYC | GETNext_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.1175
+2026-12-22 09:51:02 XONG     Foursqure-NYC | ST-GUGEN_a0.5_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0122
+2026-12-22 09:51:02 BẮT ĐẦU  Foursqure-NYC | HGARN_gd1_seed42_thu
+2026-12-22 09:51:02 BẮT ĐẦU  Foursqure-NYC | SNPM_gd1_seed42_thu
+2026-12-22 09:51:04 XONG     Foursqure-NYC | HGARN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0050
+2026-12-22 09:51:04 BẮT ĐẦU  Foursqure-NYC | HGARN_gd2_seed42_thu
+2026-12-22 09:51:05 XONG     Foursqure-NYC | SNPM_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0088
+2026-12-22 09:51:05 BẮT ĐẦU  Foursqure-NYC | SNPM_gd2_seed42_thu
+2026-12-22 09:51:06 XONG     Foursqure-NYC | HGARN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0066
+2026-12-22 09:51:06 BẮT ĐẦU  Yelp-PA | GUGEN_gd1_seed42_thu
+2026-12-22 09:51:07 XONG     Foursqure-NYC | SNPM_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0090
+2026-12-22 09:51:07 BẮT ĐẦU  Yelp-PA | GUGEN+S_gd1_seed42_thu
+2026-12-22 09:51:08 XONG     Yelp-PA | GUGEN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0042
+2026-12-22 09:51:08 BẮT ĐẦU  Yelp-PA | GUGEN_gd2_seed42_thu
+2026-12-22 09:51:09 XONG     Yelp-PA | GUGEN+S_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0040
+2026-12-22 09:51:09 BẮT ĐẦU  Yelp-PA | GUGEN+S_gd2_seed42_thu
+2026-12-22 09:51:10 XONG     Yelp-PA | GUGEN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0048
+2026-12-22 09:51:10 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.5_gd1_seed42_thu
+2026-12-22 09:51:11 XONG     Yelp-PA | GUGEN+S_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0063
+2026-12-22 09:51:11 XONG     Yelp-PA | ST-GUGEN_a0.5_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0039
+2026-12-22 09:51:11 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.5_gd2_seed42_thu
+2026-12-22 09:51:13 XONG     Yelp-PA | ST-GUGEN_a0.5_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0052
+2026-12-22 09:51:13 BẮT ĐẦU  Yelp-PA | AGRAN_gd1_seed42_thu
+2026-12-22 09:51:14 XONG     Yelp-PA | AGRAN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0012
+2026-12-22 09:51:14 BẮT ĐẦU  Yelp-PA | AGRAN_gd2_seed42_thu
+2026-12-22 09:51:15 XONG     Yelp-PA | AGRAN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0007
+2026-12-22 09:51:15 BẮT ĐẦU  Yelp-PA | GETNext_gd1_seed42_thu
+2026-12-22 09:51:16 XONG     Yelp-PA | GETNext_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0027
+2026-12-22 09:51:16 BẮT ĐẦU  Yelp-PA | GETNext_gd2_seed42_thu
+2026-12-22 09:51:18 XONG     Yelp-PA | GETNext_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0026
+2026-12-22 09:51:18 BẮT ĐẦU  Yelp-PA | HGARN_gd1_seed42_thu
+2026-12-22 09:51:19 XONG     Yelp-PA | HGARN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0009
+2026-12-22 09:51:19 BẮT ĐẦU  Yelp-PA | HGARN_gd2_seed42_thu
+2026-12-22 09:51:21 XONG     Yelp-PA | HGARN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0009
+2026-12-22 09:51:22 BẮT ĐẦU  Yelp-PA | SNPM_gd1_seed42_thu
+2026-12-22 09:51:27 XONG     Yelp-PA | SNPM_gd1_seed42_thu | 0.1 phút, 1 epoch | MRR val 0.0018
+2026-12-22 09:51:27 BẮT ĐẦU  Yelp-PA | SNPM_gd2_seed42_thu
+2026-12-22 09:51:33 XONG     Yelp-PA | SNPM_gd2_seed42_thu | 0.1 phút, 1 epoch | MRR TEST 0.0015
+2026-12-22 09:51:33 BẮT ĐẦU  Yelp-PA-Processed | GUGEN_gd1_seed42_thu
+2026-12-22 09:51:35 XONG     Yelp-PA-Processed | GUGEN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0034
+2026-12-22 09:51:35 BẮT ĐẦU  Yelp-PA-Processed | GUGEN_gd2_seed42_thu
+2026-12-22 09:51:37 XONG     Yelp-PA-Processed | GUGEN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0041
+2026-12-22 09:51:37 BẮT ĐẦU  Yelp-PA-Processed | GUGEN+S_gd1_seed42_thu
+2026-12-22 09:51:39 XONG     Yelp-PA-Processed | GUGEN+S_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0036
+2026-12-22 09:51:39 BẮT ĐẦU  Yelp-PA-Processed | GUGEN+S_gd2_seed42_thu
+2026-12-22 09:51:41 XONG     Yelp-PA-Processed | GUGEN+S_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0044
+2026-12-22 09:51:41 BẮT ĐẦU  Yelp-PA-Processed | ST-GUGEN_a0.5_gd1_seed42_thu
+2026-12-22 09:51:42 XONG     Yelp-PA-Processed | ST-GUGEN_a0.5_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0030
+2026-12-22 09:51:42 BẮT ĐẦU  Yelp-PA-Processed | ST-GUGEN_a0.5_gd2_seed42_thu
+2026-12-22 09:51:44 XONG     Yelp-PA-Processed | ST-GUGEN_a0.5_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0043
+2026-12-22 09:51:44 BẮT ĐẦU  Yelp-PA-Processed | AGRAN_gd1_seed42_thu
+2026-12-22 09:51:45 XONG     Yelp-PA-Processed | AGRAN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0013
+2026-12-22 09:51:45 BẮT ĐẦU  Yelp-PA-Processed | AGRAN_gd2_seed42_thu
+2026-12-22 09:51:46 XONG     Yelp-PA-Processed | AGRAN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0011
+2026-12-22 09:51:46 BẮT ĐẦU  Yelp-PA-Processed | GETNext_gd1_seed42_thu
+2026-12-22 09:51:47 XONG     Yelp-PA-Processed | GETNext_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0024
+2026-12-22 09:51:47 BẮT ĐẦU  Yelp-PA-Processed | GETNext_gd2_seed42_thu
+2026-12-22 09:51:48 XONG     Yelp-PA-Processed | GETNext_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0018
+2026-12-22 09:51:48 BẮT ĐẦU  Yelp-PA-Processed | HGARN_gd1_seed42_thu
+2026-12-22 09:51:50 XONG     Yelp-PA-Processed | HGARN_gd1_seed42_thu | 0.0 phút, 1 epoch | MRR val 0.0005
+2026-12-22 09:51:50 BẮT ĐẦU  Yelp-PA-Processed | HGARN_gd2_seed42_thu
+2026-12-22 09:51:52 XONG     Yelp-PA-Processed | HGARN_gd2_seed42_thu | 0.0 phút, 1 epoch | MRR TEST 0.0007
+2026-12-22 09:51:52 BẮT ĐẦU  Yelp-PA-Processed | SNPM_gd1_seed42_thu
+2026-12-22 09:51:58 XONG     Yelp-PA-Processed | SNPM_gd1_seed42_thu | 0.1 phút, 1 epoch | MRR val 0.0018
+2026-12-22 09:51:58 BẮT ĐẦU  Yelp-PA-Processed | SNPM_gd2_seed42_thu
+2026-12-22 09:52:03 XONG     Yelp-PA-Processed | SNPM_gd2_seed42_thu | 0.1 phút, 1 epoch | MRR TEST 0.0015
+2026-12-22 09:59:49 ===== --data Foursqure-NYC --parallel 3 --set GUGEN.batch_size=256 GUGEN+S.batch_size=256 ST-GUGEN.batch_size=256 | 48 việc làm được ngay | 3 tiến trình =====
+2026-12-22 09:59:51 BẮT ĐẦU  Foursqure-NYC | GUGEN_gd1_seed42
+2026-12-22 09:59:54 BẮT ĐẦU  Foursqure-NYC | GUGEN_gd1_seed43
+2026-12-22 09:59:57 BẮT ĐẦU  Foursqure-NYC | GUGEN_gd1_seed44
+2026-12-22 10:02:53 XONG     Foursqure-NYC | GUGEN_gd1_seed44 | 2.9 phút, 31 epoch | MRR val 0.4126
+2026-12-22 10:02:53 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.0_gd1_seed42
+2026-12-22 10:02:57 XONG     Foursqure-NYC | GUGEN_gd1_seed42 | 3.1 phút, 35 epoch | MRR val 0.4114
+2026-12-22 10:02:57 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.0_gd1_seed43
+2026-12-22 10:03:12 XONG     Foursqure-NYC | GUGEN_gd1_seed43 | 3.3 phút, 40 epoch | MRR val 0.4108
+2026-12-22 10:03:12 BẮT ĐẦU  Foursqure-NYC | GUGEN_gd2_seed42
+2026-12-22 10:05:06 XONG     Foursqure-NYC | ST-GUGEN_a0.0_gd1_seed43 | 2.1 phút, 25 epoch | MRR val 0.4084
+2026-12-22 10:05:06 BẮT ĐẦU  Foursqure-NYC | GUGEN_gd2_seed43
+2026-12-22 10:05:35 XONG     Foursqure-NYC | GUGEN_gd2_seed42 | 2.4 phút, 25 epoch | MRR TEST 0.4023
+2026-12-22 10:05:35 BẮT ĐẦU  Foursqure-NYC | GUGEN_gd2_seed44
+2026-12-22 10:07:30 XONG     Foursqure-NYC | GUGEN_gd2_seed43 | 2.4 phút, 25 epoch | MRR TEST 0.4063
+2026-12-22 10:07:30 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.0_gd1_seed44
+2026-12-22 10:07:53 XONG     Foursqure-NYC | GUGEN_gd2_seed44 | 2.3 phút, 25 epoch | MRR TEST 0.4035
+2026-12-22 10:07:53 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.1_gd1_seed42
+2026-12-22 10:08:24 XONG     Foursqure-NYC | ST-GUGEN_a0.0_gd1_seed42 | 5.5 phút, 58 epoch | MRR val 0.4112
+2026-12-22 10:08:24 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.1_gd1_seed43
+2026-12-22 10:10:08 XONG     Foursqure-NYC | ST-GUGEN_a0.0_gd1_seed44 | 2.6 phút, 31 epoch | MRR val 0.4134
+2026-12-22 10:10:08 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.1_gd1_seed44
+2026-12-22 10:10:29 XONG     Foursqure-NYC | ST-GUGEN_a0.1_gd1_seed42 | 2.6 phút, 31 epoch | MRR val 0.4116
+2026-12-22 10:10:29 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.2_gd1_seed42
+2026-12-22 10:10:56 XONG     Foursqure-NYC | ST-GUGEN_a0.1_gd1_seed43 | 2.5 phút, 27 epoch | MRR val 0.4058
+2026-12-22 10:10:56 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.2_gd1_seed43
+2026-12-22 10:12:49 XONG     Foursqure-NYC | ST-GUGEN_a0.1_gd1_seed44 | 2.7 phút, 31 epoch | MRR val 0.4105
+2026-12-22 10:12:50 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.2_gd1_seed44
+2026-12-22 10:13:14 XONG     Foursqure-NYC | ST-GUGEN_a0.2_gd1_seed42 | 2.8 phút, 32 epoch | MRR val 0.4111
+2026-12-22 10:13:14 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.3_gd1_seed42
+2026-12-22 10:15:28 XONG     Foursqure-NYC | ST-GUGEN_a0.2_gd1_seed44 | 2.6 phút, 31 epoch | MRR val 0.4129
+2026-12-22 10:15:28 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.3_gd1_seed43
+2026-12-22 10:15:49 XONG     Foursqure-NYC | ST-GUGEN_a0.3_gd1_seed42 | 2.6 phút, 31 epoch | MRR val 0.4113
+2026-12-22 10:15:50 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.3_gd1_seed44
+2026-12-22 10:15:50 XONG     Foursqure-NYC | ST-GUGEN_a0.2_gd1_seed43 | 4.9 phút, 52 epoch | MRR val 0.4112
+2026-12-22 10:15:50 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.4_gd1_seed42
+2026-12-22 10:18:31 XONG     Foursqure-NYC | ST-GUGEN_a0.3_gd1_seed44 | 2.7 phút, 31 epoch | MRR val 0.4105
+2026-12-22 10:18:31 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.4_gd1_seed43
+2026-12-22 10:18:41 XONG     Foursqure-NYC | ST-GUGEN_a0.3_gd1_seed43 | 3.2 phút, 37 epoch | MRR val 0.4131
+2026-12-22 10:18:41 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.4_gd1_seed44
+2026-12-22 10:19:09 XONG     Foursqure-NYC | ST-GUGEN_a0.4_gd1_seed42 | 3.3 phút, 35 epoch | MRR val 0.4103
+2026-12-22 10:19:09 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.5_gd1_seed42
+2026-12-22 10:21:59 XONG     Foursqure-NYC | ST-GUGEN_a0.4_gd1_seed44 | 3.3 phút, 40 epoch | MRR val 0.4107
+2026-12-22 10:22:00 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.5_gd1_seed43
+2026-12-22 10:22:16 XONG     Foursqure-NYC | ST-GUGEN_a0.4_gd1_seed43 | 3.8 phút, 43 epoch | MRR val 0.4117
+2026-12-22 10:22:16 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.5_gd1_seed44
+2026-12-22 10:23:11 XONG     Foursqure-NYC | ST-GUGEN_a0.5_gd1_seed42 | 4.0 phút, 42 epoch | MRR val 0.4101
+2026-12-22 10:23:11 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.6_gd1_seed42
+2026-12-22 10:24:53 XONG     Foursqure-NYC | ST-GUGEN_a0.5_gd1_seed44 | 2.6 phút, 31 epoch | MRR val 0.4117
+2026-12-22 10:24:53 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.6_gd1_seed43
+2026-12-22 10:25:01 XONG     Foursqure-NYC | ST-GUGEN_a0.5_gd1_seed43 | 3.0 phút, 34 epoch | MRR val 0.4067
+2026-12-22 10:25:01 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.6_gd1_seed44
+2026-12-22 10:26:37 XONG     Foursqure-NYC | ST-GUGEN_a0.6_gd1_seed42 | 3.4 phút, 36 epoch | MRR val 0.4116
+2026-12-22 10:26:38 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.7_gd1_seed42
+2026-12-22 10:27:38 XONG     Foursqure-NYC | ST-GUGEN_a0.6_gd1_seed44 | 2.6 phút, 31 epoch | MRR val 0.4112
+2026-12-22 10:27:38 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.7_gd1_seed43
+2026-12-22 10:28:10 XONG     Foursqure-NYC | ST-GUGEN_a0.6_gd1_seed43 | 3.3 phút, 38 epoch | MRR val 0.4128
+2026-12-22 10:28:10 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.7_gd1_seed44
+2026-12-22 10:29:38 XONG     Foursqure-NYC | ST-GUGEN_a0.7_gd1_seed43 | 2.0 phút, 23 epoch | MRR val 0.4096
+2026-12-22 10:29:38 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.8_gd1_seed42
+2026-12-22 10:29:51 XONG     Foursqure-NYC | ST-GUGEN_a0.7_gd1_seed42 | 3.2 phút, 34 epoch | MRR val 0.4109
+2026-12-22 10:29:51 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.8_gd1_seed43
+2026-12-22 10:30:47 XONG     Foursqure-NYC | ST-GUGEN_a0.7_gd1_seed44 | 2.6 phút, 31 epoch | MRR val 0.4124
+2026-12-22 10:30:47 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.8_gd1_seed44
+2026-12-22 10:32:13 XONG     Foursqure-NYC | ST-GUGEN_a0.8_gd1_seed43 | 2.4 phút, 25 epoch | MRR val 0.4102
+2026-12-22 10:32:14 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.9_gd1_seed42
+2026-12-22 10:32:29 XONG     Foursqure-NYC | ST-GUGEN_a0.8_gd1_seed42 | 2.9 phút, 34 epoch | MRR val 0.4106
+2026-12-22 10:32:29 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.9_gd1_seed43
+2026-12-22 10:33:30 XONG     Foursqure-NYC | ST-GUGEN_a0.8_gd1_seed44 | 2.7 phút, 31 epoch | MRR val 0.4112
+2026-12-22 10:33:30 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.9_gd1_seed44
+2026-12-22 10:34:36 XONG     Foursqure-NYC | ST-GUGEN_a0.9_gd1_seed43 | 2.1 phút, 25 epoch | MRR val 0.4111
+2026-12-22 10:34:36 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a1.0_gd1_seed42
+2026-12-22 10:35:25 XONG     Foursqure-NYC | ST-GUGEN_a0.9_gd1_seed42 | 3.2 phút, 34 epoch | MRR val 0.4125
+2026-12-22 10:35:25 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a1.0_gd1_seed43
+2026-12-22 10:36:08 XONG     Foursqure-NYC | ST-GUGEN_a0.9_gd1_seed44 | 2.6 phút, 31 epoch | MRR val 0.4130
+2026-12-22 10:36:09 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a1.0_gd1_seed44
+2026-12-22 10:37:28 XONG     Foursqure-NYC | ST-GUGEN_a1.0_gd1_seed42 | 2.9 phút, 34 epoch | MRR val 0.4108
+2026-12-22 10:37:28 BẮT ĐẦU  Foursqure-NYC | AGRAN_gd1_seed42
+2026-12-22 10:38:24 XONG     Foursqure-NYC | AGRAN_gd1_seed42 | 0.9 phút, 84 epoch | MRR val 0.3424
+2026-12-22 10:38:24 BẮT ĐẦU  Foursqure-NYC | AGRAN_gd1_seed43
+2026-12-22 10:39:15 XONG     Foursqure-NYC | ST-GUGEN_a1.0_gd1_seed44 | 3.1 phút, 32 epoch | MRR val 0.4111
+2026-12-22 10:39:16 BẮT ĐẦU  Foursqure-NYC | AGRAN_gd1_seed44
+2026-12-22 10:39:27 XONG     Foursqure-NYC | AGRAN_gd1_seed43 | 1.1 phút, 91 epoch | MRR val 0.3423
+2026-12-22 10:39:27 BẮT ĐẦU  Foursqure-NYC | GETNext_gd1_seed42
+2026-12-22 10:40:13 XONG     Foursqure-NYC | AGRAN_gd1_seed44 | 0.9 phút, 83 epoch | MRR val 0.3368
+2026-12-22 10:40:13 BẮT ĐẦU  Foursqure-NYC | AGRAN_gd2_seed42
+2026-12-22 10:40:38 XONG     Foursqure-NYC | ST-GUGEN_a1.0_gd1_seed43 | 5.2 phút, 47 epoch | MRR val 0.4108
+2026-12-22 10:40:38 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.9_gd2_seed42
+2026-12-22 10:40:40 XONG     Foursqure-NYC | AGRAN_gd2_seed42 | 0.5 phút, 74 epoch | MRR TEST 0.3362
+2026-12-22 10:40:41 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.9_gd2_seed43
+2026-12-22 10:42:33 XONG     Foursqure-NYC | ST-GUGEN_a0.9_gd2_seed43 | 1.9 phút, 21 epoch | MRR TEST 0.3992
+2026-12-22 10:42:33 BẮT ĐẦU  Foursqure-NYC | ST-GUGEN_a0.9_gd2_seed44
+2026-12-22 10:42:45 XONG     Foursqure-NYC | ST-GUGEN_a0.9_gd2_seed42 | 2.1 phút, 21 epoch | MRR TEST 0.3991
+2026-12-22 10:42:45 BẮT ĐẦU  Foursqure-NYC | AGRAN_gd2_seed43
+2026-12-22 10:43:12 XONG     Foursqure-NYC | AGRAN_gd2_seed43 | 0.5 phút, 74 epoch | MRR TEST 0.3341
+2026-12-22 10:43:13 BẮT ĐẦU  Foursqure-NYC | AGRAN_gd2_seed44
+2026-12-22 10:43:40 XONG     Foursqure-NYC | AGRAN_gd2_seed44 | 0.5 phút, 74 epoch | MRR TEST 0.3373
+2026-12-22 10:43:41 BẮT ĐẦU  Foursqure-NYC | GETNext_gd1_seed43
+2026-12-22 10:44:38 XONG     Foursqure-NYC | ST-GUGEN_a0.9_gd2_seed44 | 2.1 phút, 21 epoch | MRR TEST 0.4060
+2026-12-22 10:44:38 BẮT ĐẦU  Foursqure-NYC | GETNext_gd1_seed44
+2026-12-22 10:46:59 XONG     Foursqure-NYC | GETNext_gd1_seed42 | 7.5 phút, 37 epoch | MRR val 0.3749
+2026-12-22 10:46:59 BẮT ĐẦU  Foursqure-NYC | HGARN_gd1_seed42
+2026-12-22 10:49:55 XONG     Foursqure-NYC | GETNext_gd1_seed43 | 6.2 phút, 28 epoch | MRR val 0.3644
+2026-12-22 10:49:55 BẮT ĐẦU  Foursqure-NYC | HGARN_gd1_seed43
+2026-12-22 10:50:42 XONG     Foursqure-NYC | HGARN_gd1_seed42 | 3.7 phút, 32 epoch | MRR val 0.3675
+2026-12-22 10:50:42 BẮT ĐẦU  Foursqure-NYC | HGARN_gd1_seed44
+2026-12-22 10:53:28 XONG     Foursqure-NYC | HGARN_gd1_seed43 | 3.5 phút, 24 epoch | MRR val 0.3682
+2026-12-22 10:53:28 BẮT ĐẦU  Foursqure-NYC | SNPM_gd1_seed42
+2026-12-22 10:53:30 XONG     Foursqure-NYC | HGARN_gd1_seed44 | 2.8 phút, 19 epoch | MRR val 0.3672
+2026-12-22 10:53:30 BẮT ĐẦU  Foursqure-NYC | HGARN_gd2_seed42
+2026-12-22 10:55:24 XONG     Foursqure-NYC | SNPM_gd1_seed42 | 1.9 phút, 35 epoch | MRR val 0.3938
+2026-12-22 10:55:24 BẮT ĐẦU  Foursqure-NYC | HGARN_gd2_seed43
+2026-12-22 10:55:36 XONG     Foursqure-NYC | HGARN_gd2_seed42 | 2.1 phút, 14 epoch | MRR TEST 0.3601
+2026-12-22 10:55:36 BẮT ĐẦU  Foursqure-NYC | HGARN_gd2_seed44
+2026-12-22 10:57:34 XONG     Foursqure-NYC | HGARN_gd2_seed43 | 2.2 phút, 14 epoch | MRR TEST 0.3625
+2026-12-22 10:57:34 BẮT ĐẦU  Foursqure-NYC | SNPM_gd1_seed43
+2026-12-22 10:57:44 XONG     Foursqure-NYC | HGARN_gd2_seed44 | 2.1 phút, 14 epoch | MRR TEST 0.3585
+2026-12-22 10:57:44 BẮT ĐẦU  Foursqure-NYC | SNPM_gd1_seed44
+2026-12-22 10:58:11 XONG     Foursqure-NYC | GETNext_gd1_seed44 | 13.5 phút, 41 epoch | MRR val 0.3778
+2026-12-22 10:58:11 BẮT ĐẦU  Foursqure-NYC | GETNext_gd2_seed42
+2026-12-22 10:59:56 XONG     Foursqure-NYC | SNPM_gd1_seed44 | 2.2 phút, 39 epoch | MRR val 0.3951
+2026-12-22 10:59:56 BẮT ĐẦU  Foursqure-NYC | GETNext_gd2_seed43
+2026-12-22 10:59:57 XONG     Foursqure-NYC | SNPM_gd1_seed43 | 2.4 phút, 45 epoch | MRR val 0.3919
+2026-12-22 10:59:58 BẮT ĐẦU  Foursqure-NYC | GETNext_gd2_seed44
+2026-12-22 11:03:56 XONG     Foursqure-NYC | GETNext_gd2_seed42 | 5.8 phút, 27 epoch | MRR TEST 0.3696
+2026-12-22 11:03:56 BẮT ĐẦU  Foursqure-NYC | SNPM_gd2_seed42
+2026-12-22 11:05:08 XONG     Foursqure-NYC | GETNext_gd2_seed43 | 5.2 phút, 27 epoch | MRR TEST 0.3633
+2026-12-22 11:05:08 BẮT ĐẦU  Foursqure-NYC | SNPM_gd2_seed43
+2026-12-22 11:05:12 XONG     Foursqure-NYC | GETNext_gd2_seed44 | 5.2 phút, 27 epoch | MRR TEST 0.3714
+2026-12-22 11:05:13 BẮT ĐẦU  Foursqure-NYC | SNPM_gd2_seed44
+2026-12-22 11:05:31 XONG     Foursqure-NYC | SNPM_gd2_seed42 | 1.6 phút, 29 epoch | MRR TEST 0.3800
+2026-12-22 11:07:08 XONG     Foursqure-NYC | SNPM_gd2_seed43 | 2.0 phút, 29 epoch | MRR TEST 0.3834
+2026-12-22 11:07:09 XONG     Foursqure-NYC | SNPM_gd2_seed44 | 1.9 phút, 29 epoch | MRR TEST 0.3940

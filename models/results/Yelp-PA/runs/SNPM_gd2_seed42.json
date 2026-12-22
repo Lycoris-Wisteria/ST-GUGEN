@@ -1,0 +1,112 @@
+{
+ "setup": {
+  "data": "Yelp-PA",
+  "model": "SNPM",
+  "alpha": null,
+  "stage": 2,
+  "seed": 42,
+  "epochs": 8,
+  "max_steps": 0,
+  "hyper": {
+   "hidden": 20,
+   "k": 6,
+   "window": 20,
+   "lambda_t": 0.1,
+   "lambda_s": 1000,
+   "l2": 1.5e-06,
+   "lr": 0.01,
+   "milestones": [
+    20,
+    30,
+    40,
+    50
+   ],
+   "gamma": 0.2,
+   "batch_size": 200,
+   "epochs": 100,
+   "patience": 10,
+   "kge_steps": 2000,
+   "clusters": 200,
+   "graph_epochs": 30,
+   "graph_lr": 0.002,
+   "graph_seed": 42
+  },
+  "n_train": 32703,
+  "n_eval": 5704,
+  "nguon": "f931be811e503f486beb6121f79920a2"
+ },
+ "metrics": {
+  "ACC@5": 0.015427769985974754,
+  "ACC@10": 0.026122019635343618,
+  "ACC@20": 0.04523141654978962,
+  "MAP@5": 0.008666432912575971,
+  "MAP@10": 0.010065339833923284,
+  "MAP@20": 0.01136524433064339,
+  "MRR": 0.01458504276814283
+ },
+ "best_epoch": null,
+ "epochs_run": 8,
+ "phut": 2.52,
+ "gpu_gb": 1.6,
+ "code": "e0f2def981",
+ "moi_truong": {
+  "python": "3.12.16",
+  "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.4.6",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "driver": "595.104.02",
+  "cuda": "12.6"
+ },
+ "xong_luc": "2026-12-22T10:51:55",
+ "history": [
+  {
+   "epoch": 1,
+   "lr": 0.01,
+   "loss": 9.686319765837297,
+   "ms_buoc": 230.9
+  },
+  {
+   "epoch": 2,
+   "lr": 0.01,
+   "loss": 8.786581951638926,
+   "ms_buoc": 157.2
+  },
+  {
+   "epoch": 3,
+   "lr": 0.01,
+   "loss": 8.327962460725203,
+   "ms_buoc": 135.1
+  },
+  {
+   "epoch": 4,
+   "lr": 0.01,
+   "loss": 7.9698963994565215,
+   "ms_buoc": 132.4
+  },
+  {
+   "epoch": 5,
+   "lr": 0.01,
+   "loss": 7.679515009341032,
+   "ms_buoc": 165.0
+  },
+  {
+   "epoch": 6,
+   "lr": 0.01,
+   "loss": 7.446568364682405,
+   "ms_buoc": 278.0
+  },
+  {
+   "epoch": 7,
+   "lr": 0.01,
+   "loss": 7.25228616465693,
+   "ms_buoc": 292.7
+  },
+  {
+   "epoch": 8,
+   "lr": 0.01,
+   "loss": 7.082923557447351,
+   "ms_buoc": 298.0
+  }
+ ]
+}

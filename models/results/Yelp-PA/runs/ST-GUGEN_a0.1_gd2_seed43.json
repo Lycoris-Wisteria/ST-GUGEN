@@ -1,0 +1,133 @@
+{
+ "setup": {
+  "data": "Yelp-PA",
+  "model": "ST-GUGEN",
+  "alpha": 0.1,
+  "stage": 2,
+  "seed": 43,
+  "epochs": 11,
+  "max_steps": 0,
+  "hyper": {
+   "d_user": 150,
+   "d_poi": 100,
+   "d_cat": 200,
+   "d_lat": 100,
+   "d_lon": 100,
+   "d_hour": 24,
+   "d_week": 7,
+   "layers_g": 5,
+   "layers_d": 4,
+   "layers_u": 3,
+   "channel": 128,
+   "gru_layers": 2,
+   "gru_hidden": 128,
+   "tran_layers": 3,
+   "tran_ffn": 1024,
+   "tran_heads": 4,
+   "neighbors": 20,
+   "d_model": 1024,
+   "dropout": 0.5,
+   "lr": 0.001,
+   "lr_step": 10,
+   "lr_gamma": 0.5,
+   "batch_size": 256,
+   "epochs": 100,
+   "patience": 10
+  },
+  "n_train": 32703,
+  "n_eval": 5704,
+  "nguon": "f931be811e503f486beb6121f79920a2"
+ },
+ "metrics": {
+  "ACC@5": 0.010518934081346423,
+  "ACC@10": 0.01858345021037868,
+  "ACC@20": 0.034011220196353435,
+  "MAP@5": 0.005317905563347359,
+  "MAP@10": 0.006368824996104098,
+  "MAP@20": 0.00740922569178988,
+  "MRR": 0.009948876140881018
+ },
+ "best_epoch": null,
+ "epochs_run": 11,
+ "phut": 3.8,
+ "gpu_gb": 3.0,
+ "code": "0e8b95a6a8",
+ "moi_truong": {
+  "python": "3.12.16",
+  "he_dieu_hanh": "Linux-5.15.0-190-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.4.6",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "driver": "595.104.02",
+  "cuda": "12.6"
+ },
+ "xong_luc": "2026-12-22T11:26:39",
+ "history": [
+  {
+   "epoch": 1,
+   "lr": 0.001,
+   "loss": 9.921679496765137,
+   "ms_buoc": 155.2
+  },
+  {
+   "epoch": 2,
+   "lr": 0.001,
+   "loss": 9.069485664367676,
+   "ms_buoc": 162.1
+  },
+  {
+   "epoch": 3,
+   "lr": 0.001,
+   "loss": 8.495726585388184,
+   "ms_buoc": 162.1
+  },
+  {
+   "epoch": 4,
+   "lr": 0.001,
+   "loss": 7.925957202911377,
+   "ms_buoc": 161.4
+  },
+  {
+   "epoch": 5,
+   "lr": 0.001,
+   "loss": 7.399534702301025,
+   "ms_buoc": 161.5
+  },
+  {
+   "epoch": 6,
+   "lr": 0.001,
+   "loss": 6.9528679847717285,
+   "ms_buoc": 162.4
+  },
+  {
+   "epoch": 7,
+   "lr": 0.001,
+   "loss": 6.570863246917725,
+   "ms_buoc": 160.6
+  },
+  {
+   "epoch": 8,
+   "lr": 0.001,
+   "loss": 6.240448951721191,
+   "ms_buoc": 153.9
+  },
+  {
+   "epoch": 9,
+   "lr": 0.001,
+   "loss": 5.954046249389648,
+   "ms_buoc": 167.3
+  },
+  {
+   "epoch": 10,
+   "lr": 0.001,
+   "loss": 5.702608108520508,
+   "ms_buoc": 156.7
+  },
+  {
+   "epoch": 11,
+   "lr": 0.0005,
+   "loss": 5.384127140045166,
+   "ms_buoc": 163.0
+  }
+ ]
+}

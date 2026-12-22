@@ -1,0 +1,21 @@
+2026-12-22 19:17:49 ===== Yelp-PA-Processed | GRU_gd1_seed44 =====
+2026-12-22 19:17:49 Môi trường: {"python": "3.10.12", "he_dieu_hanh": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35", "torch": "2.14.1+cu126", "numpy": "2.2.6", "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU", "driver": "560.94", "cuda": "12.6"}
+2026-12-22 19:17:49 Cấu hình: {"data": "Yelp-PA-Processed", "model": "GRU", "alpha": null, "stage": 1, "seed": 44, "epochs": null, "max_steps": 0, "hyper": {"embed_size_user": 150, "embed_size_poi": 100, "embed_size_cat": 200, "embed_size_hour": 24, "embed_size_week": 7, "hid_dim": 128, "rnn_layers": 2, "dropout": 0.5, "batch_size": 32, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "weight_decay": 0, "epochs": 100, "patience": 10}, "n_train": 29127, "n_eval": 3294, "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"}
+2026-12-22 19:17:49 Số tham số: 5,088,601
+2026-12-22 19:17:54 epoch 1: loss 9.0175  lr 0.001  ACC@5 0.0073  ACC@10 0.0146  ACC@20 0.0276  MAP@5 0.0036  MAP@10 0.0046  MAP@20 0.0056  MRR 0.0081  (4.9 giây)
+2026-12-22 19:17:59 epoch 2: loss 8.5315  lr 0.001  ACC@5 0.0121  ACC@10 0.0176  ACC@20 0.0310  MAP@5 0.0064  MAP@10 0.0071  MAP@20 0.0080  MRR 0.0106  (4.8 giây)
+2026-12-22 19:18:04 epoch 3: loss 8.1512  lr 0.001  ACC@5 0.0103  ACC@10 0.0188  ACC@20 0.0328  MAP@5 0.0060  MAP@10 0.0072  MAP@20 0.0081  MRR 0.0108  (4.8 giây)
+2026-12-22 19:18:09 epoch 4: loss 7.7753  lr 0.001  ACC@5 0.0128  ACC@10 0.0213  ACC@20 0.0349  MAP@5 0.0063  MAP@10 0.0074  MAP@20 0.0084  MRR 0.0109  (4.8 giây)
+2026-12-22 19:18:13 epoch 5: loss 7.4362  lr 0.001  ACC@5 0.0112  ACC@10 0.0185  ACC@20 0.0316  MAP@5 0.0054  MAP@10 0.0064  MAP@20 0.0073  MRR 0.0099  (4.9 giây)
+2026-12-22 19:18:20 epoch 6: loss 7.1403  lr 0.001  ACC@5 0.0118  ACC@10 0.0206  ACC@20 0.0316  MAP@5 0.0061  MAP@10 0.0072  MAP@20 0.0080  MRR 0.0105  (6.1 giây)
+2026-12-22 19:18:24 epoch 7: loss 6.8729  lr 0.001  ACC@5 0.0109  ACC@10 0.0194  ACC@20 0.0288  MAP@5 0.0052  MAP@10 0.0063  MAP@20 0.0070  MRR 0.0097  (4.9 giây)
+2026-12-22 19:18:29 epoch 8: loss 6.6469  lr 0.001  ACC@5 0.0097  ACC@10 0.0140  ACC@20 0.0307  MAP@5 0.0050  MAP@10 0.0056  MAP@20 0.0067  MRR 0.0092  (4.8 giây)
+2026-12-22 19:18:34 epoch 9: loss 6.4377  lr 0.001  ACC@5 0.0100  ACC@10 0.0152  ACC@20 0.0282  MAP@5 0.0054  MAP@10 0.0060  MAP@20 0.0069  MRR 0.0095  (4.8 giây)
+2026-12-22 19:18:39 epoch 10: loss 6.2508  lr 0.001  ACC@5 0.0082  ACC@10 0.0131  ACC@20 0.0276  MAP@5 0.0045  MAP@10 0.0051  MAP@20 0.0061  MRR 0.0087  (4.9 giây)
+2026-12-22 19:18:44 epoch 11: loss 5.9225  lr 0.0005  ACC@5 0.0082  ACC@10 0.0149  ACC@20 0.0298  MAP@5 0.0049  MAP@10 0.0058  MAP@20 0.0068  MRR 0.0094  (5.1 giây)
+2026-12-22 19:18:50 epoch 12: loss 5.7982  lr 0.0005  ACC@5 0.0085  ACC@10 0.0146  ACC@20 0.0288  MAP@5 0.0050  MAP@10 0.0057  MAP@20 0.0068  MRR 0.0094  (6.3 giây)
+2026-12-22 19:18:55 epoch 13: loss 5.6993  lr 0.0005  ACC@5 0.0103  ACC@10 0.0164  ACC@20 0.0294  MAP@5 0.0053  MAP@10 0.0061  MAP@20 0.0070  MRR 0.0095  (5.1 giây)
+2026-12-22 19:19:00 epoch 14: loss 5.6008  lr 0.0005  ACC@5 0.0097  ACC@10 0.0170  ACC@20 0.0298  MAP@5 0.0047  MAP@10 0.0057  MAP@20 0.0066  MRR 0.0091  (5.1 giây)
+2026-12-22 19:19:00 Dừng sớm: MRR val không tăng trong 10 epoch
+2026-12-22 19:19:01 Đã lưu model ở epoch 4: GRU_gd1_seed44.model.pt
+2026-12-22 19:19:01 KẾT QUẢ val (epoch 4): ACC@5 0.0128  ACC@10 0.0213  ACC@20 0.0349  MAP@5 0.0063  MAP@10 0.0074  MAP@20 0.0084  MRR 0.0109  | 1.2 phút

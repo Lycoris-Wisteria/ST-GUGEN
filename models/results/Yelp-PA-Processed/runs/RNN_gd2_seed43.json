@@ -1,0 +1,93 @@
+{
+ "setup": {
+  "data": "Yelp-PA-Processed",
+  "model": "RNN",
+  "alpha": null,
+  "stage": 2,
+  "seed": 43,
+  "epochs": 6,
+  "max_steps": 0,
+  "hyper": {
+   "embed_size_user": 150,
+   "embed_size_poi": 100,
+   "embed_size_cat": 200,
+   "embed_size_hour": 24,
+   "embed_size_week": 7,
+   "hid_dim": 128,
+   "rnn_layers": 2,
+   "dropout": 0.5,
+   "batch_size": 32,
+   "lr": 0.001,
+   "lr_step": 10,
+   "lr_gamma": 0.5,
+   "weight_decay": 0,
+   "epochs": 100,
+   "patience": 10
+  },
+  "n_train": 32421,
+  "n_eval": 5648,
+  "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"
+ },
+ "metrics": {
+  "ACC@5": 0.0113314447592068,
+  "ACC@10": 0.017705382436260624,
+  "ACC@20": 0.03310906515580737,
+  "MAP@5": 0.006326723323890462,
+  "MAP@10": 0.007149039974819012,
+  "MAP@20": 0.008178920814664363,
+  "MRR": 0.010743355636538712
+ },
+ "best_epoch": null,
+ "epochs_run": 6,
+ "phut": 0.53,
+ "gpu_gb": 0.7,
+ "code": "d1b94146f8",
+ "moi_truong": {
+  "python": "3.10.12",
+  "he_dieu_hanh": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.2.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "driver": "560.94",
+  "cuda": "12.6"
+ },
+ "xong_luc": "2026-12-22T19:06:55",
+ "history": [
+  {
+   "epoch": 1,
+   "lr": 0.001,
+   "loss": 9.078378289879192,
+   "ms_buoc": 5.0
+  },
+  {
+   "epoch": 2,
+   "lr": 0.001,
+   "loss": 8.575404300727318,
+   "ms_buoc": 6.1
+  },
+  {
+   "epoch": 3,
+   "lr": 0.001,
+   "loss": 8.206343611316568,
+   "ms_buoc": 4.8
+  },
+  {
+   "epoch": 4,
+   "lr": 0.001,
+   "loss": 7.8616088626417655,
+   "ms_buoc": 5.1
+  },
+  {
+   "epoch": 5,
+   "lr": 0.001,
+   "loss": 7.559423924432939,
+   "ms_buoc": 5.1
+  },
+  {
+   "epoch": 6,
+   "lr": 0.001,
+   "loss": 7.289375500801282,
+   "ms_buoc": 5.1
+  }
+ ]
+}

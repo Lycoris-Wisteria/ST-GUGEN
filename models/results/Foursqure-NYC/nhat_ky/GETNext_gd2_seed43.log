@@ -1,0 +1,33 @@
+2026-12-22 10:59:56 ===== Foursqure-NYC | GETNext_gd2_seed43 =====
+2026-12-22 10:59:56 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:59:56 Cấu hình: {"data": "Foursqure-NYC", "model": "GETNext", "alpha": null, "stage": 2, "seed": 43, "epochs": 27, "max_steps": 0, "hyper": {"poi_embed_dim": 128, "user_embed_dim": 128, "time_embed_dim": 32, "cat_embed_dim": 32, "gcn_nhid": [32, 64], "gcn_dropout": 0.3, "node_attn_nhid": 128, "transformer_nhead": 2, "transformer_nhid": 1024, "transformer_nlayers": 2, "transformer_dropout": 0.3, "time_loss_weight": 10, "lr": 0.001, "weight_decay": 0.0005, "lr_factor": 0.1, "lr_patience": 10, "batch_size": 20, "epochs": 100, "patience": 10}, "n_train": 14937, "n_eval": 1821, "nguon": "14b85b33eb76b6471857bb7d24fd61da"}
+2026-12-22 10:59:56 Số tham số: 4,014,404
+2026-12-22 11:00:07 epoch 1: loss 9.3443  lr 0.001    (10.7 giây)
+2026-12-22 11:00:16 epoch 2: loss 7.1780  lr 0.001    (9.6 giây)
+2026-12-22 11:00:26 epoch 3: loss 6.6383  lr 0.001    (9.8 giây)
+2026-12-22 11:00:36 epoch 4: loss 6.3691  lr 0.001    (10.4 giây)
+2026-12-22 11:00:47 epoch 5: loss 6.1791  lr 0.001    (10.8 giây)
+2026-12-22 11:00:57 epoch 6: loss 6.0457  lr 0.001    (9.8 giây)
+2026-12-22 11:01:07 epoch 7: loss 5.9532  lr 0.001    (9.6 giây)
+2026-12-22 11:01:16 epoch 8: loss 5.8360  lr 0.001    (9.8 giây)
+2026-12-22 11:01:26 epoch 9: loss 5.7623  lr 0.001    (10.1 giây)
+2026-12-22 11:01:37 epoch 10: loss 5.6750  lr 0.001    (10.4 giây)
+2026-12-22 11:01:47 epoch 11: loss 5.6135  lr 0.001    (10.1 giây)
+2026-12-22 11:01:57 epoch 12: loss 5.5574  lr 0.001    (9.7 giây)
+2026-12-22 11:02:06 epoch 13: loss 5.5401  lr 0.001    (9.7 giây)
+2026-12-22 11:02:16 epoch 14: loss 5.4757  lr 0.001    (9.9 giây)
+2026-12-22 11:02:26 epoch 15: loss 5.4450  lr 0.001    (10.2 giây)
+2026-12-22 11:02:36 epoch 16: loss 5.4059  lr 0.001    (9.7 giây)
+2026-12-22 11:02:46 epoch 17: loss 5.3886  lr 0.001    (9.9 giây)
+2026-12-22 11:02:56 epoch 18: loss 5.3537  lr 0.001    (10.2 giây)
+2026-12-22 11:03:06 epoch 19: loss 5.3328  lr 0.001    (10.3 giây)
+2026-12-22 11:03:17 epoch 20: loss 5.3092  lr 0.001    (10.7 giây)
+2026-12-22 11:03:28 epoch 21: loss 5.2876  lr 0.001    (11.1 giây)
+2026-12-22 11:03:39 epoch 22: loss 5.2823  lr 0.001    (10.9 giây)
+2026-12-22 11:03:49 epoch 23: loss 5.2524  lr 0.001    (9.7 giây)
+2026-12-22 11:04:03 epoch 24: loss 5.2487  lr 0.001    (14.6 giây)
+2026-12-22 11:04:31 epoch 25: loss 5.2323  lr 0.001    (27.3 giây)
+2026-12-22 11:04:48 epoch 26: loss 5.2204  lr 0.001    (17.1 giây)
+2026-12-22 11:05:07 epoch 27: loss 5.1973  lr 0.001    (19.0 giây)
+2026-12-22 11:05:08 Đã lưu model ở epoch 27: GETNext_gd2_seed43.model.pt
+2026-12-22 11:05:08 KẾT QUẢ TEST: ACC@5 0.4843  ACC@10 0.5843  ACC@20 0.6513  MAP@5 0.3424  MAP@10 0.3559  MAP@20 0.3605  MRR 0.3633  | 5.2 phút

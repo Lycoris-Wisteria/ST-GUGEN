@@ -1,0 +1,20 @@
+2026-12-22 10:56:08 ===== Yelp-PA-Processed | AGRAN_gd2_seed44 =====
+2026-12-22 10:56:08 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:56:08 Cấu hình: {"data": "Yelp-PA-Processed", "model": "AGRAN", "alpha": null, "stage": 2, "seed": 44, "epochs": 14, "max_steps": 0, "hyper": {"maxlen": 50, "hidden_units": 64, "time_span": 256, "dis_span": 256, "kl_reg": 1.0, "lr": 0.001, "betas": [0.9, 0.98], "patience": 10, "anchor_num": 500, "layer_num": 3, "num_blocks": 2, "num_heads": 1, "dropout_rate": 0.2, "l2_emb": 0.001, "batch_size": 64, "epochs": 100}, "n_train": 32421, "n_eval": 5648, "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"}
+2026-12-22 10:56:08 Số tham số: 1,259,136
+2026-12-22 10:56:10 epoch 1: loss 17.7843  lr 0.001    (1.8 giây)
+2026-12-22 10:56:12 epoch 2: loss 16.6986  lr 0.001    (1.7 giây)
+2026-12-22 10:56:13 epoch 3: loss 15.9183  lr 0.001    (1.7 giây)
+2026-12-22 10:56:15 epoch 4: loss 15.4580  lr 0.001    (1.8 giây)
+2026-12-22 10:56:17 epoch 5: loss 14.9053  lr 0.001    (1.8 giây)
+2026-12-22 10:56:19 epoch 6: loss 14.6088  lr 0.001    (1.8 giây)
+2026-12-22 10:56:20 epoch 7: loss 14.2623  lr 0.001    (1.7 giây)
+2026-12-22 10:56:22 epoch 8: loss 14.0712  lr 0.001    (1.8 giây)
+2026-12-22 10:56:24 epoch 9: loss 14.0544  lr 0.001    (1.8 giây)
+2026-12-22 10:56:26 epoch 10: loss 13.8248  lr 0.001    (1.8 giây)
+2026-12-22 10:56:27 epoch 11: loss 13.6256  lr 0.001    (1.8 giây)
+2026-12-22 10:56:29 epoch 12: loss 13.5921  lr 0.001    (1.8 giây)
+2026-12-22 10:56:31 epoch 13: loss 13.4297  lr 0.001    (1.8 giây)
+2026-12-22 10:56:33 epoch 14: loss 13.5011  lr 0.001    (1.8 giây)
+2026-12-22 10:56:34 Đã lưu model ở epoch 14: AGRAN_gd2_seed44.model.pt
+2026-12-22 10:56:34 KẾT QUẢ TEST: ACC@5 0.0211  ACC@10 0.0352  ACC@20 0.0600  MAP@5 0.0081  MAP@10 0.0100  MAP@20 0.0117  MRR 0.0152  | 0.4 phút

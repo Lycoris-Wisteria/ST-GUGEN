@@ -1,0 +1,15 @@
+2026-12-22 10:33:52 ===== Yelp-PA | AGRAN_gd2_seed43 =====
+2026-12-22 10:33:52 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:33:52 Cấu hình: {"data": "Yelp-PA", "model": "AGRAN", "alpha": null, "stage": 2, "seed": 43, "epochs": 9, "max_steps": 0, "hyper": {"maxlen": 50, "hidden_units": 64, "time_span": 256, "dis_span": 256, "kl_reg": 1.0, "lr": 0.001, "betas": [0.9, 0.98], "patience": 10, "anchor_num": 500, "layer_num": 3, "num_blocks": 2, "num_heads": 1, "dropout_rate": 0.2, "l2_emb": 0.001, "batch_size": 64, "epochs": 100}, "n_train": 32703, "n_eval": 5704, "nguon": "f931be811e503f486beb6121f79920a2"}
+2026-12-22 10:33:52 Số tham số: 1,273,856
+2026-12-22 10:33:55 epoch 1: loss 17.5833  lr 0.001    (2.3 giây)
+2026-12-22 10:33:57 epoch 2: loss 16.5889  lr 0.001    (2.4 giây)
+2026-12-22 10:33:59 epoch 3: loss 15.9111  lr 0.001    (2.2 giây)
+2026-12-22 10:34:02 epoch 4: loss 15.4275  lr 0.001    (2.4 giây)
+2026-12-22 10:34:04 epoch 5: loss 14.8918  lr 0.001    (2.5 giây)
+2026-12-22 10:34:07 epoch 6: loss 14.4602  lr 0.001    (2.4 giây)
+2026-12-22 10:34:09 epoch 7: loss 14.2398  lr 0.001    (2.4 giây)
+2026-12-22 10:34:11 epoch 8: loss 14.0095  lr 0.001    (2.4 giây)
+2026-12-22 10:34:14 epoch 9: loss 13.8204  lr 0.001    (2.4 giây)
+2026-12-22 10:34:15 Đã lưu model ở epoch 9: AGRAN_gd2_seed43.model.pt
+2026-12-22 10:34:15 KẾT QUẢ TEST: ACC@5 0.0224  ACC@10 0.0377  ACC@20 0.0610  MAP@5 0.0085  MAP@10 0.0105  MAP@20 0.0121  MRR 0.0157  | 0.4 phút
