@@ -1,0 +1,103 @@
+{
+ "setup": {
+  "data": "Yelp-PA-Processed",
+  "model": "HGARN",
+  "alpha": null,
+  "stage": 2,
+  "seed": 44,
+  "epochs": 6,
+  "max_steps": 0,
+  "hyper": {
+   "u_dim": 20,
+   "l_dim": 200,
+   "th_dim": 20,
+   "tw_dim": 10,
+   "c_dim": 200,
+   "nhid": 16,
+   "num_heads": 2,
+   "gat_outdim": 50,
+   "alpha": 0.2,
+   "rnn_dim": 600,
+   "rnn_layer": 1,
+   "dropout": 0.1,
+   "res_factor": 0.1,
+   "dist": 0.1,
+   "gt_w": 0.8,
+   "lam_l": 1,
+   "lam_c": 1,
+   "lr": 0.0002,
+   "weight_decay": 0.0001,
+   "step_size": 1,
+   "gamma": 0.8,
+   "batch_size": 64,
+   "epochs": 80,
+   "patience": 10,
+   "history": 0
+  },
+  "n_train": 32421,
+  "n_eval": 5648,
+  "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"
+ },
+ "metrics": {
+  "ACC@5": 0.0113314447592068,
+  "ACC@10": 0.020361189801699715,
+  "ACC@20": 0.03434844192634561,
+  "MAP@5": 0.006108356940509915,
+  "MAP@10": 0.007314009173074329,
+  "MAP@20": 0.008266716227800291,
+  "MRR": 0.01079236560254416
+ },
+ "best_epoch": null,
+ "epochs_run": 6,
+ "phut": 2.51,
+ "gpu_gb": 3.8,
+ "code": "a3fbf204bc",
+ "moi_truong": {
+  "python": "3.12.16",
+  "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.4.6",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "driver": "595.104.02",
+  "cuda": "12.6"
+ },
+ "xong_luc": "2026-12-22T11:17:51",
+ "history": [
+  {
+   "epoch": 1,
+   "lr": 0.0002,
+   "loss": 12.902934117665188,
+   "ms_buoc": 48.9
+  },
+  {
+   "epoch": 2,
+   "lr": 0.00016,
+   "loss": 12.251995500493097,
+   "ms_buoc": 49.2
+  },
+  {
+   "epoch": 3,
+   "lr": 0.00012800000000000002,
+   "loss": 11.868083163831361,
+   "ms_buoc": 50.0
+  },
+  {
+   "epoch": 4,
+   "lr": 0.00010240000000000002,
+   "loss": 11.359030217578896,
+   "ms_buoc": 52.2
+  },
+  {
+   "epoch": 5,
+   "lr": 8.192000000000003e-05,
+   "loss": 10.76106385601578,
+   "ms_buoc": 48.4
+  },
+  {
+   "epoch": 6,
+   "lr": 6.553600000000003e-05,
+   "loss": 10.207113111748027,
+   "ms_buoc": 38.5
+  }
+ ]
+}

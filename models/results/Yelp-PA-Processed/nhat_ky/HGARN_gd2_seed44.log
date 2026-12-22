@@ -1,0 +1,12 @@
+2026-12-22 11:15:21 ===== Yelp-PA-Processed | HGARN_gd2_seed44 =====
+2026-12-22 11:15:21 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 11:15:21 Cấu hình: {"data": "Yelp-PA-Processed", "model": "HGARN", "alpha": null, "stage": 2, "seed": 44, "epochs": 6, "max_steps": 0, "hyper": {"u_dim": 20, "l_dim": 200, "th_dim": 20, "tw_dim": 10, "c_dim": 200, "nhid": 16, "num_heads": 2, "gat_outdim": 50, "alpha": 0.2, "rnn_dim": 600, "rnn_layer": 1, "dropout": 0.1, "res_factor": 0.1, "dist": 0.1, "gt_w": 0.8, "lam_l": 1, "lam_c": 1, "lr": 0.0002, "weight_decay": 0.0001, "step_size": 1, "gamma": 0.8, "batch_size": 64, "epochs": 80, "patience": 10, "history": 0}, "n_train": 32421, "n_eval": 5648, "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"}
+2026-12-22 11:15:21 Số tham số: 36,612,570
+2026-12-22 11:15:46 epoch 1: loss 12.9029  lr 0.0002    (24.8 giây)
+2026-12-22 11:16:11 epoch 2: loss 12.2520  lr 0.00016    (25.0 giây)
+2026-12-22 11:16:36 epoch 3: loss 11.8681  lr 0.00013    (25.4 giây)
+2026-12-22 11:17:03 epoch 4: loss 11.3590  lr 0.0001    (26.4 giây)
+2026-12-22 11:17:27 epoch 5: loss 10.7611  lr 8.2e-05    (24.6 giây)
+2026-12-22 11:17:47 epoch 6: loss 10.2071  lr 6.6e-05    (19.5 giây)
+2026-12-22 11:17:51 Đã lưu model ở epoch 6: HGARN_gd2_seed44.model.pt
+2026-12-22 11:17:51 KẾT QUẢ TEST: ACC@5 0.0113  ACC@10 0.0204  ACC@20 0.0343  MAP@5 0.0061  MAP@10 0.0073  MAP@20 0.0083  MRR 0.0108  | 2.5 phút

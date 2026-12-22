@@ -1,0 +1,94 @@
+{
+ "setup": {
+  "data": "Yelp-PA-Processed",
+  "model": "SNPM",
+  "alpha": null,
+  "stage": 2,
+  "seed": 44,
+  "epochs": 5,
+  "max_steps": 0,
+  "hyper": {
+   "hidden": 20,
+   "k": 6,
+   "window": 20,
+   "lambda_t": 0.1,
+   "lambda_s": 1000,
+   "l2": 1.5e-06,
+   "lr": 0.01,
+   "milestones": [
+    20,
+    30,
+    40,
+    50
+   ],
+   "gamma": 0.2,
+   "batch_size": 200,
+   "epochs": 100,
+   "patience": 10,
+   "kge_steps": 2000,
+   "clusters": 200,
+   "graph_epochs": 30,
+   "graph_lr": 0.002,
+   "graph_seed": 42
+  },
+  "n_train": 32421,
+  "n_eval": 5648,
+  "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"
+ },
+ "metrics": {
+  "ACC@5": 0.01504957507082153,
+  "ACC@10": 0.02531869688385269,
+  "ACC@20": 0.04514872521246459,
+  "MAP@5": 0.007061496694995277,
+  "MAP@10": 0.008358978034084266,
+  "MAP@20": 0.00967730643579625,
+  "MRR": 0.012771597613788576
+ },
+ "best_epoch": null,
+ "epochs_run": 5,
+ "phut": 3.4,
+ "gpu_gb": 1.6,
+ "code": "e0f2def981",
+ "moi_truong": {
+  "python": "3.12.16",
+  "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.4.6",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "driver": "595.104.02",
+  "cuda": "12.6"
+ },
+ "xong_luc": "2026-12-22T11:26:14",
+ "history": [
+  {
+   "epoch": 1,
+   "lr": 0.01,
+   "loss": 9.65721263056216,
+   "ms_buoc": 462.5
+  },
+  {
+   "epoch": 2,
+   "lr": 0.01,
+   "loss": 8.801846048106318,
+   "ms_buoc": 459.8
+  },
+  {
+   "epoch": 3,
+   "lr": 0.01,
+   "loss": 8.348494156547215,
+   "ms_buoc": 458.6
+  },
+  {
+   "epoch": 4,
+   "lr": 0.01,
+   "loss": 7.9932078485903535,
+   "ms_buoc": 456.6
+  },
+  {
+   "epoch": 5,
+   "lr": 0.01,
+   "loss": 7.715365865956182,
+   "ms_buoc": 309.4
+  }
+ ]
+}

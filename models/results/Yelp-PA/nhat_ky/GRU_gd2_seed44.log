@@ -1,0 +1,12 @@
+2026-12-22 19:01:26 ===== Yelp-PA | GRU_gd2_seed44 =====
+2026-12-22 19:01:26 Môi trường: {"python": "3.10.12", "he_dieu_hanh": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35", "torch": "2.14.1+cu126", "numpy": "2.2.6", "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU", "driver": "560.94", "cuda": "12.6"}
+2026-12-22 19:01:26 Cấu hình: {"data": "Yelp-PA", "model": "GRU", "alpha": null, "stage": 2, "seed": 44, "epochs": 6, "max_steps": 0, "hyper": {"embed_size_user": 150, "embed_size_poi": 100, "embed_size_cat": 200, "embed_size_hour": 24, "embed_size_week": 7, "hid_dim": 128, "rnn_layers": 2, "dropout": 0.5, "batch_size": 32, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "weight_decay": 0, "epochs": 100, "patience": 10}, "n_train": 32703, "n_eval": 5704, "nguon": "f931be811e503f486beb6121f79920a2"}
+2026-12-22 19:01:26 Số tham số: 5,237,171
+2026-12-22 19:01:32 epoch 1: loss 9.0422  lr 0.001    (6.3 giây)
+2026-12-22 19:01:38 epoch 2: loss 8.5497  lr 0.001    (5.5 giây)
+2026-12-22 19:01:43 epoch 3: loss 8.1451  lr 0.001    (5.3 giây)
+2026-12-22 19:01:49 epoch 4: loss 7.7390  lr 0.001    (5.4 giây)
+2026-12-22 19:01:54 epoch 5: loss 7.3902  lr 0.001    (5.5 giây)
+2026-12-22 19:01:59 epoch 6: loss 7.0907  lr 0.001    (5.4 giây)
+2026-12-22 19:02:00 Đã lưu model ở epoch 6: GRU_gd2_seed44.model.pt
+2026-12-22 19:02:00 KẾT QUẢ TEST: ACC@5 0.0107  ACC@10 0.0195  ACC@20 0.0323  MAP@5 0.0060  MAP@10 0.0071  MAP@20 0.0080  MRR 0.0107  | 0.6 phút

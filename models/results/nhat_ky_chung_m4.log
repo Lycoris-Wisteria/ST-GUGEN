@@ -1,0 +1,130 @@
+2026-12-22 10:20:29 ===== --data Yelp-PA --model GUGEN GUGEN+S AGRAN GETNext HGARN SNPM --parallel 3 --set GUGEN.batch_size=256 GUGEN+S.batch_size=256 | 18 việc làm được ngay | 3 tiến trình =====
+2026-12-22 10:20:30 BẮT ĐẦU  Yelp-PA | GUGEN_gd1_seed42
+2026-12-22 10:20:33 BẮT ĐẦU  Yelp-PA | GUGEN_gd1_seed43
+2026-12-22 10:20:36 BẮT ĐẦU  Yelp-PA | GUGEN_gd1_seed44
+2026-12-22 10:24:17 XONG     Yelp-PA | GUGEN_gd1_seed44 | 3.6 phút, 14 epoch | MRR val 0.0108
+2026-12-22 10:24:17 BẮT ĐẦU  Yelp-PA | GUGEN+S_gd1_seed42
+2026-12-22 10:25:23 XONG     Yelp-PA | GUGEN_gd1_seed42 | 4.8 phút, 19 epoch | MRR val 0.0118
+2026-12-22 10:25:23 BẮT ĐẦU  Yelp-PA | GUGEN+S_gd1_seed43
+2026-12-22 10:25:59 XONG     Yelp-PA | GUGEN_gd1_seed43 | 5.4 phút, 21 epoch | MRR val 0.0094
+2026-12-22 10:26:00 BẮT ĐẦU  Yelp-PA | GUGEN_gd2_seed42
+2026-12-22 10:28:30 XONG     Yelp-PA | GUGEN_gd2_seed42 | 2.5 phút, 9 epoch | MRR TEST 0.0087
+2026-12-22 10:28:30 BẮT ĐẦU  Yelp-PA | GUGEN_gd2_seed43
+2026-12-22 10:29:46 XONG     Yelp-PA | GUGEN+S_gd1_seed42 | 5.5 phút, 21 epoch | MRR val 0.0109
+2026-12-22 10:29:47 BẮT ĐẦU  Yelp-PA | GUGEN_gd2_seed44
+2026-12-22 10:30:54 XONG     Yelp-PA | GUGEN+S_gd1_seed43 | 5.5 phút, 21 epoch | MRR val 0.0093
+2026-12-22 10:30:54 BẮT ĐẦU  Yelp-PA | GUGEN+S_gd1_seed44
+2026-12-22 10:31:02 XONG     Yelp-PA | GUGEN_gd2_seed43 | 2.5 phút, 9 epoch | MRR TEST 0.0100
+2026-12-22 10:31:02 BẮT ĐẦU  Yelp-PA | AGRAN_gd1_seed42
+2026-12-22 10:32:14 XONG     Yelp-PA | AGRAN_gd1_seed42 | 1.2 phút, 19 epoch | MRR val 0.0144
+2026-12-22 10:32:15 BẮT ĐẦU  Yelp-PA | AGRAN_gd1_seed43
+2026-12-22 10:32:21 XONG     Yelp-PA | GUGEN_gd2_seed44 | 2.6 phút, 9 epoch | MRR TEST 0.0090
+2026-12-22 10:32:21 BẮT ĐẦU  Yelp-PA | AGRAN_gd1_seed44
+2026-12-22 10:33:27 XONG     Yelp-PA | AGRAN_gd1_seed44 | 1.1 phút, 17 epoch | MRR val 0.0137
+2026-12-22 10:33:27 BẮT ĐẦU  Yelp-PA | GETNext_gd1_seed42
+2026-12-22 10:33:31 XONG     Yelp-PA | AGRAN_gd1_seed43 | 1.3 phút, 21 epoch | MRR val 0.0156
+2026-12-22 10:33:32 BẮT ĐẦU  Yelp-PA | AGRAN_gd2_seed42
+2026-12-22 10:33:52 XONG     Yelp-PA | AGRAN_gd2_seed42 | 0.3 phút, 9 epoch | MRR TEST 0.0153
+2026-12-22 10:33:52 BẮT ĐẦU  Yelp-PA | AGRAN_gd2_seed43
+2026-12-22 10:34:15 XONG     Yelp-PA | AGRAN_gd2_seed43 | 0.4 phút, 9 epoch | MRR TEST 0.0157
+2026-12-22 10:34:15 BẮT ĐẦU  Yelp-PA | AGRAN_gd2_seed44
+2026-12-22 10:34:34 XONG     Yelp-PA | GUGEN+S_gd1_seed44 | 3.7 phút, 14 epoch | MRR val 0.0108
+2026-12-22 10:34:34 BẮT ĐẦU  Yelp-PA | GUGEN+S_gd2_seed42
+2026-12-22 10:34:37 XONG     Yelp-PA | AGRAN_gd2_seed44 | 0.4 phút, 9 epoch | MRR TEST 0.0151
+2026-12-22 10:34:37 BẮT ĐẦU  Yelp-PA | GUGEN+S_gd2_seed43
+2026-12-22 10:37:05 XONG     Yelp-PA | GUGEN+S_gd2_seed42 | 2.5 phút, 11 epoch | MRR TEST 0.0091
+2026-12-22 10:37:05 BẮT ĐẦU  Yelp-PA | GUGEN+S_gd2_seed44
+2026-12-22 10:37:07 XONG     Yelp-PA | GUGEN+S_gd2_seed43 | 2.5 phút, 11 epoch | MRR TEST 0.0098
+2026-12-22 10:37:07 BẮT ĐẦU  Yelp-PA | GETNext_gd1_seed43
+2026-12-22 10:39:09 XONG     Yelp-PA | GUGEN+S_gd2_seed44 | 2.1 phút, 11 epoch | MRR TEST 0.0088
+2026-12-22 10:39:09 BẮT ĐẦU  Yelp-PA | GETNext_gd1_seed44
+2026-12-22 10:41:54 XONG     Yelp-PA | GETNext_gd1_seed42 | 8.4 phút, 15 epoch | MRR val 0.0126
+2026-12-22 10:41:54 BẮT ĐẦU  Yelp-PA | HGARN_gd1_seed42
+2026-12-22 10:42:05 LỖI      Yelp-PA | HGARN_gd1_seed42 | IndexError: Dimension out of range (expected to be in range of [-1, 0], but got 1)
+2026-12-22 10:42:06 BẮT ĐẦU  Yelp-PA | HGARN_gd1_seed43
+2026-12-22 10:42:20 LỖI      Yelp-PA | HGARN_gd1_seed43 | IndexError: Dimension out of range (expected to be in range of [-1, 0], but got 1)
+2026-12-22 10:42:20 BẮT ĐẦU  Yelp-PA | HGARN_gd1_seed44
+2026-12-22 10:42:23 LỖI      Yelp-PA | HGARN_gd1_seed44 | IndexError: Dimension out of range (expected to be in range of [-1, 0], but got 1)
+2026-12-22 10:42:23 BẮT ĐẦU  Yelp-PA | SNPM_gd1_seed42
+2026-12-22 10:43:10 XONG     Yelp-PA | GETNext_gd1_seed43 | 6.0 phút, 12 epoch | MRR val 0.0127
+2026-12-22 10:43:10 BẮT ĐẦU  Yelp-PA | SNPM_gd1_seed43
+2026-12-22 10:46:30 XONG     Yelp-PA | SNPM_gd1_seed42 | 4.1 phút, 18 epoch | MRR val 0.0140
+2026-12-22 10:46:30 BẮT ĐẦU  Yelp-PA | SNPM_gd1_seed44
+2026-12-22 10:47:18 XONG     Yelp-PA | GETNext_gd1_seed44 | 8.2 phút, 11 epoch | MRR val 0.0137
+2026-12-22 10:47:18 BẮT ĐẦU  Yelp-PA | GETNext_gd2_seed42
+2026-12-22 10:48:09 XONG     Yelp-PA | SNPM_gd1_seed43 | 5.0 phút, 20 epoch | MRR val 0.0148
+2026-12-22 10:48:09 BẮT ĐẦU  Yelp-PA | GETNext_gd2_seed43
+2026-12-22 10:49:07 XONG     Yelp-PA | SNPM_gd1_seed44 | 2.6 phút, 18 epoch | MRR val 0.0128
+2026-12-22 10:49:08 BẮT ĐẦU  Yelp-PA | GETNext_gd2_seed44
+2026-12-22 10:49:23 XONG     Yelp-PA | GETNext_gd2_seed42 | 2.1 phút, 2 epoch | MRR TEST 0.0134
+2026-12-22 10:49:24 BẮT ĐẦU  Yelp-PA | SNPM_gd2_seed42
+2026-12-22 10:49:59 XONG     Yelp-PA | GETNext_gd2_seed43 | 1.8 phút, 2 epoch | MRR TEST 0.0106
+2026-12-22 10:49:59 BẮT ĐẦU  Yelp-PA | SNPM_gd2_seed43
+2026-12-22 10:51:09 XONG     Yelp-PA | GETNext_gd2_seed44 | 2.0 phút, 2 epoch | MRR TEST 0.0104
+2026-12-22 10:51:09 BẮT ĐẦU  Yelp-PA | SNPM_gd2_seed44
+2026-12-22 10:51:55 XONG     Yelp-PA | SNPM_gd2_seed42 | 2.5 phút, 8 epoch | MRR TEST 0.0146
+2026-12-22 10:52:39 XONG     Yelp-PA | SNPM_gd2_seed43 | 2.7 phút, 8 epoch | MRR TEST 0.0143
+2026-12-22 10:53:20 XONG     Yelp-PA | SNPM_gd2_seed44 | 2.2 phút, 8 epoch | MRR TEST 0.0150
+2026-12-22 10:53:36 ===== --data Yelp-PA-Processed --model AGRAN GETNext HGARN SNPM --parallel 3 | 12 việc làm được ngay | 3 tiến trình =====
+2026-12-22 10:53:38 BẮT ĐẦU  Yelp-PA-Processed | AGRAN_gd1_seed42
+2026-12-22 10:53:41 BẮT ĐẦU  Yelp-PA-Processed | AGRAN_gd1_seed43
+2026-12-22 10:53:44 BẮT ĐẦU  Yelp-PA-Processed | AGRAN_gd1_seed44
+2026-12-22 10:54:53 XONG     Yelp-PA-Processed | AGRAN_gd1_seed44 | 1.1 phút, 17 epoch | MRR val 0.0147
+2026-12-22 10:54:53 BẮT ĐẦU  Yelp-PA-Processed | GETNext_gd1_seed42
+2026-12-22 10:55:06 XONG     Yelp-PA-Processed | AGRAN_gd1_seed42 | 1.4 phút, 24 epoch | MRR val 0.0149
+2026-12-22 10:55:06 BẮT ĐẦU  Yelp-PA-Processed | GETNext_gd1_seed43
+2026-12-22 10:55:16 XONG     Yelp-PA-Processed | AGRAN_gd1_seed43 | 1.6 phút, 27 epoch | MRR val 0.0135
+2026-12-22 10:55:16 BẮT ĐẦU  Yelp-PA-Processed | AGRAN_gd2_seed42
+2026-12-22 10:55:42 XONG     Yelp-PA-Processed | AGRAN_gd2_seed42 | 0.4 phút, 14 epoch | MRR TEST 0.0155
+2026-12-22 10:55:42 BẮT ĐẦU  Yelp-PA-Processed | AGRAN_gd2_seed43
+2026-12-22 10:56:08 XONG     Yelp-PA-Processed | AGRAN_gd2_seed43 | 0.4 phút, 14 epoch | MRR TEST 0.0147
+2026-12-22 10:56:08 BẮT ĐẦU  Yelp-PA-Processed | AGRAN_gd2_seed44
+2026-12-22 10:56:34 XONG     Yelp-PA-Processed | AGRAN_gd2_seed44 | 0.4 phút, 14 epoch | MRR TEST 0.0152
+2026-12-22 10:56:34 BẮT ĐẦU  Yelp-PA-Processed | GETNext_gd1_seed44
+2026-12-22 11:00:11 XONG     Yelp-PA-Processed | GETNext_gd1_seed42 | 5.3 phút, 12 epoch | MRR val 0.0142
+2026-12-22 11:00:11 BẮT ĐẦU  Yelp-PA-Processed | HGARN_gd1_seed42
+2026-12-22 11:04:38 XONG     Yelp-PA-Processed | HGARN_gd1_seed42 | 4.4 phút, 20 epoch | MRR val 0.0122
+2026-12-22 11:04:38 BẮT ĐẦU  Yelp-PA-Processed | HGARN_gd1_seed43
+2026-12-22 11:06:07 XONG     Yelp-PA-Processed | GETNext_gd1_seed43 | 11.0 phút, 21 epoch | MRR val 0.0147
+2026-12-22 11:06:07 BẮT ĐẦU  Yelp-PA-Processed | HGARN_gd1_seed44
+2026-12-22 11:08:48 XONG     Yelp-PA-Processed | GETNext_gd1_seed44 | 12.2 phút, 21 epoch | MRR val 0.0139
+2026-12-22 11:08:48 BẮT ĐẦU  Yelp-PA-Processed | GETNext_gd2_seed42
+2026-12-22 11:08:53 XONG     Yelp-PA-Processed | HGARN_gd1_seed43 | 4.2 phút, 16 epoch | MRR val 0.0117
+2026-12-22 11:08:53 BẮT ĐẦU  Yelp-PA-Processed | GETNext_gd2_seed43
+2026-12-22 11:09:44 XONG     Yelp-PA-Processed | HGARN_gd1_seed44 | 3.6 phút, 13 epoch | MRR val 0.0113
+2026-12-22 11:09:44 BẮT ĐẦU  Yelp-PA-Processed | GETNext_gd2_seed44
+2026-12-22 11:13:43 XONG     Yelp-PA-Processed | GETNext_gd2_seed42 | 4.9 phút, 11 epoch | MRR TEST 0.0118
+2026-12-22 11:13:43 BẮT ĐẦU  Yelp-PA-Processed | HGARN_gd2_seed42
+2026-12-22 11:13:47 XONG     Yelp-PA-Processed | GETNext_gd2_seed43 | 4.9 phút, 11 epoch | MRR TEST 0.0107
+2026-12-22 11:13:47 BẮT ĐẦU  Yelp-PA-Processed | HGARN_gd2_seed43
+2026-12-22 11:15:20 XONG     Yelp-PA-Processed | GETNext_gd2_seed44 | 5.6 phút, 11 epoch | MRR TEST 0.0106
+2026-12-22 11:15:21 BẮT ĐẦU  Yelp-PA-Processed | HGARN_gd2_seed44
+2026-12-22 11:15:44 XONG     Yelp-PA-Processed | HGARN_gd2_seed42 | 2.0 phút, 6 epoch | MRR TEST 0.0091
+2026-12-22 11:15:44 BẮT ĐẦU  Yelp-PA-Processed | SNPM_gd1_seed42
+2026-12-22 11:15:48 XONG     Yelp-PA-Processed | HGARN_gd2_seed43 | 2.0 phút, 6 epoch | MRR TEST 0.0093
+2026-12-22 11:15:49 BẮT ĐẦU  Yelp-PA-Processed | SNPM_gd1_seed43
+2026-12-22 11:17:51 XONG     Yelp-PA-Processed | HGARN_gd2_seed44 | 2.5 phút, 6 epoch | MRR TEST 0.0108
+2026-12-22 11:17:51 BẮT ĐẦU  Yelp-PA-Processed | SNPM_gd1_seed44
+2026-12-22 11:20:58 XONG     Yelp-PA-Processed | SNPM_gd1_seed42 | 5.2 phút, 17 epoch | MRR val 0.0129
+2026-12-22 11:21:40 XONG     Yelp-PA-Processed | SNPM_gd1_seed43 | 5.8 phút, 15 epoch | MRR val 0.0132
+2026-12-22 11:22:42 XONG     Yelp-PA-Processed | SNPM_gd1_seed44 | 4.8 phút, 15 epoch | MRR val 0.0134
+2026-12-22 11:22:42 BẮT ĐẦU  Yelp-PA-Processed | SNPM_gd2_seed42
+2026-12-22 11:22:48 BẮT ĐẦU  Yelp-PA-Processed | SNPM_gd2_seed43
+2026-12-22 11:22:50 BẮT ĐẦU  Yelp-PA-Processed | SNPM_gd2_seed44
+2026-12-22 11:26:04 XONG     Yelp-PA-Processed | SNPM_gd2_seed42 | 3.4 phút, 5 epoch | MRR TEST 0.0137
+2026-12-22 11:26:13 XONG     Yelp-PA-Processed | SNPM_gd2_seed43 | 3.4 phút, 5 epoch | MRR TEST 0.0132
+2026-12-22 11:26:14 XONG     Yelp-PA-Processed | SNPM_gd2_seed44 | 3.4 phút, 5 epoch | MRR TEST 0.0128
+2026-12-22 11:42:34 ===== --data Yelp-PA --model GUGEN GUGEN+S AGRAN GETNext HGARN SNPM --parallel 3 --set GUGEN.batch_size=256 GUGEN+S.batch_size=256 | 3 việc làm được ngay | 3 tiến trình =====
+2026-12-22 11:42:36 BẮT ĐẦU  Yelp-PA | HGARN_gd1_seed42
+2026-12-22 11:42:39 BẮT ĐẦU  Yelp-PA | HGARN_gd1_seed43
+2026-12-22 11:42:42 BẮT ĐẦU  Yelp-PA | HGARN_gd1_seed44
+2026-12-22 11:48:27 XONG     Yelp-PA | HGARN_gd1_seed43 | 5.8 phút, 13 epoch | MRR val 0.0103
+2026-12-22 11:48:59 XONG     Yelp-PA | HGARN_gd1_seed42 | 6.4 phút, 15 epoch | MRR val 0.0111
+2026-12-22 11:49:05 XONG     Yelp-PA | HGARN_gd1_seed44 | 6.4 phút, 15 epoch | MRR val 0.0108
+2026-12-22 11:49:06 BẮT ĐẦU  Yelp-PA | HGARN_gd2_seed42
+2026-12-22 11:49:08 BẮT ĐẦU  Yelp-PA | HGARN_gd2_seed43
+2026-12-22 11:49:10 BẮT ĐẦU  Yelp-PA | HGARN_gd2_seed44
+2026-12-22 11:51:30 XONG     Yelp-PA | HGARN_gd2_seed42 | 2.4 phút, 5 epoch | MRR TEST 0.0091
+2026-12-22 11:51:32 XONG     Yelp-PA | HGARN_gd2_seed43 | 2.4 phút, 5 epoch | MRR TEST 0.0094
+2026-12-22 11:51:33 XONG     Yelp-PA | HGARN_gd2_seed44 | 2.4 phút, 5 epoch | MRR TEST 0.0094
+2026-12-22 11:51:48 ===== --data Yelp-PA-Processed --model AGRAN GETNext HGARN SNPM --parallel 3 | 0 việc làm được ngay | 3 tiến trình =====

@@ -1,0 +1,25 @@
+# Dữ liệu (điều khoản Yelp không cho chia sẻ lại) và đầu vào dựng từ dữ liệu
+/data/
+/processed/
+*.parquet
+*.pkl
+
+# Model đã train, file nén
+*.pt
+*.pth
+*.tar
+*.tgz
+*.zip
+model/
+run_log/
+
+# Môi trường, file tạm
+.venv/
+__pycache__/
+.vscode/
+.idea/
+
+# Khóa và mật khẩu
+.env
+*.pem
+id_*

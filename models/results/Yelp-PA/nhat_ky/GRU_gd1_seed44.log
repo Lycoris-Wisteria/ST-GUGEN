@@ -1,0 +1,25 @@
+2026-12-22 18:58:39 ===== Yelp-PA | GRU_gd1_seed44 =====
+2026-12-22 18:58:39 Môi trường: {"python": "3.10.12", "he_dieu_hanh": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35", "torch": "2.14.1+cu126", "numpy": "2.2.6", "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU", "driver": "560.94", "cuda": "12.6"}
+2026-12-22 18:58:39 Cấu hình: {"data": "Yelp-PA", "model": "GRU", "alpha": null, "stage": 1, "seed": 44, "epochs": null, "max_steps": 0, "hyper": {"embed_size_user": 150, "embed_size_poi": 100, "embed_size_cat": 200, "embed_size_hour": 24, "embed_size_week": 7, "hid_dim": 128, "rnn_layers": 2, "dropout": 0.5, "batch_size": 32, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "weight_decay": 0, "epochs": 100, "patience": 10}, "n_train": 29377, "n_eval": 3326, "nguon": "f931be811e503f486beb6121f79920a2"}
+2026-12-22 18:58:39 Số tham số: 5,237,171
+2026-12-22 18:58:44 epoch 1: loss 9.0352  lr 0.001  ACC@5 0.0093  ACC@10 0.0174  ACC@20 0.0274  MAP@5 0.0039  MAP@10 0.0049  MAP@20 0.0055  MRR 0.0079  (5.3 giây)
+2026-12-22 18:58:49 epoch 2: loss 8.5321  lr 0.001  ACC@5 0.0120  ACC@10 0.0204  ACC@20 0.0349  MAP@5 0.0058  MAP@10 0.0070  MAP@20 0.0080  MRR 0.0106  (5.3 giây)
+2026-12-22 18:58:54 epoch 3: loss 8.1244  lr 0.001  ACC@5 0.0108  ACC@10 0.0183  ACC@20 0.0322  MAP@5 0.0063  MAP@10 0.0073  MAP@20 0.0083  MRR 0.0109  (5.3 giây)
+2026-12-22 18:59:01 epoch 4: loss 7.7093  lr 0.001  ACC@5 0.0123  ACC@10 0.0195  ACC@20 0.0340  MAP@5 0.0059  MAP@10 0.0069  MAP@20 0.0078  MRR 0.0104  (6.6 giây)
+2026-12-22 18:59:06 epoch 5: loss 7.3448  lr 0.001  ACC@5 0.0123  ACC@10 0.0192  ACC@20 0.0307  MAP@5 0.0060  MAP@10 0.0070  MAP@20 0.0078  MRR 0.0104  (5.3 giây)
+2026-12-22 18:59:12 epoch 6: loss 7.0356  lr 0.001  ACC@5 0.0114  ACC@10 0.0210  ACC@20 0.0322  MAP@5 0.0058  MAP@10 0.0071  MAP@20 0.0078  MRR 0.0103  (5.3 giây)
+2026-12-22 18:59:17 epoch 7: loss 6.7669  lr 0.001  ACC@5 0.0129  ACC@10 0.0207  ACC@20 0.0325  MAP@5 0.0061  MAP@10 0.0071  MAP@20 0.0079  MRR 0.0103  (5.3 giây)
+2026-12-22 18:59:22 epoch 8: loss 6.5249  lr 0.001  ACC@5 0.0123  ACC@10 0.0201  ACC@20 0.0316  MAP@5 0.0077  MAP@10 0.0087  MAP@20 0.0094  MRR 0.0119  (5.4 giây)
+2026-12-22 18:59:28 epoch 9: loss 6.3172  lr 0.001  ACC@5 0.0117  ACC@10 0.0198  ACC@20 0.0322  MAP@5 0.0062  MAP@10 0.0072  MAP@20 0.0080  MRR 0.0105  (5.4 giây)
+2026-12-22 18:59:34 epoch 10: loss 6.1281  lr 0.001  ACC@5 0.0108  ACC@10 0.0174  ACC@20 0.0283  MAP@5 0.0055  MAP@10 0.0064  MAP@20 0.0071  MRR 0.0096  (6.6 giây)
+2026-12-22 18:59:40 epoch 11: loss 5.7950  lr 0.0005  ACC@5 0.0123  ACC@10 0.0171  ACC@20 0.0298  MAP@5 0.0060  MAP@10 0.0067  MAP@20 0.0075  MRR 0.0100  (5.3 giây)
+2026-12-22 18:59:45 epoch 12: loss 5.6581  lr 0.0005  ACC@5 0.0102  ACC@10 0.0174  ACC@20 0.0286  MAP@5 0.0052  MAP@10 0.0061  MAP@20 0.0069  MRR 0.0094  (5.2 giây)
+2026-12-22 18:59:50 epoch 13: loss 5.5498  lr 0.0005  ACC@5 0.0102  ACC@10 0.0177  ACC@20 0.0289  MAP@5 0.0048  MAP@10 0.0059  MAP@20 0.0066  MRR 0.0090  (5.1 giây)
+2026-12-22 18:59:55 epoch 14: loss 5.4641  lr 0.0005  ACC@5 0.0099  ACC@10 0.0189  ACC@20 0.0286  MAP@5 0.0053  MAP@10 0.0065  MAP@20 0.0071  MRR 0.0097  (5.2 giây)
+2026-12-22 19:00:00 epoch 15: loss 5.3746  lr 0.0005  ACC@5 0.0096  ACC@10 0.0174  ACC@20 0.0298  MAP@5 0.0040  MAP@10 0.0051  MAP@20 0.0059  MRR 0.0083  (5.2 giây)
+2026-12-22 19:00:05 epoch 16: loss 5.3058  lr 0.0005  ACC@5 0.0099  ACC@10 0.0195  ACC@20 0.0304  MAP@5 0.0049  MAP@10 0.0062  MAP@20 0.0068  MRR 0.0093  (5.2 giây)
+2026-12-22 19:00:11 epoch 17: loss 5.2251  lr 0.0005  ACC@5 0.0090  ACC@10 0.0177  ACC@20 0.0280  MAP@5 0.0050  MAP@10 0.0062  MAP@20 0.0069  MRR 0.0094  (5.1 giây)
+2026-12-22 19:00:16 epoch 18: loss 5.1603  lr 0.0005  ACC@5 0.0105  ACC@10 0.0189  ACC@20 0.0280  MAP@5 0.0052  MAP@10 0.0063  MAP@20 0.0069  MRR 0.0095  (5.2 giây)
+2026-12-22 19:00:16 Dừng sớm: MRR val không tăng trong 10 epoch
+2026-12-22 19:00:16 Đã lưu model ở epoch 8: GRU_gd1_seed44.model.pt
+2026-12-22 19:00:16 KẾT QUẢ val (epoch 8): ACC@5 0.0123  ACC@10 0.0201  ACC@20 0.0316  MAP@5 0.0077  MAP@10 0.0087  MAP@20 0.0094  MRR 0.0119  | 1.6 phút

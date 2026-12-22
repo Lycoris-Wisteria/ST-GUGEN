@@ -1,0 +1,73 @@
+2026-12-22 10:22:52 ===== --data Yelp-PA --model ST-GUGEN --parallel 3 --set ST-GUGEN.batch_size=256 | 33 việc làm được ngay | 3 tiến trình =====
+2026-12-22 10:22:54 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.0_gd1_seed42
+2026-12-22 10:22:57 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.0_gd1_seed43
+2026-12-22 10:23:00 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.0_gd1_seed44
+2026-12-22 10:27:03 XONG     Yelp-PA | ST-GUGEN_a0.0_gd1_seed43 | 4.1 phút, 13 epoch | MRR val 0.0091
+2026-12-22 10:27:04 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.1_gd1_seed42
+2026-12-22 10:27:14 XONG     Yelp-PA | ST-GUGEN_a0.0_gd1_seed44 | 4.2 phút, 14 epoch | MRR val 0.0109
+2026-12-22 10:27:14 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.1_gd1_seed43
+2026-12-22 10:29:25 XONG     Yelp-PA | ST-GUGEN_a0.0_gd1_seed42 | 6.5 phút, 21 epoch | MRR val 0.0111
+2026-12-22 10:29:25 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.1_gd1_seed44
+2026-12-22 10:33:30 XONG     Yelp-PA | ST-GUGEN_a0.1_gd1_seed42 | 6.4 phút, 21 epoch | MRR val 0.0114
+2026-12-22 10:33:30 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.2_gd1_seed42
+2026-12-22 10:33:41 XONG     Yelp-PA | ST-GUGEN_a0.1_gd1_seed43 | 6.5 phút, 21 epoch | MRR val 0.0095
+2026-12-22 10:33:42 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.2_gd1_seed43
+2026-12-22 10:33:49 XONG     Yelp-PA | ST-GUGEN_a0.1_gd1_seed44 | 4.4 phút, 14 epoch | MRR val 0.0110
+2026-12-22 10:33:49 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.2_gd1_seed44
+2026-12-22 10:37:42 XONG     Yelp-PA | ST-GUGEN_a0.2_gd1_seed43 | 4.0 phút, 13 epoch | MRR val 0.0092
+2026-12-22 10:37:43 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.3_gd1_seed42
+2026-12-22 10:38:19 XONG     Yelp-PA | ST-GUGEN_a0.2_gd1_seed44 | 4.5 phút, 14 epoch | MRR val 0.0113
+2026-12-22 10:38:19 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.3_gd1_seed43
+2026-12-22 10:39:55 XONG     Yelp-PA | ST-GUGEN_a0.2_gd1_seed42 | 6.4 phút, 21 epoch | MRR val 0.0113
+2026-12-22 10:39:56 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.3_gd1_seed44
+2026-12-22 10:44:03 XONG     Yelp-PA | ST-GUGEN_a0.3_gd1_seed42 | 6.3 phút, 21 epoch | MRR val 0.0111
+2026-12-22 10:44:04 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.4_gd1_seed42
+2026-12-22 10:44:13 XONG     Yelp-PA | ST-GUGEN_a0.3_gd1_seed44 | 4.3 phút, 14 epoch | MRR val 0.0110
+2026-12-22 10:44:13 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.4_gd1_seed43
+2026-12-22 10:44:57 XONG     Yelp-PA | ST-GUGEN_a0.3_gd1_seed43 | 6.6 phút, 21 epoch | MRR val 0.0092
+2026-12-22 10:44:58 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.4_gd1_seed44
+2026-12-22 10:49:26 XONG     Yelp-PA | ST-GUGEN_a0.4_gd1_seed44 | 4.5 phút, 14 epoch | MRR val 0.0112
+2026-12-22 10:49:26 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.5_gd1_seed42
+2026-12-22 10:50:10 XONG     Yelp-PA | ST-GUGEN_a0.4_gd1_seed42 | 6.1 phút, 21 epoch | MRR val 0.0113
+2026-12-22 10:50:10 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.5_gd1_seed43
+2026-12-22 10:50:39 XONG     Yelp-PA | ST-GUGEN_a0.4_gd1_seed43 | 6.4 phút, 21 epoch | MRR val 0.0093
+2026-12-22 10:50:40 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.5_gd1_seed44
+2026-12-22 10:53:31 XONG     Yelp-PA | ST-GUGEN_a0.5_gd1_seed42 | 4.1 phút, 13 epoch | MRR val 0.0112
+2026-12-22 10:53:31 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.6_gd1_seed42
+2026-12-22 10:54:56 XONG     Yelp-PA | ST-GUGEN_a0.5_gd1_seed44 | 4.3 phút, 14 epoch | MRR val 0.0111
+2026-12-22 10:54:57 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.6_gd1_seed43
+2026-12-22 10:56:33 XONG     Yelp-PA | ST-GUGEN_a0.5_gd1_seed43 | 6.4 phút, 21 epoch | MRR val 0.0091
+2026-12-22 10:56:33 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.6_gd1_seed44
+2026-12-22 10:58:56 XONG     Yelp-PA | ST-GUGEN_a0.6_gd1_seed43 | 4.0 phút, 13 epoch | MRR val 0.0092
+2026-12-22 10:58:56 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.7_gd1_seed42
+2026-12-22 11:00:08 XONG     Yelp-PA | ST-GUGEN_a0.6_gd1_seed42 | 6.6 phút, 21 epoch | MRR val 0.0115
+2026-12-22 11:00:09 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.7_gd1_seed43
+2026-12-22 11:00:50 XONG     Yelp-PA | ST-GUGEN_a0.6_gd1_seed44 | 4.3 phút, 14 epoch | MRR val 0.0109
+2026-12-22 11:00:50 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.7_gd1_seed44
+2026-12-22 11:04:45 XONG     Yelp-PA | ST-GUGEN_a0.7_gd1_seed42 | 5.8 phút, 19 epoch | MRR val 0.0112
+2026-12-22 11:04:45 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.8_gd1_seed42
+2026-12-22 11:05:08 XONG     Yelp-PA | ST-GUGEN_a0.7_gd1_seed44 | 4.3 phút, 14 epoch | MRR val 0.0110
+2026-12-22 11:05:08 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.8_gd1_seed43
+2026-12-22 11:06:56 XONG     Yelp-PA | ST-GUGEN_a0.7_gd1_seed43 | 6.8 phút, 21 epoch | MRR val 0.0090
+2026-12-22 11:06:56 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.8_gd1_seed44
+2026-12-22 11:10:30 XONG     Yelp-PA | ST-GUGEN_a0.8_gd1_seed42 | 5.8 phút, 19 epoch | MRR val 0.0113
+2026-12-22 11:10:30 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.9_gd1_seed42
+2026-12-22 11:11:29 XONG     Yelp-PA | ST-GUGEN_a0.8_gd1_seed43 | 6.3 phút, 21 epoch | MRR val 0.0092
+2026-12-22 11:11:29 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.9_gd1_seed43
+2026-12-22 11:11:45 XONG     Yelp-PA | ST-GUGEN_a0.8_gd1_seed44 | 4.8 phút, 14 epoch | MRR val 0.0110
+2026-12-22 11:11:45 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.9_gd1_seed44
+2026-12-22 11:16:20 XONG     Yelp-PA | ST-GUGEN_a0.9_gd1_seed44 | 4.6 phút, 14 epoch | MRR val 0.0107
+2026-12-22 11:16:20 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a1.0_gd1_seed42
+2026-12-22 11:16:54 XONG     Yelp-PA | ST-GUGEN_a0.9_gd1_seed42 | 6.4 phút, 21 epoch | MRR val 0.0111
+2026-12-22 11:16:55 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a1.0_gd1_seed43
+2026-12-22 11:17:24 XONG     Yelp-PA | ST-GUGEN_a0.9_gd1_seed43 | 5.9 phút, 19 epoch | MRR val 0.0091
+2026-12-22 11:17:24 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a1.0_gd1_seed44
+2026-12-22 11:21:51 XONG     Yelp-PA | ST-GUGEN_a1.0_gd1_seed44 | 4.4 phút, 14 epoch | MRR val 0.0113
+2026-12-22 11:22:38 XONG     Yelp-PA | ST-GUGEN_a1.0_gd1_seed43 | 5.7 phút, 19 epoch | MRR val 0.0090
+2026-12-22 11:22:49 XONG     Yelp-PA | ST-GUGEN_a1.0_gd1_seed42 | 6.5 phút, 21 epoch | MRR val 0.0113
+2026-12-22 11:22:49 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.1_gd2_seed42
+2026-12-22 11:22:51 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.1_gd2_seed43
+2026-12-22 11:22:59 BẮT ĐẦU  Yelp-PA | ST-GUGEN_a0.1_gd2_seed44
+2026-12-22 11:26:37 XONG     Yelp-PA | ST-GUGEN_a0.1_gd2_seed42 | 3.8 phút, 11 epoch | MRR TEST 0.0093
+2026-12-22 11:26:39 XONG     Yelp-PA | ST-GUGEN_a0.1_gd2_seed43 | 3.8 phút, 11 epoch | MRR TEST 0.0099
+2026-12-22 11:26:41 XONG     Yelp-PA | ST-GUGEN_a0.1_gd2_seed44 | 3.7 phút, 11 epoch | MRR TEST 0.0085

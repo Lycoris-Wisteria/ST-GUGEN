@@ -1,0 +1,20 @@
+2026-12-22 10:49:42 ===== Yelp-PA-Processed | GUGEN+S_gd1_seed44 =====
+2026-12-22 10:49:42 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-5.15.0-190-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:49:42 Cấu hình: {"data": "Yelp-PA-Processed", "model": "GUGEN+S", "alpha": null, "stage": 1, "seed": 44, "epochs": null, "max_steps": 0, "hyper": {"d_user": 150, "d_poi": 100, "d_cat": 200, "d_lat": 100, "d_lon": 100, "d_hour": 24, "d_week": 7, "layers_g": 5, "layers_d": 4, "layers_u": 3, "channel": 128, "gru_layers": 2, "gru_hidden": 128, "tran_layers": 3, "tran_ffn": 1024, "tran_heads": 4, "neighbors": 20, "d_model": 1024, "dropout": 0.5, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "batch_size": 256, "epochs": 100, "patience": 10}, "n_train": 29127, "n_eval": 3294, "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"}
+2026-12-22 10:49:43 Số tham số: 58,616,280
+2026-12-22 10:50:02 epoch 1: loss 9.9208  lr 0.001  ACC@5 0.0067  ACC@10 0.0176  ACC@20 0.0301  MAP@5 0.0023  MAP@10 0.0037  MAP@20 0.0046  MRR 0.0069  (18.8 giây)
+2026-12-22 10:50:20 epoch 2: loss 9.0901  lr 0.001  ACC@5 0.0091  ACC@10 0.0161  ACC@20 0.0285  MAP@5 0.0049  MAP@10 0.0058  MAP@20 0.0067  MRR 0.0092  (18.8 giây)
+2026-12-22 10:50:39 epoch 3: loss 8.5264  lr 0.001  ACC@5 0.0134  ACC@10 0.0219  ACC@20 0.0307  MAP@5 0.0065  MAP@10 0.0076  MAP@20 0.0082  MRR 0.0107  (18.8 giây)
+2026-12-22 10:50:58 epoch 4: loss 7.9848  lr 0.001  ACC@5 0.0118  ACC@10 0.0206  ACC@20 0.0334  MAP@5 0.0063  MAP@10 0.0074  MAP@20 0.0083  MRR 0.0107  (18.6 giây)
+2026-12-22 10:51:16 epoch 5: loss 7.4767  lr 0.001  ACC@5 0.0115  ACC@10 0.0203  ACC@20 0.0310  MAP@5 0.0053  MAP@10 0.0064  MAP@20 0.0072  MRR 0.0096  (18.5 giây)
+2026-12-22 10:51:35 epoch 6: loss 7.0244  lr 0.001  ACC@5 0.0118  ACC@10 0.0188  ACC@20 0.0337  MAP@5 0.0053  MAP@10 0.0062  MAP@20 0.0072  MRR 0.0095  (18.6 giây)
+2026-12-22 10:51:53 epoch 7: loss 6.6393  lr 0.001  ACC@5 0.0128  ACC@10 0.0203  ACC@20 0.0337  MAP@5 0.0064  MAP@10 0.0074  MAP@20 0.0083  MRR 0.0106  (18.7 giây)
+2026-12-22 10:52:12 epoch 8: loss 6.3048  lr 0.001  ACC@5 0.0128  ACC@10 0.0194  ACC@20 0.0307  MAP@5 0.0063  MAP@10 0.0072  MAP@20 0.0080  MRR 0.0104  (18.5 giây)
+2026-12-22 10:52:31 epoch 9: loss 6.0138  lr 0.001  ACC@5 0.0112  ACC@10 0.0176  ACC@20 0.0282  MAP@5 0.0058  MAP@10 0.0065  MAP@20 0.0073  MRR 0.0097  (19.0 giây)
+2026-12-22 10:52:50 epoch 10: loss 5.7559  lr 0.001  ACC@5 0.0097  ACC@10 0.0155  ACC@20 0.0301  MAP@5 0.0059  MAP@10 0.0066  MAP@20 0.0076  MRR 0.0100  (18.6 giây)
+2026-12-22 10:53:08 epoch 11: loss 5.4287  lr 0.0005  ACC@5 0.0094  ACC@10 0.0176  ACC@20 0.0307  MAP@5 0.0049  MAP@10 0.0059  MAP@20 0.0068  MRR 0.0092  (18.3 giây)
+2026-12-22 10:53:27 epoch 12: loss 5.3045  lr 0.0005  ACC@5 0.0091  ACC@10 0.0182  ACC@20 0.0298  MAP@5 0.0049  MAP@10 0.0060  MAP@20 0.0068  MRR 0.0092  (18.9 giây)
+2026-12-22 10:53:46 epoch 13: loss 5.1971  lr 0.0005  ACC@5 0.0088  ACC@10 0.0170  ACC@20 0.0294  MAP@5 0.0051  MAP@10 0.0061  MAP@20 0.0070  MRR 0.0094  (19.4 giây)
+2026-12-22 10:53:46 Dừng sớm: MRR val không tăng trong 10 epoch
+2026-12-22 10:53:46 Đã lưu model ở epoch 3: GUGEN+S_gd1_seed44.model.pt
+2026-12-22 10:53:46 KẾT QUẢ val (epoch 3): ACC@5 0.0134  ACC@10 0.0219  ACC@20 0.0307  MAP@5 0.0065  MAP@10 0.0076  MAP@20 0.0082  MRR 0.0107  | 4.1 phút

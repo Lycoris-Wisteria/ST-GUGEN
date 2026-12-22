@@ -1,0 +1,31 @@
+2026-12-22 10:05:07 ===== Foursqure-NYC | GUGEN_gd2_seed43 =====
+2026-12-22 10:05:07 Môi trường: {"python": "3.12.16", "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39", "torch": "2.14.1+cu126", "numpy": "2.4.6", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.104.02", "cuda": "12.6"}
+2026-12-22 10:05:07 Cấu hình: {"data": "Foursqure-NYC", "model": "GUGEN", "alpha": null, "stage": 2, "seed": 43, "epochs": 25, "max_steps": 0, "hyper": {"d_user": 150, "d_poi": 100, "d_cat": 200, "d_lat": 100, "d_lon": 100, "d_hour": 24, "d_week": 7, "layers_g": 5, "layers_d": 4, "layers_u": 3, "channel": 128, "gru_layers": 2, "gru_hidden": 128, "tran_layers": 3, "tran_ffn": 1024, "tran_heads": 4, "neighbors": 20, "d_model": 1024, "dropout": 0.5, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "batch_size": 256, "epochs": 100, "patience": 10}, "n_train": 14937, "n_eval": 1821, "nguon": "14b85b33eb76b6471857bb7d24fd61da"}
+2026-12-22 10:05:07 Số tham số: 32,939,232
+2026-12-22 10:05:12 epoch 1: loss 8.4896  lr 0.001    (5.5 giây)
+2026-12-22 10:05:18 epoch 2: loss 6.4482  lr 0.001    (5.6 giây)
+2026-12-22 10:05:23 epoch 3: loss 5.0807  lr 0.001    (5.5 giây)
+2026-12-22 10:05:29 epoch 4: loss 4.3665  lr 0.001    (5.5 giây)
+2026-12-22 10:05:35 epoch 5: loss 3.9413  lr 0.001    (6.0 giây)
+2026-12-22 10:05:41 epoch 6: loss 3.6480  lr 0.001    (6.1 giây)
+2026-12-22 10:05:47 epoch 7: loss 3.4198  lr 0.001    (6.1 giây)
+2026-12-22 10:05:53 epoch 8: loss 3.2385  lr 0.001    (5.6 giây)
+2026-12-22 10:05:58 epoch 9: loss 3.0929  lr 0.001    (5.5 giây)
+2026-12-22 10:06:04 epoch 10: loss 2.9688  lr 0.001    (5.5 giây)
+2026-12-22 10:06:10 epoch 11: loss 2.8138  lr 0.0005    (5.7 giây)
+2026-12-22 10:06:15 epoch 12: loss 2.7490  lr 0.0005    (5.5 giây)
+2026-12-22 10:06:21 epoch 13: loss 2.6955  lr 0.0005    (5.6 giây)
+2026-12-22 10:06:27 epoch 14: loss 2.6446  lr 0.0005    (5.9 giây)
+2026-12-22 10:06:33 epoch 15: loss 2.5982  lr 0.0005    (6.1 giây)
+2026-12-22 10:06:39 epoch 16: loss 2.5605  lr 0.0005    (6.1 giây)
+2026-12-22 10:06:44 epoch 17: loss 2.5198  lr 0.0005    (5.7 giây)
+2026-12-22 10:06:50 epoch 18: loss 2.4789  lr 0.0005    (5.5 giây)
+2026-12-22 10:06:55 epoch 19: loss 2.4388  lr 0.0005    (5.5 giây)
+2026-12-22 10:07:01 epoch 20: loss 2.4016  lr 0.0005    (5.6 giây)
+2026-12-22 10:07:06 epoch 21: loss 2.3406  lr 0.00025    (5.4 giây)
+2026-12-22 10:07:12 epoch 22: loss 2.3160  lr 0.00025    (5.5 giây)
+2026-12-22 10:07:17 epoch 23: loss 2.2984  lr 0.00025    (5.3 giây)
+2026-12-22 10:07:23 epoch 24: loss 2.2801  lr 0.00025    (6.0 giây)
+2026-12-22 10:07:29 epoch 25: loss 2.2704  lr 0.00025    (6.2 giây)
+2026-12-22 10:07:30 Đã lưu model ở epoch 25: GUGEN_gd2_seed43.model.pt
+2026-12-22 10:07:30 KẾT QUẢ TEST: ACC@5 0.5448  ACC@10 0.6315  ACC@20 0.6826  MAP@5 0.3885  MAP@10 0.4004  MAP@20 0.4041  MRR 0.4063  | 2.4 phút

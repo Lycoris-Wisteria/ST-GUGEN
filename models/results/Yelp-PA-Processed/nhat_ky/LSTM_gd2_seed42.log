@@ -1,0 +1,13 @@
+2026-12-22 19:11:56 ===== Yelp-PA-Processed | LSTM_gd2_seed42 =====
+2026-12-22 19:11:56 Môi trường: {"python": "3.10.12", "he_dieu_hanh": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35", "torch": "2.14.1+cu126", "numpy": "2.2.6", "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU", "driver": "560.94", "cuda": "12.6"}
+2026-12-22 19:11:56 Cấu hình: {"data": "Yelp-PA-Processed", "model": "LSTM", "alpha": null, "stage": 2, "seed": 42, "epochs": 7, "max_steps": 0, "hyper": {"embed_size_user": 150, "embed_size_poi": 100, "embed_size_cat": 200, "embed_size_hour": 24, "embed_size_week": 7, "hid_dim": 128, "rnn_layers": 2, "dropout": 0.5, "batch_size": 32, "lr": 0.001, "lr_step": 10, "lr_gamma": 0.5, "weight_decay": 0, "epochs": 100, "patience": 10}, "n_train": 32421, "n_eval": 5648, "nguon": "28195274cf6cbbadde41e4d9fe2ba18f"}
+2026-12-22 19:11:56 Số tham số: 5,199,833
+2026-12-22 19:12:02 epoch 1: loss 9.0057  lr 0.001    (5.6 giây)
+2026-12-22 19:12:08 epoch 2: loss 8.6288  lr 0.001    (6.5 giây)
+2026-12-22 19:12:14 epoch 3: loss 8.3986  lr 0.001    (5.4 giây)
+2026-12-22 19:12:19 epoch 4: loss 8.1268  lr 0.001    (5.4 giây)
+2026-12-22 19:12:24 epoch 5: loss 7.8430  lr 0.001    (5.3 giây)
+2026-12-22 19:12:30 epoch 6: loss 7.5712  lr 0.001    (5.3 giây)
+2026-12-22 19:12:35 epoch 7: loss 7.3322  lr 0.001    (5.4 giây)
+2026-12-22 19:12:35 Đã lưu model ở epoch 7: LSTM_gd2_seed42.model.pt
+2026-12-22 19:12:35 KẾT QUẢ TEST: ACC@5 0.0133  ACC@10 0.0200  ACC@20 0.0335  MAP@5 0.0064  MAP@10 0.0073  MAP@20 0.0082  MRR 0.0108  | 0.7 phút

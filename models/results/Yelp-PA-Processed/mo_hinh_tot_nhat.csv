@@ -1,0 +1,11 @@
+﻿model,alpha,seed,epoch,MRR_val,model_tot_nhat_tren_val,MRR_test,model_cuoi_train_val
+GUGEN,,43,6,0.0111,GUGEN_gd1_seed43.model.pt,0.0109,GUGEN_gd2_seed43.model.pt
+GUGEN+S,,43,6,0.0114,GUGEN+S_gd1_seed43.model.pt,0.0105,GUGEN+S_gd2_seed43.model.pt
+ST-GUGEN,0.4,44,7,0.0115,ST-GUGEN_a0.4_gd1_seed44.model.pt,0.0104,ST-GUGEN_a0.4_gd2_seed44.model.pt
+AGRAN,,42,14,0.0149,AGRAN_gd1_seed42.model.pt,0.0155,AGRAN_gd2_seed42.model.pt
+GETNext,,43,11,0.0147,GETNext_gd1_seed43.model.pt,0.0107,GETNext_gd2_seed43.model.pt
+HGARN,,42,10,0.0122,HGARN_gd1_seed42.model.pt,0.0091,HGARN_gd2_seed42.model.pt
+SNPM,,44,5,0.0134,SNPM_gd1_seed44.model.pt,0.0128,SNPM_gd2_seed44.model.pt
+RNN,,43,4,0.0116,RNN_gd1_seed43.model.pt,0.0107,RNN_gd2_seed43.model.pt
+LSTM,,42,9,0.0109,LSTM_gd1_seed42.model.pt,0.0108,LSTM_gd2_seed42.model.pt
+GRU,,43,6,0.0115,GRU_gd1_seed43.model.pt,0.0100,GRU_gd2_seed43.model.pt

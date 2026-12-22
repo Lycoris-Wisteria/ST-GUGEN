@@ -1,0 +1,141 @@
+{
+ "setup": {
+  "data": "Foursqure-NYC",
+  "model": "RNN",
+  "alpha": null,
+  "stage": 2,
+  "seed": 44,
+  "epochs": 14,
+  "max_steps": 0,
+  "hyper": {
+   "embed_size_user": 150,
+   "embed_size_poi": 100,
+   "embed_size_cat": 200,
+   "embed_size_hour": 24,
+   "embed_size_week": 7,
+   "hid_dim": 128,
+   "rnn_layers": 2,
+   "dropout": 0.5,
+   "batch_size": 32,
+   "lr": 0.001,
+   "lr_step": 10,
+   "lr_gamma": 0.5,
+   "weight_decay": 0,
+   "epochs": 100,
+   "patience": 10
+  },
+  "n_train": 14937,
+  "n_eval": 1821,
+  "nguon": "14b85b33eb76b6471857bb7d24fd61da"
+ },
+ "metrics": {
+  "ACC@5": 0.5343218012081274,
+  "ACC@10": 0.6221856123009335,
+  "ACC@20": 0.6721581548599671,
+  "MAP@5": 0.374400512538898,
+  "MAP@10": 0.3866328024894747,
+  "MAP@20": 0.39014857607821024,
+  "MRR": 0.392110432829173
+ },
+ "best_epoch": null,
+ "epochs_run": 14,
+ "phut": 0.25,
+ "gpu_gb": 0.1,
+ "code": "d1b94146f8",
+ "moi_truong": {
+  "python": "3.10.12",
+  "he_dieu_hanh": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.2.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "driver": "560.94",
+  "cuda": "12.6"
+ },
+ "xong_luc": "2026-12-22T18:34:36",
+ "history": [
+  {
+   "epoch": 1,
+   "lr": 0.001,
+   "loss": 7.074381336154978,
+   "ms_buoc": 2.3
+  },
+  {
+   "epoch": 2,
+   "lr": 0.001,
+   "loss": 5.081754696701017,
+   "ms_buoc": 2.3
+  },
+  {
+   "epoch": 3,
+   "lr": 0.001,
+   "loss": 4.316947855326553,
+   "ms_buoc": 2.3
+  },
+  {
+   "epoch": 4,
+   "lr": 0.001,
+   "loss": 3.934574756173046,
+   "ms_buoc": 2.3
+  },
+  {
+   "epoch": 5,
+   "lr": 0.001,
+   "loss": 3.669189714517532,
+   "ms_buoc": 2.3
+  },
+  {
+   "epoch": 6,
+   "lr": 0.001,
+   "loss": 3.480876260957575,
+   "ms_buoc": 2.3
+  },
+  {
+   "epoch": 7,
+   "lr": 0.001,
+   "loss": 3.3270062399625266,
+   "ms_buoc": 2.4
+  },
+  {
+   "epoch": 8,
+   "lr": 0.001,
+   "loss": 3.206531728871119,
+   "ms_buoc": 2.3
+  },
+  {
+   "epoch": 9,
+   "lr": 0.001,
+   "loss": 3.111097054001606,
+   "ms_buoc": 2.4
+  },
+  {
+   "epoch": 10,
+   "lr": 0.001,
+   "loss": 3.018714398337125,
+   "ms_buoc": 2.2
+  },
+  {
+   "epoch": 11,
+   "lr": 0.0005,
+   "loss": 2.8473020631189776,
+   "ms_buoc": 2.2
+  },
+  {
+   "epoch": 12,
+   "lr": 0.0005,
+   "loss": 2.787826374715605,
+   "ms_buoc": 2.2
+  },
+  {
+   "epoch": 13,
+   "lr": 0.0005,
+   "loss": 2.7435030886141596,
+   "ms_buoc": 2.5
+  },
+  {
+   "epoch": 14,
+   "lr": 0.0005,
+   "loss": 2.700443635405514,
+   "ms_buoc": 2.4
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "setup": {
+  "data": "Yelp-PA",
+  "model": "AGRAN",
+  "alpha": null,
+  "stage": 2,
+  "seed": 44,
+  "epochs": 9,
+  "max_steps": 0,
+  "hyper": {
+   "maxlen": 50,
+   "hidden_units": 64,
+   "time_span": 256,
+   "dis_span": 256,
+   "kl_reg": 1.0,
+   "lr": 0.001,
+   "betas": [
+    0.9,
+    0.98
+   ],
+   "patience": 10,
+   "anchor_num": 500,
+   "layer_num": 3,
+   "num_blocks": 2,
+   "num_heads": 1,
+   "dropout_rate": 0.2,
+   "l2_emb": 0.001,
+   "batch_size": 64,
+   "epochs": 100
+  },
+  "n_train": 32703,
+  "n_eval": 5704,
+  "nguon": "f931be811e503f486beb6121f79920a2"
+ },
+ "metrics": {
+  "ACC@5": 0.020687237026647966,
+  "ACC@10": 0.03453716690042076,
+  "ACC@20": 0.05539971949509116,
+  "MAP@5": 0.008052828424497427,
+  "MAP@10": 0.009895381130479308,
+  "MAP@20": 0.011284929410727286,
+  "MRR": 0.015051910860941911
+ },
+ "best_epoch": null,
+ "epochs_run": 9,
+ "phut": 0.36,
+ "gpu_gb": 1.4,
+ "code": "7ff00d8475",
+ "moi_truong": {
+  "python": "3.12.16",
+  "he_dieu_hanh": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.4.6",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "driver": "595.104.02",
+  "cuda": "12.6"
+ },
+ "xong_luc": "2026-12-22T10:34:37",
+ "history": [
+  {
+   "epoch": 1,
+   "lr": 0.001,
+   "loss": 17.589160919189453,
+   "ms_buoc": 35.6
+  },
+  {
+   "epoch": 2,
+   "lr": 0.001,
+   "loss": 16.87688446044922,
+   "ms_buoc": 37.0
+  },
+  {
+   "epoch": 3,
+   "lr": 0.001,
+   "loss": 15.84408950805664,
+   "ms_buoc": 36.5
+  },
+  {
+   "epoch": 4,
+   "lr": 0.001,
+   "loss": 15.454385757446289,
+   "ms_buoc": 38.6
+  },
+  {
+   "epoch": 5,
+   "lr": 0.001,
+   "loss": 14.849802017211914,
+   "ms_buoc": 37.8
+  },
+  {
+   "epoch": 6,
+   "lr": 0.001,
+   "loss": 14.595438003540039,
+   "ms_buoc": 37.2
+  },
+  {
+   "epoch": 7,
+   "lr": 0.001,
+   "loss": 14.212228775024414,
+   "ms_buoc": 37.5
+  },
+  {
+   "epoch": 8,
+   "lr": 0.001,
+   "loss": 14.067983627319336,
+   "ms_buoc": 34.4
+  },
+  {
+   "epoch": 9,
+   "lr": 0.001,
+   "loss": 13.946794509887695,
+   "ms_buoc": 27.1
+  }
+ ]
+}
