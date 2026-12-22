@@ -140,4 +140,4 @@ Mỗi lần đo ghi thêm vào `lich_su_cldl.csv` (mỗi chỉ số một dòng,
 - Nguyen, T., Nguyen, H.-T., & Nguyen-Hoang, T.-A. (2027). TEMPO-DQ framework. *Information Processing & Management, 64*, 105175. [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0306457326005650)
 - Nguyễn Thị Anh Thư. *DS317_C4 – Đo lường và giám sát chất lượng dữ liệu* (notebook môn học). [Colab](https://colab.research.google.com/drive/1s4iwqlD7ojVKbU7Bij-iKLTJ8vWEpua9)
 - Taleb, I., Serhani, M. A., Bouhaddioui, C., & Dssouli, R. (2021). Big data quality framework: a holistic approach to continuous quality management. *Journal of Big Data, 8*, 76. [DOI](https://doi.org/10.1186/s40537-021-00468-0)
-- Nhóm 11 - DS317: [Báo cáo đo lường CLDL](https://drive.google.com/file/d/1Br6i8xYdZ34tpKI1tv8TRRauCLIItDoi/view?usp=drive_link) (Phần A, Phụ lục F)
+- Nhóm 11 - DS317: [Báo cáo đo lường CLDL](https://drive.google.com/file/d/17KML3ZHCrJvv1qT7ef96spEZov9sV2pS/view?usp=drive_link) (Phần A, Phụ lục F)
