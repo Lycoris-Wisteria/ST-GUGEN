@@ -1,0 +1,7 @@
+# Python 3.10 tới 3.13. Đây là đúng các phiên bản đã chạy thử.
+streamlit==1.68.0
+plotly==7.2.0
+torch==2.8.0
+pandas>=2.2,<4
+numpy>=2.1,<3
+pyarrow>=17
