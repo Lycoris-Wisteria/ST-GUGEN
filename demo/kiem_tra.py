@@ -72,6 +72,9 @@ st = TEP / "st_gugen"
 co = [f for f in ("weights.pt", "maps.json", "info.json") if (st / f).exists()]
 if not co:
     ghi("ST-GUGEN", trong=True, ghi_chu="app đang chạy bằng mô hình tạm")
+elif co == ["maps.json", "info.json"]:
+    from mo_hinh.cong import TAI_ST_GUGEN
+    ghi("ST-GUGEN", f"chưa tải weights.pt (224 MB) về tep_mo_hinh/st_gugen/, tải ở {TAI_ST_GUGEN}")
 elif len(co) < 3:
     ghi("ST-GUGEN", "còn thiếu " + ", ".join({"weights.pt", "maps.json", "info.json"} - set(co)))
 try:

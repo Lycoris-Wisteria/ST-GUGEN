@@ -1,9 +1,7 @@
 """Ổ CẮM MÔ HÌNH. Màn hình chỉ biết hai thứ ở đây: nap_mo_hinh() và mh.du_doan(...).
 
-Có ST-GUGEN thì làm đúng 2 việc, không phải sửa giao diện:
-  1. chép tệp mô hình vào tep_mo_hinh/st_gugen/
-  2. viết phần thân của lớp STGUGEN bên dưới
-App tự ưu tiên ST-GUGEN khi thư mục đó có tệp weights.pt.
+App tự ưu tiên ST-GUGEN khi tep_mo_hinh/st_gugen/ có tệp weights.pt, không có thì chạy mô hình tạm CAGNN.
+weights.pt quá 100 MB nên không nằm trong git: tải ở TAI_ST_GUGEN. Đổi checkpoint thì chạy mo_hinh/xuat_st_gugen.py.
 """
 from __future__ import annotations
 import json, pathlib
@@ -11,6 +9,12 @@ import numpy as np
 
 GOC = pathlib.Path(__file__).parent.parent
 TEP = GOC / "tep_mo_hinh"
+TAI_ST_GUGEN = "https://github.com/Lycoris-Wisteria/ST-GUGEN/releases/download/st-gugen-weights-v1/weights.pt"
+
+
+def thieu_weights_st_gugen():
+    """Repo có đủ tệp ST-GUGEN trừ weights.pt, tức là người dùng chưa tải tệp đó về."""
+    return (TEP / "st_gugen" / "info.json").exists() and not (TEP / "st_gugen" / "weights.pt").exists()
 
 
 class CAGNN_:
@@ -54,15 +58,80 @@ class CAGNN_:
 
 
 class STGUGEN:
-    """Chờ người làm mô hình bàn giao. Cần có đủ các thuộc tính và hàm giống CAGNN_:
-    poi_ids, so_diem, so_khach, info (config + độ đo trên tập kiểm thử) và du_doan(chuoi).
-    Mỗi chuỗi có sẵn user_id, poi, gio, ngay, cam_xuc (1 thích, 0 không thích, nan là không rõ).
-    Khi chấm lại, chuỗi lấy từ du_lieu/mau_kiem_thu.parquet: mô hình cần thêm ngay, cam_xuc thì thêm hai cột đó vào tệp.
-    Hai đồ thị toàn cục không phụ thuộc khách nào, nên tính một lần trong __init__ rồi giữ lại, du_doan sẽ nhanh."""
+    """ST-GUGEN (models/ST-GUGEN/v2). Tệp trong tep_mo_hinh/st_gugen/ do mo_hinh/xuat_st_gugen.py tạo ra.
+    Mỗi chuỗi cần user_id, poi, gio và ngay (để biết thứ trong tuần). cam_xuc không cần lúc dự đoán:
+    cảm xúc đã nằm sẵn trong tần suất ghé của các đồ thị, đếm từ tập huấn luyện.
+    Hai đồ thị toàn cục không phụ thuộc khách nào, nên tính một lần trong __init__ rồi giữ lại."""
     ten, tam_thoi = "ST-GUGEN", False
+    LO = 512        # số chuỗi mỗi lượt chạy, để bộ nhớ không phình khi nạp hàng nghìn khách
 
     def __init__(self, thu_muc: pathlib.Path):
-        raise NotImplementedError("Đã có tệp ST-GUGEN nhưng chưa viết phần nạp trong mo_hinh/cong.py")
+        import sys, warnings
+        from types import SimpleNamespace
+        import torch
+        warnings.filterwarnings("ignore", message="Sparse CSR tensor support is in beta")    # lớp đồ thị dùng ma trận thưa CSR
+        code = str(pathlib.Path(__file__).parent / "st_gugen")
+        sys.path.insert(0, code)            # model.py viết "from layers import ...", giữ nguyên như bản gốc
+        try:
+            from model import STGUGEN as Mang
+            from layers import Adj
+        finally:
+            sys.path.remove(code)
+        self.torch, self.Ns = torch, SimpleNamespace
+        self.info = json.load(open(thu_muc / "info.json", encoding="utf-8"))
+        maps = json.load(open(thu_muc / "maps.json", encoding="utf-8"))
+        self.poi_ids = np.array(maps["poi_ids"])
+        self.so_diem = {p: i for i, p in enumerate(maps["poi_ids"])}       # cột của ma trận trả về; id trong mô hình là i + 1
+        self.so_khach = {u: i for i, u in enumerate(maps["user_ids"])}
+        d = torch.load(thu_muc / "do_thi.pt", map_location="cpu", weights_only=True)
+        self.net = Mang(d["sizes"], d["hp"])
+        self.net.load_state_dict(torch.load(thu_muc / "weights.pt", map_location="cpu", weights_only=True))
+        self.net.eval()
+        n = d["n_poi"]
+        self.g = SimpleNamespace(attributes=d["attributes"], adj_g=Adj(d["edge_g"], n), adj_d=Adj(d["edge_d"], n),
+                                 **{k: d[k] for k in ("freq_g", "freq_u", "near_ids", "near_dis", "n_ids", "n_dis")})
+        self.u = {k: d[k] for k in ("node_count", "node_start", "edge_count", "edge_start", "node_attributes", "edges")}
+        self.Adj = Adj
+        with torch.no_grad():
+            self.chung = self.net.global_features(self.g)       # F_g, F_d: giống nhau cho mọi khách
+
+    def _do_thi_khach(self, user):
+        """Ghép đồ thị riêng G_u của các khách trong lượt thành một đồ thị, như StageData.users của models/"""
+        torch, u = self.torch, self.u
+        user, index = user.unique(return_inverse=True)
+        n, m = u["node_count"][user], u["edge_count"][user]
+
+        def day(start, count):
+            off = count.cumsum(0) - count
+            return torch.arange(int(count.sum())) + (start - off).repeat_interleave(count)
+        nodes, first = day(u["node_start"][user], n), n.cumsum(0) - n
+        edges = u["edges"][:, day(u["edge_start"][user], m)] + first.repeat_interleave(m)
+        batch = torch.arange(len(user)).repeat_interleave(n)
+        return self.Ns(attributes=u["node_attributes"][nodes], freq=self.g.freq_u[nodes], adj=self.Adj(edges, len(nodes)),
+                       batch=batch, position=torch.arange(len(nodes)) - first[batch], index=index, n=len(user))
+
+    def du_doan(self, chuoi: list[dict]) -> np.ndarray:
+        """chuoi: [{user_id, poi: [business_id...], gio: [0..23...], ngay: [thời điểm...]}] -> ma trận xác suất [số khách, số điểm]."""
+        import pandas as pd
+        torch, ra = self.torch, []
+        if chuoi and "ngay" not in chuoi[0]:
+            raise ValueError("ST-GUGEN cần cột ngay (thời điểm ghé) trong mỗi chuỗi để biết thứ trong tuần")
+        loai = self.g.attributes[:, 1].numpy()
+        for i in range(0, len(chuoi), self.LO):
+            lo = chuoi[i:i + self.LO]
+            L = max(len(c["poi"]) for c in lo)
+            x = np.zeros((len(lo), L, 5), "int64")          # [khách, điểm, category, giờ, thứ], đệm 0 bên phải
+            for j, c in enumerate(lo):
+                p = np.array([self.so_diem[b] + 1 for b in c["poi"]])
+                x[j, :len(p)] = np.stack([np.full(len(p), self.so_khach[c["user_id"]] + 1), p, loai[p],
+                                          np.asarray(c["gio"], "int64"), pd.to_datetime(np.asarray(c["ngay"])).dayofweek], 1)
+            x = torch.from_numpy(x)
+            chon = torch.zeros(x.shape[:2], dtype=torch.bool)
+            chon[torch.arange(len(lo)), (x[:, :, 1] > 0).sum(1) - 1] = True      # dự đoán điểm sau check-in cuối
+            with torch.no_grad():
+                diem = self.net(x, chon, self._do_thi_khach(x[:, 0, 0]), self.g, self.chung)
+                ra.append(torch.softmax(diem[:, 1:].double(), 1).float().numpy())      # bỏ cột 0 (ô đệm)
+        return np.concatenate(ra) if ra else np.zeros((0, len(self.poi_ids)), "float32")
 
 
 def nap_mo_hinh():
