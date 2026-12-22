@@ -1,14 +1,16 @@
-# Dữ liệu (25GB, điều khoản Yelp không cho chia sẻ lại): bỏ hết trong data/, chỉ giữ code
+# Dữ liệu (25GB, điều khoản Yelp không cho chia sẻ lại): bỏ hết trong data/, chỉ giữ code và README
 /data/**
 !/data/**/
 !/data/**/*.py
 !/data/**/*.ipynb
+!/data/README.md
 
 # Môi trường, file tạm
 .venv/
 __pycache__/
 .ipynb_checkpoints/
 .idea/
+.vscode
 
 # Khóa và mật khẩu
 .env

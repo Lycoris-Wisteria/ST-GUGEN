@@ -28,7 +28,8 @@ Thứ tự các thư mục bên dưới cũng là thứ tự chạy, từ dữ l
 ├── requirements.txt                thư viện cho phần dữ liệu, EDA, gán nhãn
 ├── yelp_data_dictionary.md         từ điển dữ liệu Yelp: ý nghĩa từng bảng, từng cột
 │
-├── data/                           KHÔNG có trên GitHub, trừ 3 file code dưới đây (xem mục 3)
+├── data/                           KHÔNG có trên GitHub, trừ README và 3 file code dưới đây (xem mục 3)
+│   ├── README.md                   mô tả từng thư mục, file và bước nào tạo ra
 │   ├── Foursquare-NYC/
 │   │   ├── processing.ipynb        tiền xử lý Foursquare NYC, chia train/val/test
 │   │   └── ultis.py
@@ -104,7 +105,7 @@ Repo **không kèm dữ liệu**. [Điều khoản của Yelp](https://business.
 | Yelp | [Yelp Open Dataset](https://business.yelp.com/data/resources/open-dataset/) | 5 file `yelp_academic_dataset_*.json` vào `data/raw/` |
 | Foursquare NYC | [trang của Dingqi Yang](https://sites.google.com/site/yangdingqi/home/foursquare-dataset) | `dataset_TSMC2014_NYC.csv` vào `data/Foursquare-NYC/` |
 
-Chạy xong các bước ở mục 4, `data/` có dạng:
+Chạy xong các bước ở mục 4, `data/` có dạng như dưới. Bản đầy đủ, có cột của từng file và số check-in của từng bộ: [data/README.md](data/README.md).
 
 ```text
 data/
