@@ -8,6 +8,16 @@
 
 Mục lục: [Tổ chức thư mục](#1-tổ-chức-thư-mục) | [Cài đặt](#2-cài-đặt) | [Dữ liệu](#3-dữ-liệu) | [Hướng dẫn chạy](#4-hướng-dẫn-chạy) | [Kết quả](#5-kết-quả)
 
+**Danh sách thành viên nhóm thực hiện**
+| STT | Họ và Tên | MSSV | 
+|---|---|---|
+| 1 | Phan Thị Thùy Trang	| 24521820 |
+| 2 | Võ Kiều Oanh | 24521286 |
+| 3 | Nguyễn Phi Nhung | 24521282 |
+| 4 | Đào Nguyễn Minh Thư | 24521723 |
+| 5 | Nguyễn Thanh Tuyền	| 24521960 |
+
+
 ## 1. Tổ chức thư mục
 
 Thứ tự các thư mục bên dưới cũng là thứ tự chạy, từ dữ liệu gốc tới app demo.
